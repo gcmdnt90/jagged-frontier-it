@@ -1,0 +1,136 @@
+/* ============================================================
+   Simulazioni delle demo (chat, agente nel browser, gioco della
+   parola successiva). Si carica DOPO frontiera.css.
+   I contenuti stanno in js/copioni.js, il motore in js/simula.js.
+   ============================================================ */
+
+/* ---------- contenitore ---------- */
+.sim-area { flex: 1; min-height: 0; display: flex; gap: 24px; margin-top: 12px; }
+.sim-area > [data-copione], .sim-area[data-copione] { display: flex; flex-direction: column; min-height: 0; }
+.sim-area.doppia > [data-copione] { flex: 1; }
+.sim-area[data-copione] > .sim { flex: 1; }
+
+/* ---------- finestra di chat ---------- */
+.sim {
+  flex: 1;
+  min-height: 0;
+  border: 2px solid var(--ink);
+  background: var(--carta);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.sim-testa {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px;
+  border-bottom: 2px solid var(--ink);
+  font-size: 18px;
+  font-weight: 800;
+}
+.sim-stato { display: flex; gap: 8px; flex-wrap: wrap; }
+.sim-stato span {
+  font-size: 14px;
+  font-weight: 700;
+  padding: 3px 10px;
+  border: 1.5px solid var(--acc);
+  color: var(--acc);
+  border-radius: 999px;
+}
+.sim-stato span.off { color: var(--grigio); border-color: var(--grigio-chiaro); }
+
+/* i messaggi nuovi entrano dal basso; i vecchi escono in alto */
+.sim-flusso {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 12px;
+  padding: 16px 20px;
+}
+.msg { max-width: 80%; font-size: 20px; line-height: 1.38; white-space: pre-line; padding: 10px 16px; }
+.msg.m-utente { align-self: flex-end; background: var(--ink); color: var(--carta); }
+.msg.m-ia { align-self: flex-start; background: #fff; border: 1.5px solid var(--grigio-chiaro); }
+.msg.m-strumento { align-self: flex-start; font-size: 16px; font-weight: 700; color: var(--grigio); padding: 2px 0; }
+.msg.m-strumento::before { content: "↳ "; color: var(--acc); }
+.msg.m-fonte {
+  align-self: center;
+  max-width: 92%;
+  background: var(--tenue);
+  border-left: 6px solid var(--acc);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 19px;
+}
+.msg.m-verifica { align-self: stretch; max-width: none; border: 2px solid var(--acc); font-weight: 700; }
+.msg.m-nota { align-self: center; font-size: 15px; color: var(--grigio); padding: 2px 0; }
+.msg-etichetta {
+  display: block;
+  font-family: var(--font);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--acc);
+  margin-bottom: 6px;
+  white-space: normal;
+}
+.msg.m-utente .msg-etichetta { color: var(--carta); opacity: 0.7; }
+
+/* un messaggio non ancora mostrato non occupa spazio */
+.reveal .slides section .sim .fragment:not(.visible),
+.reveal .slides section .browser .fragment:not(.visible) { display: none; }
+.reveal .slides section .sim .fragment.visible { transition: opacity 0.2s ease; }
+
+/* cursore mentre il testo "si scrive" */
+.scrivendo::after { content: "▍"; color: var(--acc); }
+
+/* ---------- agente nel browser ---------- */
+.sim-area.sim-browser { display: grid; grid-template-columns: 3fr 2fr; gap: 20px; }
+.browser {
+  border: 2px solid var(--ink);
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+.browser-barra {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 12px;
+  border-bottom: 2px solid var(--ink);
+  background: var(--tenue);
+}
+.browser-barra .punti { letter-spacing: 3px; color: var(--grigio-chiaro); font-size: 14px; }
+.browser-barra .url {
+  flex: 1;
+  background: #fff;
+  border: 1.5px solid var(--grigio-chiaro);
+  padding: 4px 10px;
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+  font-size: 15px;
+}
+.pagina { padding: 18px 26px; display: flex; flex-direction: column; gap: 12px; }
+.pagina h4 { font-size: 26px; font-weight: 800; }
+.pagina-sotto { font-size: 18px; color: var(--grigio); }
+.campo { display: grid; grid-template-columns: 150px 1fr; align-items: center; gap: 12px; font-size: 18px; }
+.campo .valore { border: 1.5px solid var(--grigio-chiaro); min-height: 38px; padding: 6px 10px; font-size: 18px; font-weight: 600; }
+.bottoni { display: flex; align-items: center; gap: 16px; margin-top: 6px; }
+.bottone { padding: 8px 18px; border: 2px solid var(--acc); background: var(--acc); color: var(--carta); font-size: 18px; font-weight: 800; }
+.fermo { font-size: 16px; font-weight: 800; color: var(--acc); border: 2px dashed var(--acc); padding: 6px 12px; }
+
+/* ---------- gioco della parola successiva ---------- */
+.prossima { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 26px; }
+.pt-riga { display: grid; grid-template-columns: 5fr 6fr; gap: 28px; align-items: center; }
+.pt-frase { font-size: 30px; font-weight: 700; line-height: 1.25; }
+.pt-frase .buco { display: inline-block; min-width: 130px; border-bottom: 3px solid var(--acc); color: var(--acc); font-weight: 800; }
+.pt-barre { display: flex; flex-direction: column; gap: 5px; }
+.pt-barra { display: grid; grid-template-columns: 130px 1fr 56px; gap: 10px; align-items: center; font-size: 18px; }
+.pt-traccia { height: 14px; background: var(--tenue); }
+.pt-traccia i { display: block; height: 100%; background: var(--acc); }
+.pt-valore { text-align: right; font-weight: 700; color: var(--grigio); }
+.reveal .slides .prossima p.pt-nota { font-size: 15px; color: var(--grigio); font-weight: 400; }
