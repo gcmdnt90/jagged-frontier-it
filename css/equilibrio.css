@@ -1,0 +1,64 @@
+/* Equilibrio verticale: titolo (o etichetta) e contenuto formano un solo blocco,
+   centrato nello spazio sotto la barra, invece di titolo in alto e contenuto al centro. */
+.d-tre .tela > :nth-child(2),
+.d-demo .tela > :nth-child(2),
+.d-flusso .tela > :nth-child(2),
+.d-permessi .tela > :nth-child(2),
+.d-letture .tela > :nth-child(2),
+.d-regole .tela > :nth-child(2),
+.d-scoperta .tela > :nth-child(2),
+.caso-reale .tela > :nth-child(2) { margin-top: auto; }
+
+.d-tre .tela > :last-child,
+.d-demo .tela > :last-child,
+.d-flusso .tela > :last-child,
+.d-permessi .tela > :last-child,
+.d-letture .tela > :last-child,
+.d-regole .tela > :last-child,
+.d-scoperta .tela > :last-child,
+.caso-reale .tela > :last-child { margin-bottom: auto; }
+
+.d-tre .tre,
+.d-demo .demo,
+.d-flusso .flusso,
+.d-permessi .permessi,
+.d-letture .letture,
+.d-regole .regole,
+.d-scoperta .scoperta,
+.caso-reale .cronaca { flex: 0 0 auto; }
+
+/* Demo: lista e illustrazione centrate l'una sull'altra. */
+.d-demo .demo { align-items: center; }
+.d-demo .scena { height: auto; }
+.d-demo .scena-img { flex: none; height: 300px; }
+
+/* Tre strade / tre pilastri: schede un po' più piene. */
+.d-tre .strada { padding: 30px 28px; min-height: 190px; }
+
+/* «60 racconti e romanzi»: il numero è il protagonista. */
+.numero-grande { display: flex; align-items: center; gap: 28px; }
+.numero-grande .sc-numero {
+  font-size: 150px;
+  font-weight: 800;
+  line-height: 0.9;
+  letter-spacing: -0.04em;
+  color: var(--acc);
+}
+.numero-grande .sc-chi strong { font-size: 44px; line-height: 1.1; }
+.numero-grande .sc-chi span { font-size: 22px; }
+
+/* Punti della demo che compaiono uno alla volta. */
+.passi li.fragment:not(.visible) { visibility: hidden; }
+
+.centrata .tela > :nth-child(2) { margin-top: auto; }
+.centrata .tela > :last-child { margin-bottom: auto; }
+.centrata .tela > * { flex-grow: 0 !important; }
+
+.sc-testa.numero-grande {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  justify-items: start;
+  column-gap: 32px;
+}
+.d-tre .strada { min-height: 0; }
