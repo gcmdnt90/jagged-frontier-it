@@ -1,19 +1,12 @@
 /* ============================================================
-   Motore delle simulazioni.
-   Legge window.COPIONI (js/copioni.js) e costruisce, dentro ogni
-   elemento con data-copione="nome":
-     - una chat            (tipo assente o "chat")
-     - un agente nel browser (tipo "browser")
-     - il gioco della parola successiva (tipo "gioco")
-   Ogni messaggio è un fragment di Reveal: si avanza con le frecce
-   (o con il telecomando) e le risposte compaiono una parola alla volta.
-   Ordine di caricamento: copioni.js → simula.js → avvio.js.
+   Motore delle simulazioni · Edizione G
+   Supporta: chat, agente nel browser, gioco della parola successiva
+   con barre animate e ri-estrazione probabilistica dal vivo.
    ============================================================ */
 (function () {
   var COPIONI = window.COPIONI || {};
-  var PAUSA_MS = 45; // tempo tra una parola e l'altra
+  var PAUSA_MS = 38;
 
-  /* ---------- utilità DOM ---------- */
   function el(tag, classe, testo) {
     var e = document.createElement(tag);
     if (classe) e.className = classe;
@@ -27,7 +20,7 @@
   }
 
   /* ---------- chat ---------- */
-  var SCRIVE = { ia: true, fonte: true }; // tipi di messaggio che "si scrivono"
+  var SCRIVE = { ia: true, fonte: true };
 
   function messaggio(m, indice) {
     var chi = m.chi || 'ia';
@@ -103,40 +96,75 @@
     nodo.appendChild(f.box);
   }
 
-  /* ---------- gioco della parola successiva ---------- */
+  /* ---------- gioco della parola successiva (con ri-estrazione live) ---------- */
+  function estraiPesato(scelte) {
+    var tot = scelte.reduce(function (acc, s) { return acc + s[1]; }, 0);
+    var r = Math.random() * tot;
+    var sum = 0;
+    for (var i = 0; i < scelte.length; i++) {
+      sum += scelte[i][1];
+      if (r <= sum) return i;
+    }
+    return 0;
+  }
+
   function gioco(nodo, cop, contatore) {
-    var box = el('div', 'prossima');
+    var box = el('div', 'prossima-gioco');
+    var righeUI = [];
+
     cop.frasi.forEach(function (fr) {
       var riga = el('div', 'pt-riga');
       var frase = el('p', 'pt-frase');
       frase.appendChild(document.createTextNode(fr.inizio + ' '));
       var buco = el('span', 'buco');
-      buco.appendChild(frammento(el('span', '', fr.scelte[0][0]), contatore.n + 1));
+      var idxInit = fr.scelta != null ? fr.scelta : 0;
+      var esitoSpan = frammento(el('span', '', fr.scelte[idxInit][0]), contatore.n + 1);
+      buco.appendChild(esitoSpan);
       frase.appendChild(buco);
 
       var barre = frammento(el('div', 'pt-barre'), contatore.n);
-      fr.scelte.forEach(function (s) {
-        var b = el('div', 'pt-barra');
+      var barreItems = [];
+      fr.scelte.forEach(function (s, idx) {
+        var b = el('div', 'pt-barra' + (idx === idxInit ? ' estratta' : ''));
         b.appendChild(el('span', '', s[0]));
         var traccia = el('span', 'pt-traccia');
         var pieno = el('i');
-        pieno.style.width = s[1] + '%';
+        pieno.style.setProperty('--pct', s[1] + '%');
         traccia.appendChild(pieno);
         b.appendChild(traccia);
         b.appendChild(el('span', 'pt-valore', s[1] + '%'));
         barre.appendChild(b);
+        barreItems.push(b);
       });
       contatore.n += 2;
 
       riga.appendChild(frase);
       riga.appendChild(barre);
       box.appendChild(riga);
+      righeUI.push({ scelte: fr.scelte, esitoSpan: esitoSpan, barreItems: barreItems });
     });
-    if (cop.nota) box.appendChild(el('p', 'pt-nota', cop.nota));
+
+    var piede = el('div', 'pt-piede');
+    if (cop.nota) piede.appendChild(el('p', 'pt-nota', cop.nota));
+    var btn = el('button', 'pt-estrai', '↻ Estrai di nuovo');
+    btn.type = 'button';
+    btn.title = 'Simula una nuova estrazione casuale secondo le probabilità';
+    btn.addEventListener('click', function () {
+      righeUI.forEach(function (r) {
+        var picked = estraiPesato(r.scelte);
+        r.esitoSpan.textContent = r.scelte[picked][0];
+        r.esitoSpan.classList.add('visible');
+        r.barreItems.forEach(function (item, idx) {
+          item.classList.toggle('estratta', idx === picked);
+        });
+      });
+    });
+    piede.appendChild(btn);
+    box.appendChild(piede);
     nodo.appendChild(box);
   }
 
-  /* ---------- costruzione: un contatore di fragment per diapositiva ---------- */
+  /* ---------- costruzione ---------- */
   var COSTRUTTORI = { chat: chat, browser: browser, gioco: gioco };
 
   document.querySelectorAll('.reveal .slides section').forEach(function (sezione) {
@@ -149,7 +177,7 @@
     });
   });
 
-  /* ---------- testo che si scrive una parola alla volta ---------- */
+  /* ---------- scrittura parola per parola ---------- */
   var attivi = [];
 
   function completaTutti() {

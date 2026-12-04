@@ -1,0 +1,327 @@
+/* ============================================================
+   Infografiche vettoriali e widget interattivi · Edizione G
+   Perfettamente armonizzati con i 4 Pantoni e le sculture di carta.
+   ============================================================ */
+
+/* ---------- 01 · Mappa delle mani con barre live ---------- */
+.mani {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px 22px;
+  align-content: center;
+}
+.mani .voto-btn {
+  min-height: 122px;
+  padding: 18px 22px;
+  font-size: 24px;
+  line-height: 1.18;
+  text-align: left;
+  align-items: center;
+}
+.mani .voto-btn output { font-size: 42px; }
+.mani-piede { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+.mani-piede p { font-size: 21px; color: var(--grigio); }
+
+/* ---------- Concetto + infografica ---------- */
+.concetto {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  column-gap: 32px;
+  align-items: center;
+  min-height: 0;
+}
+.con-testo { display: flex; flex-direction: column; gap: 16px; }
+.con-testo h3 { font-size: 45px; font-weight: 800; line-height: 1.07; letter-spacing: -0.025em; }
+.con-testo p { font-size: 24px; line-height: 1.4; }
+.con-testo .nota { font-size: 15.5px; color: var(--grigio); }
+.con-figura {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+  gap: 10px;
+}
+.con-figura svg { width: 100%; height: 100%; max-height: 515px; overflow: visible; }
+
+/* Switcher pill moderno */
+.vista-switch {
+  display: inline-flex;
+  padding: 4px;
+  border-radius: 999px;
+  background: var(--bianco);
+  border: 1.5px solid var(--linea);
+  box-shadow: var(--ombra-soft);
+  gap: 4px;
+  align-self: flex-start;
+}
+.vista-switch button {
+  font: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  padding: 6px 14px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--grigio);
+  cursor: pointer;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+.vista-switch button[aria-pressed="true"] { background: var(--acc); color: var(--bianco); }
+.vista-switch button:hover:not([aria-pressed="true"]) { background: var(--velo); color: var(--ink); }
+
+/* ---------- Radar SVG animati ---------- */
+.radar-griglia { fill: none; stroke: #d7dbe2; stroke-width: 1.5; }
+.radar-asse { stroke: #d7dbe2; stroke-width: 1.25; }
+.radar-forma {
+  fill: var(--acc);
+  fill-opacity: 0.16;
+  stroke: var(--acc);
+  stroke-width: 4;
+  stroke-linejoin: round;
+  transition: all 480ms var(--ease);
+}
+.radar-forma.altra {
+  fill: var(--ink);
+  fill-opacity: 0.06;
+  stroke: var(--ink);
+  stroke-width: 3.5;
+  stroke-dasharray: 9 7;
+}
+.radar-punto.fragile { fill: var(--acc); stroke: var(--bianco); stroke-width: 3; }
+@keyframes pulsaFragile {
+  0%, 100% { r: 8; opacity: 1; }
+  50% { r: 13; opacity: 0.55; }
+}
+.reveal .slides section.present .radar-anello {
+  fill: none;
+  stroke: var(--acc);
+  stroke-width: 2;
+  animation: pulsaFragile 2.4s ease-in-out infinite;
+}
+.radar-etichetta { font-family: var(--font); font-size: 20px; font-weight: 700; fill: var(--ink); }
+.radar-etichetta.fragile { fill: var(--acc); font-weight: 800; }
+.legenda { display: flex; flex-direction: column; gap: 8px; font-size: 20px; font-weight: 600; }
+.legenda span { display: flex; align-items: center; gap: 12px; }
+.legenda i { width: 34px; height: 0; border-top: 4px solid var(--acc); display: inline-block; }
+.legenda i.altra { border-top: 3.5px dashed var(--ink); }
+
+/* ---------- 03 & 07 · Tre strade / Tre pilastri ---------- */
+.tre {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 24px;
+  align-items: stretch;
+  align-content: center;
+}
+.strada {
+  border-radius: 20px;
+  background: var(--bianco);
+  border: 1.5px solid var(--linea);
+  border-top: 6px solid var(--acc);
+  padding: 26px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: var(--ombra-soft);
+}
+.strada-testa { display: flex; justify-content: space-between; align-items: center; }
+.strada .voce-num { font-size: 42px; line-height: 1; }
+.strada-ico {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: var(--velo);
+  color: var(--acc);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.strada strong { font-size: 28px; font-weight: 800; line-height: 1.12; }
+.strada p { font-size: 22px; line-height: 1.35; color: var(--grigio); }
+.strada .esito { margin-top: auto; padding-top: 12px; border-top: 1px solid var(--linea); font-weight: 800; color: var(--acc); font-size: 21px; }
+.strada.tenue { border-top-color: var(--ink); }
+.strada.tenue .voce-num,
+.strada.tenue .strada-ico,
+.strada.tenue .esito { color: var(--ink); }
+
+/* ---------- 05 · Hub-and-Spoke Agente (SVG puro) ---------- */
+.agente-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  gap: 8px;
+}
+.agente-svg { width: 100%; max-width: 685px; height: auto; overflow: visible; }
+@keyframes flussoTratto { to { stroke-dashoffset: -28; } }
+.agente-ramo {
+  fill: none;
+  stroke: color-mix(in srgb, var(--acc) 45%, #ffffff);
+  stroke-width: 3;
+  stroke-dasharray: 8 6;
+}
+.reveal .slides section.present .agente-ramo { animation: flussoTratto 1.4s linear infinite; }
+.agente-hub { fill: var(--acc); filter: drop-shadow(0 8px 18px rgba(207, 61, 26, 0.22)); }
+.agente-nodo-card { fill: #ffffff; stroke: var(--bordo); stroke-width: 2; filter: drop-shadow(0 4px 10px rgba(20, 23, 31, 0.06)); }
+.agente-prese {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: var(--velo);
+  border: 1.5px solid var(--bordo);
+  font-size: 16px;
+  font-weight: 700;
+}
+.agente-prese span { color: var(--acc); }
+
+/* ---------- 06 · Bloom 2-Sigma Bell Curve ---------- */
+.bloom-svg { width: 100%; height: auto; display: block; }
+@keyframes disegnaCurva {
+  from { stroke-dashoffset: 520; }
+  to { stroke-dashoffset: 0; }
+}
+.bloom-curva-tutor { stroke-dasharray: 520; stroke-dashoffset: 0; }
+.reveal .slides section.present .bloom-curva-tutor { animation: disegnaCurva 900ms var(--ease) 150ms both; }
+
+/* ---------- 06 · Flusso traduttore ---------- */
+.flusso {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 36px 1fr 36px 1fr 36px 1fr;
+  align-items: center;
+}
+.passo-f {
+  border-radius: 18px;
+  background: var(--bianco);
+  border: 1.5px solid var(--linea);
+  border-top: 5px solid var(--acc);
+  padding: 20px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 240px;
+  box-shadow: var(--ombra-soft);
+}
+.passo-f.base { background: var(--velo); border-color: var(--bordo); border-top-width: 7px; }
+.passo-num {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: var(--velo);
+  color: var(--acc);
+  font-size: 18px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.passo-f.base .passo-num { background: var(--acc); color: var(--bianco); }
+.passo-f strong { font-size: 25px; font-weight: 800; line-height: 1.12; }
+.passo-f p { font-size: 19.5px; line-height: 1.35; color: var(--grigio); }
+.freccia { font-size: 30px; font-weight: 800; color: var(--acc); text-align: center; }
+.ritorno {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 20px;
+  border-radius: 14px;
+  background: var(--velo);
+  border: 1.5px solid var(--bordo);
+  font-size: 22px;
+  font-weight: 700;
+}
+.ritorno span { color: var(--acc); font-size: 28px; line-height: 1; }
+
+/* ---------- 06 · HBS 3 modi ---------- */
+.hbs-trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 6px; }
+.hbs-card {
+  padding: 15px 18px;
+  border-radius: 14px;
+  background: var(--bianco);
+  border: 1.5px solid var(--linea);
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.hbs-card.ottimo { background: var(--velo); border-color: var(--acc); }
+.hbs-card strong { font-size: 19px; font-weight: 800; }
+.hbs-card.ottimo strong { color: var(--acc); }
+.hbs-card span { font-size: 16.5px; color: var(--grigio); line-height: 1.3; }
+
+/* ---------- 07 · Semaforo della delega integrato nella scena Pantone ---------- */
+.delega-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 14px 16px;
+}
+.delega-card {
+  font: inherit;
+  width: 100%;
+  text-align: left;
+  padding: 9px 14px;
+  border-radius: 10px;
+  background: var(--carta);
+  border: 1.5px solid var(--linea);
+  border-left: 4px solid var(--bordo);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  transition: background-color 140ms ease, border-color 140ms ease, transform 120ms var(--ease);
+}
+.delega-card:hover { background: var(--velo); border-color: var(--acc); }
+.delega-card strong { font-size: 19.5px; font-weight: 800; color: var(--ink); }
+.delega-stato {
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 13.5px;
+  font-weight: 800;
+  background: var(--tenue);
+  color: var(--grigio);
+  flex-shrink: 0;
+}
+.delega-card[data-stato="si"] { border-color: var(--verde); background: #f2faf5; }
+.delega-card[data-stato="si"] .delega-stato { background: var(--verde); color: #ffffff; }
+.delega-card[data-stato="dipende"] { border-color: #c27b0e; background: #fff9ec; }
+.delega-card[data-stato="dipende"] .delega-stato { background: #c27b0e; color: #ffffff; }
+.delega-card[data-stato="mai"] { border-color: var(--arancio); background: #fff4f1; }
+.delega-card[data-stato="mai"] .delega-stato { background: var(--arancio); color: #ffffff; }
+
+/* ---------- 08 · Incentivi: contrasto visivo ---------- */
+.incentivi { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 6px; }
+.inc-box {
+  padding: 22px 26px;
+  border-radius: 18px;
+  background: var(--bianco);
+  border: 1.5px solid var(--linea);
+  box-shadow: var(--ombra-soft);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.inc-box.attenzione { border-top: 5px solid var(--arancio); }
+.inc-box.studio { border-top: 5px solid var(--verde); background: #f4faf6; }
+.inc-tag {
+  align-self: flex-start;
+  font-size: 13.5px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 4px 10px;
+  border-radius: 6px;
+}
+.inc-box.attenzione .inc-tag { background: #fdeae5; color: var(--arancio); }
+.inc-box.studio .inc-tag { background: #dff2e7; color: var(--verde); }
+.inc-box strong { font-size: 25px; font-weight: 800; }
+.inc-box p { font-size: 20px; line-height: 1.35; color: var(--grigio); }

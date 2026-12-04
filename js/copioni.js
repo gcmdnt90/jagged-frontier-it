@@ -1,9 +1,6 @@
 /* ============================================================
-   Copioni delle simulazioni (bozza, 22 nov 2026).
-   Sono VEROSIMILI, non risposte vere: vanno confrontati con i test
-   dal vivo e sostituiti con le risposte reali dove serve.
-   Tipi di messaggio: utente · ia · strumento · fonte · verifica · nota
-   I campi tra [parentesi quadre] sono da compilare.
+   Copioni delle simulazioni · Edizione G (su struttura Versione A)
+   Tutti i 10 copioni della Versione A + twist probabilistico nel gioco.
    ============================================================ */
 window.COPIONI = {
 
@@ -124,7 +121,6 @@ window.COPIONI = {
       { chi: 'strumento', testo: 'Cerco: «AI Act articolo 50 trasparenza chatbot»' },
       { chi: 'strumento', testo: 'Leggo: EUR-Lex, Regolamento (UE) 2024/1689' },
       { chi: 'ia', testo: 'Sì. Dal 2 agosto 2026, nell\'Unione europea, chi costruisce un chatbot deve fare in modo che lei sappia di parlare con una macchina, a meno che non sia già evidente.\n\nLo dice l\'articolo 50, paragrafo 1, del regolamento europeo sull\'intelligenza artificiale (AI Act).\n\nFonte: EUR-Lex, Regolamento (UE) 2024/1689, art. 50' },
-      /* Testo da confrontare parola per parola con EUR-Lex prima della lezione. */
       { chi: 'fonte', etichetta: 'Apriamo la fonte · art. 50, par. 1', testo: '«I fornitori garantiscono che i sistemi di IA destinati a interagire direttamente con le persone fisiche sono progettati e sviluppati in modo tale che le persone fisiche interessate siano informate del fatto di stare interagendo con un sistema di IA, a meno che ciò non risulti evidente dal punto di vista di una persona fisica ragionevolmente informata, attenta e avveduta […]»' },
       { chi: 'utente', testo: 'Dove potrei aver capito male?' },
       { chi: 'ia', testo: 'Tre punti delicati:\n• L\'obbligo è del fornitore, cioè di chi costruisce il sistema, non suo.\n• C\'è l\'eccezione «se è evidente», e cosa sia evidente si può discutere.\n• Lo stesso paragrafo esclude alcuni sistemi autorizzati per legge a indagare sui reati.\n\nPer i dettagli, la Commissione europea ha pubblicato degli orientamenti il 12 novembre 2026.' }
@@ -132,14 +128,13 @@ window.COPIONI = {
   },
 
   /* ---------- 04 · Gioco della parola successiva ---------- */
-  /* Percentuali ILLUSTRATIVE. Si possono sostituire con quelle vere di un modello locale. */
   giocoParola: {
     tipo: 'gioco',
     frasi: [
-      { inizio: 'Tanto va la gatta al…', scelte: [['lardo', 94], ['largo', 2], ['mare', 1], ['gatto', 1]] },
-      { inizio: 'Ancona è una città di…', scelte: [['mare', 31], ['porto', 18], ['circa', 12], ['pescatori', 6]] },
-      { inizio: 'Il medico mi ha detto di…', scelte: [['non', 22], ['prendere', 14], ['fare', 12], ['stare', 9]] }
+      { inizio: 'Tanto va la gatta al…', scelta: 0, scelte: [['lardo', 94], ['largo', 2], ['mare', 1], ['gatto', 1]] },
+      { inizio: 'Ancona è una città di…', scelta: 1, scelte: [['mare', 31], ['porto', 18], ['circa', 12], ['pescatori', 6]] },
+      { inizio: 'Il medico mi ha detto di…', scelta: 0, scelte: [['non', 22], ['prendere', 14], ['fare', 12], ['stare', 9]] }
     ],
-    nota: 'Percentuali illustrative, non misurate. Più la scelta è ovvia, più la barra in cima è lunga.'
+    nota: 'Percentuali illustrative, non misurate. Anche una parola meno probabile può essere estratta.'
   }
 };

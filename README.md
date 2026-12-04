@@ -10,5 +10,6 @@ Domande del pubblico: [padlet «Le vostre domande sull'IA»](https://padlet.com/
 ## Crediti
 - Presentazione costruita con [reveal.js](https://revealjs.com) (licenza MIT).
 - Carattere Archivo, licenza SIL Open Font License (`fonts/OFL.txt`).
+- Grafica, illustrazioni e widget dalla versione G della presentazione; struttura e contenuti dalla versione A.
 - Illustrazioni generate con strumenti di IA per questa lezione.
 - Le simulazioni sono conversazioni ricostruite: testi in `js/copioni.js`.

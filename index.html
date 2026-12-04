@@ -3,48 +3,50 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Il confine che non si vede · IA alla Uni3 Ancona</title>
+  <title>Il confine che non si vede · IA alla Uni3 Ancona · Edizione G</title>
   <link rel="stylesheet" href="css/font.css">
   <link rel="stylesheet" href="vendor/reveal/dist/reset.css">
   <link rel="stylesheet" href="vendor/reveal/dist/reveal.css">
-  <link rel="stylesheet" href="css/tema.css">
-  <link rel="stylesheet" href="css/frontiera.css">
+  <link rel="stylesheet" href="css/edizione-g.css">
+  <link rel="stylesheet" href="css/infografiche.css">
   <link rel="stylesheet" href="css/simula.css">
-  <link rel="stylesheet" href="css/grafica.css">
-  <link rel="stylesheet" href="css/scene.css">
-  <link rel="stylesheet" href="css/rifinitura-a.css">
 </head>
 <body>
-<!-- Versione A (2 dic 2026): testi di A con i fatti verificati; struttura ispirata a O e G; immagini di O (tavola, carte, scene) e di G (copertina). Scritta a mano. -->
+<!-- Edizione G: contenuti e ordine allineati alla Versione A (con ordine Cap. 04: Sherlock sim → 60 opere → Promessi Sposi → Epistemia), estetica luminosa G, font Archivo offline, illustrazioni scultoree bloccate sul Pantone di ogni Parte, infografiche animate e widget interattivi live. -->
 <div class="reveal">
 <div class="slides">
 
+<!-- ===== 1. copertina ===== -->
 <section id="copertina" data-parte="0" class="d-copertina">
 <div class="tela">
 <div class="barra"><span>Uni3 Ancona</span><span>4 dicembre 2026</span></div>
 <div class="copertina">
-  <div class="cop-testo">
+  <div class="cop-testo anim-su">
+    <span class="cop-badge"><i></i>Lezione aperta · 4 parti · 8 capitoli</span>
     <h1>Il confine che non si vede</h1>
     <p class="sottotitolo">L'intelligenza artificiale: cosa sa fare e dove smette di saperlo</p>
-    <div class="cop-parti">
+    <div class="cop-parti anim-su-2">
       <div class="cop-parte" data-parte="1"><span class="num">1</span><span>Le frontiere</span></div>
       <div class="cop-parte" data-parte="2"><span class="num">2</span><span>La macchina</span></div>
       <div class="cop-parte" data-parte="A"><span class="num">3</span><span>Allargare la frontiera</span></div>
       <div class="cop-parte" data-parte="3"><span class="num">4</span><span>La frontiera di tutti</span></div>
     </div>
   </div>
-  <figure class="cop-figura"><img src="img/hero-frontiera.jpg" alt="Illustrazione: curve di livello blu che incontrano creste frastagliate in terracotta e verde, sotto un ago di bussola"></figure>
+  <figure class="cop-figura anim-scala">
+    <img src="img/g-hero.jpg" alt="Scultura di carta stratificata: curve di livello blu cobalto incontrano creste frastagliate in terracotta, verde bosco e viola prugna sotto una stella-bussola in ottone">
+  </figure>
 </div>
 <div class="piede"><strong>Giacomo Di Noto</strong><span>Università Politecnica delle Marche · UNIMORE</span></div>
 </div>
 <aside class="notes"><p><em>Frecce per avanzare, Esc per la panoramica, S per queste note, V per mostrare i segni di bozza, nascosti all'avvio.</em></p><p><em>In corsivo: cosa fare. In tondo: cosa dire.</em></p><p>Buongiorno a tutti. Oggi parliamo di intelligenza artificiale: di cosa sa fare, e di dove smette di saperlo. Ma partiamo da voi.</p></aside>
 </section>
 
+<!-- ===== 2. chi sono ===== -->
 <section id="chi-sono" data-parte="A" class="d-chisono">
 <div class="tela">
 <div class="barra"><span>Chi vi parla</span><span>Uni3 Ancona</span></div>
 <div class="chisono">
-  <div class="cs-sx">
+  <div class="cs-sx anim-su">
     <div class="cs-nome">
       <h2>Giacomo Di Noto</h2>
       <p class="cs-ruolo">Dottorando in Learning Sciences and Digital Technologies</p>
@@ -61,7 +63,7 @@
       </div>
     </div>
   </div>
-  <div class="cs-dx">
+  <div class="cs-dx anim-su-2">
     <div class="cs-domanda">
       <span class="etichetta acc">La mia domanda</span>
       <p>Come cambia il nostro modo di imparare, quando una macchina ci risponde?</p>
@@ -72,19 +74,23 @@
 <aside class="notes"><p><em>Un minuto, non di più.</em></p><p>Mi chiamo Giacomo, faccio un dottorato in scienze dell'apprendimento: si studia come le persone imparano, e come strumenti e ambienti possono aiutarle a imparare meglio.</p><p>Lavoro all'Università Politecnica delle Marche. Oggi mi occupo di intelligenza artificiale: con il progetto AI Translator portiamo l'IA nelle piccole imprese e nei laboratori, imparando costruendo. Scrivo anche per MoreDigital, la newsletter del dottorato.</p><p>Se oggi va bene, la prossima volta vi parlo di realtà estesa: occhiali che guidano le prove sulle strutture, un lavoro fatto con Siemens a Lovanio.</p></aside>
 </section>
 
+<!-- ===== 3. 00 le vostre domande ===== -->
 <section id="cap-domande" data-parte="0" class="d-domande">
 <div class="tela">
 <div class="barra"><span>Si comincia</span><span>00 · Le vostre domande</span></div>
 <div class="domande">
-  <div class="dom-testo">
+  <div class="dom-testo anim-su">
     <span class="etichetta">Prima di tutto</span>
     <p class="grande">Cosa vorreste chiedere sull'intelligenza artificiale?</p>
     <p class="medio">Inquadrate il codice e premete +. Non serve il nome.</p>
     <p class="dom-mani">Senza telefono: un foglietto, o alzate la mano.</p>
   </div>
-  <div class="qr">
-    <span class="qr-padlet"><svg role="img" aria-label="Codice QR del padlet delle domande" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" class="segno"><path class="qrline" stroke="#111" d="M2 2.5h7m3 0h1m1 0h2m4 0h1m4 0h1m2 0h1m3 0h7m-37 1h1m5 0h1m2 0h4m3 0h2m4 0h1m1 0h2m1 0h2m1 0h1m5 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h4m2 0h1m2 0h3m2 0h2m2 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h1m4 0h1m1 0h2m1 0h1m2 0h3m2 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m1 0h7m1 0h4m6 0h1m1 0h1m1 0h3m1 0h1m-37 1h1m5 0h1m1 0h5m5 0h1m1 0h1m1 0h1m1 0h2m1 0h1m2 0h1m5 0h1m-37 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-29 1h2m1 0h1m1 0h1m1 0h2m1 0h1m1 0h5m3 0h1m-29 1h1m1 0h5m2 0h1m4 0h1m3 0h3m1 0h1m2 0h1m2 0h1m1 0h5m-35 1h2m1 0h3m2 0h3m1 0h15m4 0h1m2 0h2m-35 1h1m1 0h5m3 0h2m4 0h1m2 0h3m2 0h4m1 0h1m2 0h4m-36 1h2m5 0h1m2 0h1m1 0h1m2 0h1m2 0h1m1 0h1m4 0h1m3 0h3m3 0h1m-36 1h1m3 0h2m2 0h1m1 0h2m4 0h1m7 0h3m1 0h8m-35 1h4m2 0h1m1 0h3m3 0h2m1 0h1m1 0h4m6 0h1m-30 1h1m2 0h7m2 0h2m1 0h1m2 0h1m1 0h1m1 0h4m1 0h1m1 0h3m1 0h2m-35 1h1m1 0h2m5 0h2m2 0h4m1 0h2m2 0h1m2 0h2m1 0h3m2 0h2m-37 1h2m3 0h4m2 0h1m2 0h3m3 0h1m1 0h2m1 0h1m1 0h2m1 0h1m1 0h1m1 0h1m1 0h1m-37 1h2m5 0h9m2 0h2m1 0h1m1 0h1m1 0h2m1 0h1m2 0h1m3 0h1m-35 1h2m1 0h1m1 0h4m1 0h1m1 0h6m2 0h2m1 0h1m1 0h3m1 0h2m1 0h1m1 0h2m-37 1h1m2 0h1m1 0h1m1 0h6m1 0h2m3 0h3m2 0h1m1 0h6m4 0h1m-34 1h1m2 0h1m3 0h2m1 0h3m1 0h1m4 0h2m1 0h1m2 0h3m1 0h3m-33 1h1m2 0h1m2 0h2m2 0h3m1 0h1m2 0h2m2 0h2m3 0h1m4 0h1m-34 1h1m1 0h1m2 0h2m4 0h1m3 0h2m1 0h1m2 0h2m1 0h1m2 0h3m1 0h3m1 0h2m-35 1h1m4 0h1m1 0h1m4 0h3m3 0h2m2 0h1m1 0h7m2 0h2m-35 1h2m1 0h6m3 0h1m3 0h3m2 0h1m1 0h3m1 0h4m1 0h2m-36 1h3m5 0h6m1 0h2m2 0h1m2 0h4m5 0h1m-32 1h1m1 0h1m2 0h5m1 0h4m10 0h8m2 0h2m-37 1h1m2 0h3m2 0h1m1 0h1m5 0h1m1 0h1m1 0h3m3 0h2m2 0h1m2 0h1m2 0h1m-37 1h1m1 0h1m3 0h2m1 0h1m1 0h1m1 0h1m3 0h1m1 0h1m2 0h1m2 0h1m1 0h9m-28 1h1m1 0h1m2 0h2m2 0h1m1 0h6m1 0h3m3 0h2m-34 1h7m2 0h1m1 0h1m1 0h1m1 0h3m2 0h3m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h3m-37 1h1m5 0h1m1 0h2m5 0h8m1 0h1m1 0h1m1 0h1m3 0h2m1 0h1m-36 1h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h1m1 0h3m2 0h1m2 0h1m2 0h8m1 0h2m-36 1h1m1 0h3m1 0h1m1 0h2m2 0h2m1 0h1m2 0h6m1 0h1m1 0h1m1 0h2m1 0h1m1 0h1m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m2 0h1m1 0h1m1 0h4m1 0h2m6 0h1m6 0h2m-37 1h1m5 0h1m2 0h3m1 0h1m1 0h1m2 0h1m2 0h4m2 0h2m3 0h1m3 0h1m-37 1h7m1 0h2m1 0h1m1 0h3m1 0h1m5 0h1m1 0h1m3 0h2m1 0h1m1 0h3"/></svg>
-</span>
+  <div class="qr anim-scala">
+    <div class="qr-head">
+      <span class="qr-mini"><img src="img/g-00-domande.jpg" alt="" aria-hidden="true"></span>
+      <span class="etichetta">Bacheca anonima</span>
+    </div>
+    <span class="qr-padlet"><svg role="img" aria-label="Codice QR del padlet delle domande" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" class="segno"><path class="qrline" stroke="#14171f" d="M2 2.5h7m3 0h1m1 0h2m4 0h1m4 0h1m2 0h1m3 0h7m-37 1h1m5 0h1m2 0h4m3 0h2m4 0h1m1 0h2m1 0h2m1 0h1m5 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h4m2 0h1m2 0h3m2 0h2m2 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h1m4 0h1m1 0h2m1 0h1m2 0h3m2 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m1 0h7m1 0h4m6 0h1m1 0h1m1 0h3m1 0h1m-37 1h1m5 0h1m1 0h5m5 0h1m1 0h1m1 0h1m1 0h2m1 0h1m2 0h1m5 0h1m-37 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-29 1h2m1 0h1m1 0h1m1 0h2m1 0h1m1 0h5m3 0h1m-29 1h1m1 0h5m2 0h1m4 0h1m3 0h3m1 0h1m2 0h1m2 0h1m1 0h5m-35 1h2m1 0h3m2 0h3m1 0h15m4 0h1m2 0h2m-35 1h1m1 0h5m3 0h2m4 0h1m2 0h3m2 0h4m1 0h1m2 0h4m-36 1h2m5 0h1m2 0h1m1 0h1m2 0h1m2 0h1m1 0h1m4 0h1m3 0h3m3 0h1m-36 1h1m3 0h2m2 0h1m1 0h2m4 0h1m7 0h3m1 0h8m-35 1h4m2 0h1m1 0h3m3 0h2m1 0h1m1 0h4m6 0h1m-30 1h1m2 0h7m2 0h2m1 0h1m2 0h1m1 0h1m1 0h4m1 0h1m1 0h3m1 0h2m-35 1h1m1 0h2m5 0h2m2 0h4m1 0h2m2 0h1m2 0h2m1 0h3m2 0h2m-37 1h2m3 0h4m2 0h1m2 0h3m3 0h1m1 0h2m1 0h1m1 0h2m1 0h1m1 0h1m1 0h1m1 0h1m-37 1h2m5 0h9m2 0h2m1 0h1m1 0h1m1 0h2m1 0h1m2 0h1m3 0h1m-35 1h2m1 0h1m1 0h4m1 0h1m1 0h6m2 0h2m1 0h1m1 0h3m1 0h2m1 0h1m1 0h2m-37 1h1m2 0h1m1 0h1m1 0h6m1 0h2m3 0h3m2 0h1m1 0h6m4 0h1m-34 1h1m2 0h1m3 0h2m1 0h3m1 0h1m4 0h2m1 0h1m2 0h3m1 0h3m-33 1h1m2 0h1m2 0h2m2 0h3m1 0h1m2 0h2m2 0h2m3 0h1m4 0h1m-34 1h1m1 0h1m2 0h2m4 0h1m3 0h2m1 0h1m2 0h2m1 0h1m2 0h3m1 0h3m1 0h2m-35 1h1m4 0h1m1 0h1m4 0h3m3 0h2m2 0h1m1 0h7m2 0h2m-35 1h2m1 0h6m3 0h1m3 0h3m2 0h1m1 0h3m1 0h4m1 0h2m-36 1h3m5 0h6m1 0h2m2 0h1m2 0h4m5 0h1m-32 1h1m1 0h1m2 0h5m1 0h4m10 0h8m2 0h2m-37 1h1m2 0h3m2 0h1m1 0h1m5 0h1m1 0h1m1 0h3m3 0h2m2 0h1m2 0h1m2 0h1m-37 1h1m1 0h1m3 0h2m1 0h1m1 0h1m1 0h1m3 0h1m1 0h1m2 0h1m2 0h1m1 0h9m-28 1h1m1 0h1m2 0h2m2 0h1m1 0h6m1 0h3m3 0h2m-34 1h7m2 0h1m1 0h1m1 0h1m1 0h3m2 0h3m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h3m-37 1h1m5 0h1m1 0h2m5 0h8m1 0h1m1 0h1m1 0h1m3 0h2m1 0h1m-36 1h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h1m1 0h3m2 0h1m2 0h1m2 0h8m1 0h2m-36 1h1m1 0h3m1 0h1m1 0h2m2 0h2m1 0h1m2 0h6m1 0h1m1 0h1m1 0h2m1 0h1m1 0h1m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m2 0h1m1 0h1m1 0h4m1 0h2m6 0h1m6 0h2m-37 1h1m5 0h1m2 0h3m1 0h1m1 0h1m2 0h1m2 0h4m2 0h2m3 0h1m3 0h1m-37 1h7m1 0h2m1 0h1m1 0h3m1 0h1m5 0h1m1 0h1m3 0h2m1 0h1m1 0h3"/></svg></span>
     <p><a href="https://padlet.com/80882_d4kq/le-vostre-domande-sull-ia-s1261eku8u6gvl5ql63x" target="_blank" rel="noopener">padlet · Le vostre domande sull'IA</a></p>
   </div>
 </div>
@@ -92,10 +98,11 @@
 <aside class="notes"><p><em>Tempo: 4 minuti. Lasciare 2 minuti per scrivere. Distribuire foglietti e penne.</em></p><p>Inquadrate il codice con il telefono. Si apre una bacheca: premete il pulsante più, scrivete la domanda e premete «Pubblica». Non serve registrarsi e il vostro nome non compare. Scrivete tutte le domande che volete. Con il cuore potete segnalare le domande degli altri che interessano anche a voi.</p><p>Chi preferisce la carta usa il cartoncino: la riporto io sulla bacheca.</p><p><em>Dirlo: scrivete nella prima colonna, «Le vostre domande». Le altre colonne sono per me.</em></p><p><em>Leggere ad alta voce 3 o 4 domande. Trascinare subito in «✅ Risposta nella lezione» quelle a cui arriviamo nei capitoli.</em></p><p>Questa ci arriva nel capitolo tal dei tali; questa la teniamo per la fine.</p></aside>
 </section>
 
+<!-- ===== 4. indice ===== -->
 <section id="indice" data-parte="0" class="d-indice">
 <div class="tela">
 <div class="indice-testa"><h2>Il percorso</h2><span>4 parti · 9 tappe</span></div>
-<nav class="indice nove" aria-label="Capitoli">
+<nav class="indice anim-su" aria-label="Capitoli">
 <button type="button" class="voce" data-vai="cap-domande" data-parte="0"><span class="voce-testa"><span class="voce-num">00</span><span class="voce-parte">Si comincia</span></span><span class="voce-nome">Le vostre domande</span></button>
 <button type="button" class="voce" data-vai="cap-vostra" data-parte="1"><span class="voce-testa"><span class="voce-num">01</span><span class="voce-parte">Le frontiere</span></span><span class="voce-nome">La vostra frontiera</span></button>
 <button type="button" class="voce" data-vai="cap-macchina" data-parte="1"><span class="voce-testa"><span class="voce-num">02</span><span class="voce-parte">Le frontiere</span></span><span class="voce-nome">La frontiera della macchina</span></button>
@@ -107,31 +114,34 @@
 <button type="button" class="voce" data-vai="cap-societa" data-parte="3"><span class="voce-testa"><span class="voce-num">08</span><span class="voce-parte">Di tutti</span></span><span class="voce-nome">La frontiera di tutti</span></button>
 </nav>
 </div>
-<aside class="notes"><p><em>Ogni casella è cliccabile e porta all'inizio del capitolo.</em></p><p><em>Tempi: 00 4′ · 01 6′ · 02 10′ · 03 5′ · 04 10′ · 05 8′ · 06 11′ · 07 7′ · 08 10′ · chiusura 6′ = 77′. Restano ~13′ per domande e ritardi.</em></p><p><em>Ogni demo ha subito dopo una simulazione: se la demo dal vivo riesce, saltarla.</em></p><p>Il percorso ha quattro parti: prima le frontiere, poi come funziona la macchina, poi come usarla per imparare, infine che cosa significa per tutti noi.</p></aside>
+<aside class="notes"><p><em>Ogni casella è cliccabile e porta all'inizio del capitolo.</em></p><p><em>Tempi: 00 4′ · 01 6′ · 02 10′ · 03 5′ · 04 10′ · 05 8′ · 06 11′ · 07 7′ · 08 8′ · chiusura 6′ = 75′. Restano ~15′ per domande e ritardi.</em></p><p><em>Ogni demo ha subito dopo una simulazione: se la demo dal vivo riesce, saltarla.</em></p><p>Il percorso ha quattro parti: prima le frontiere, poi come funziona la macchina, poi come usarla per imparare, infine che cosa significa per tutti noi.</p></aside>
 </section>
 
+<!-- ==================== PARTE 1 · PANTONE BLU COBALTO (#1b56c6) ==================== -->
+<!-- ===== 5. parte 1 ===== -->
 <section id="parte-1" data-parte="1" class="d-parte">
 <div class="tela">
 <div class="barra"><span>Parte 1</span><span>3 capitoli</span></div>
-<div class="divisore">
+<div class="divisore anim-su">
   <span class="etichetta acc">Parte 1</span>
   <h2>Le frontiere</h2>
-  <ul class="chips"><li><span class="voce-num">01</span>La vostra frontiera</li><li><span class="voce-num">02</span>La frontiera della macchina</li><li><span class="voce-num">03</span>Tre strade</li></ul>
+  <ul class="chips anim-su-2"><li><span class="voce-num">01</span>La vostra frontiera</li><li><span class="voce-num">02</span>La frontiera della macchina</li><li><span class="voce-num">03</span>Tre strade</li></ul>
 </div>
 </div>
 <aside class="notes"><p>Prima di guardare la macchina, guardiamo noi.</p></aside>
 </section>
 
+<!-- ===== 6. 01 la vostra frontiera ===== -->
 <section id="cap-vostra" data-parte="1" class="d-apertura">
 <div class="tela">
 <div class="barra"><span>Capitolo 1 di 8</span><span>Le frontiere</span></div>
 <div class="apertura">
-  <div class="ap-titolo">
+  <div class="ap-titolo anim-su">
     <span class="numero">01</span>
     <h2>La vostra frontiera</h2>
   </div>
-  <div class="ap-testo">
-    <span class="etichetta">Una domanda</span>
+  <div class="ap-testo anim-su-2">
+    <span class="etichetta acc">Una domanda</span>
     <p class="ap-frase">In cosa siete più bravi di chiunque altro in questa sala?</p>
     <p class="ap-frase">E dove vi sentite persi?</p>
   </div>
@@ -140,56 +150,76 @@
 <aside class="notes"><p><em>Tempo: 6 minuti. Raccogliere due o tre risposte a voce.</em></p><p>In cosa siete più bravi di chiunque altro in questa sala? E dove invece vi sentite persi?</p></aside>
 </section>
 
+<!-- ===== 7. 01 mappa delle mani con barre live (widget G) ===== -->
 <section data-parte="1" class="d-mani">
-<div class="tela">
+<div class="tela" id="mappa-mani" data-voto>
 <div class="barra"><span>01 · La vostra frontiera</span><span>Le frontiere</span></div>
 <div class="riga-etichetta"><span class="etichetta acc">Proviamo</span><span class="pillola">Con la sala</span></div>
-<div class="mani" data-voto>
-  <button type="button" class="voto-btn" data-voto-btn="1"><span>Fare il ragù</span><output>0</output></button>
-  <button type="button" class="voto-btn" data-voto-btn="2"><span>Leggere le analisi del sangue</span><output>0</output></button>
-  <button type="button" class="voto-btn" data-voto-btn="3"><span>Cambiare una gomma</span><output>0</output></button>
-  <button type="button" class="voto-btn" data-voto-btn="4"><span>Scrivere una lettera in inglese</span><output>0</output></button>
-  <button type="button" class="voto-btn" data-voto-btn="5"><span>Entrare con lo SPID</span><output>0</output></button>
-  <button type="button" class="voto-btn" data-voto-btn="6"><span>Spiegare cos'è lo spread</span><output>0</output></button>
+<div class="mani">
+  <button type="button" class="voto-btn" data-voto-btn="1"><span class="voto-barra"></span><span>Fare il ragù</span><output>0</output></button>
+  <button type="button" class="voto-btn" data-voto-btn="2"><span class="voto-barra"></span><span>Leggere le analisi del sangue</span><output>0</output></button>
+  <button type="button" class="voto-btn" data-voto-btn="3"><span class="voto-barra"></span><span>Cambiare una gomma</span><output>0</output></button>
+  <button type="button" class="voto-btn" data-voto-btn="4"><span class="voto-barra"></span><span>Scrivere una lettera in inglese</span><output>0</output></button>
+  <button type="button" class="voto-btn" data-voto-btn="5"><span class="voto-barra"></span><span>Entrare con lo SPID</span><output>0</output></button>
+  <button type="button" class="voto-btn" data-voto-btn="6"><span class="voto-barra"></span><span>Spiegare cos'è lo spread</span><output>0</output></button>
 </div>
 <div class="mani-piede"><p>Alzate la mano se sapete farlo bene. Io conto.</p><button type="button" class="voto-azzera" data-voto-azzera>Azzera</button></div>
 </div>
-<aside class="notes"><p><em>Clic su una voce = +1, Maiusc+clic = −1. Contare le mani a vista.</em></p><p>Alzate la mano se sapete farlo bene. Io conto.</p><p><em>Alla fine indicare lo schermo.</em></p><p>Nessuna voce ha tutte le mani alzate. E nessuno di voi ha alzato la mano su tutte.</p></aside>
+<aside class="notes"><p><em>Clic su una voce = +1, Maiusc+clic = −1. Contare le mani a vista. I conteggi alimentano il pulsante «La nostra sala» nel radar della slide successiva.</em></p><p>Alzate la mano se sapete farlo bene. Io conto.</p><p><em>Alla fine indicare lo schermo.</em></p><p>Nessuna voce ha tutte le mani alzate. E nessuno di voi ha alzato la mano su tutte.</p></aside>
 </section>
 
+<!-- ===== 8. 01 radar con switcher live (widget G) ===== -->
 <section data-parte="1" class="d-concetto">
 <div class="tela">
 <div class="barra"><span>01 · La vostra frontiera</span><span>Le frontiere</span></div>
 <div class="concetto">
-  <div class="con-testo">
+  <div class="con-testo anim-su">
     <span class="etichetta acc">L'idea</span>
     <h3>Ognuno di noi ha una frontiera frastagliata.</h3>
     <p>Lontana in alcune direzioni, vicina in altre.</p>
+    <div class="vista-switch" role="group" aria-label="Scegli il profilo del radar">
+      <button type="button" data-radar01="persona" aria-pressed="true">Una persona</button>
+      <button type="button" data-radar01="sala" aria-pressed="false">La nostra sala</button>
+    </div>
+    <p class="nota" id="radar01-nota">Schema illustrativo, non misurato.</p>
   </div>
-  <div class="con-figura">
-    <svg viewBox="-110 0 820 600" role="img" aria-label="Esempio di frontiera di una persona: lontana su cucina, salute, storia e famiglia, vicina su lingue, burocrazia online, motori ed economia">
+  <div class="con-figura anim-scala">
+    <svg id="radar01-persona" viewBox="-115 0 830 600" role="img" aria-label="Esempio di frontiera di una persona: lontana su cucina, salute, storia e famiglia, vicina su lingue, burocrazia online, motori ed economia">
       <circle class="radar-griglia" cx="300" cy="300" r="77"/><circle class="radar-griglia" cx="300" cy="300" r="153"/><circle class="radar-griglia" cx="300" cy="300" r="230"/>
       <line class="radar-asse" x1="300" y1="300" x2="300" y2="70"/><line class="radar-asse" x1="300" y1="300" x2="463" y2="137"/><line class="radar-asse" x1="300" y1="300" x2="530" y2="300"/><line class="radar-asse" x1="300" y1="300" x2="463" y2="463"/><line class="radar-asse" x1="300" y1="300" x2="300" y2="530"/><line class="radar-asse" x1="300" y1="300" x2="137" y2="463"/><line class="radar-asse" x1="300" y1="300" x2="70" y2="300"/><line class="radar-asse" x1="300" y1="300" x2="137" y2="137"/>
       <polygon class="radar-forma" points="300,93 357,243 461,300 341,341 300,484 227,373 82,300 251,251"/>
-      <text class="radar-etichetta" x="300" y="40" text-anchor="middle">Cucina</text>
-      <text class="radar-etichetta" x="484" y="116" text-anchor="start">Lingue straniere</text>
-      <text class="radar-etichetta" x="560" y="306" text-anchor="start">Salute</text>
+      <text class="radar-etichetta" x="300" y="42" text-anchor="middle">Cucina</text>
+      <text class="radar-etichetta" x="484" y="118" text-anchor="start">Lingue straniere</text>
+      <text class="radar-etichetta" x="556" y="306" text-anchor="start">Salute</text>
       <text class="radar-etichetta" x="484" y="496" text-anchor="start">Burocrazia online</text>
-      <text class="radar-etichetta" x="300" y="580" text-anchor="middle">Storia</text>
+      <text class="radar-etichetta" x="300" y="578" text-anchor="middle">Storia</text>
       <text class="radar-etichetta" x="116" y="496" text-anchor="end">Motori</text>
-      <text class="radar-etichetta" x="40" y="306" text-anchor="end">Famiglia</text>
-      <text class="radar-etichetta" x="116" y="116" text-anchor="end">Economia</text>
+      <text class="radar-etichetta" x="44" y="306" text-anchor="end">Famiglia</text>
+      <text class="radar-etichetta" x="116" y="118" text-anchor="end">Economia</text>
+    </svg>
+    <svg id="radar01-sala" viewBox="-120 10 840 580" hidden role="img" aria-label="Profilo della sala costruito con le alzate di mano appena raccolte">
+      <circle class="radar-griglia" cx="300" cy="300" r="70"/><circle class="radar-griglia" cx="300" cy="300" r="140"/><circle class="radar-griglia" cx="300" cy="300" r="210"/>
+      <line class="radar-asse" x1="300" y1="300" x2="300" y2="90"/><line class="radar-asse" x1="300" y1="300" x2="482" y2="195"/><line class="radar-asse" x1="300" y1="300" x2="482" y2="405"/>
+      <line class="radar-asse" x1="300" y1="300" x2="300" y2="510"/><line class="radar-asse" x1="300" y1="300" x2="118" y2="405"/><line class="radar-asse" x1="300" y1="300" x2="118" y2="195"/>
+      <polygon id="radar01-sala-poly" class="radar-forma" points="300,98 468,203 402,359 300,362 214,350 156,217"/>
+      <text class="radar-etichetta" x="300" y="64" text-anchor="middle">Fare il ragù</text>
+      <text class="radar-etichetta" x="500" y="192" text-anchor="start">Analisi del sangue</text>
+      <text class="radar-etichetta" x="500" y="422" text-anchor="start">Cambiare una gomma</text>
+      <text class="radar-etichetta" x="300" y="548" text-anchor="middle">Lettera in inglese</text>
+      <text class="radar-etichetta" x="100" y="422" text-anchor="end">Entrare con lo SPID</text>
+      <text class="radar-etichetta" x="100" y="192" text-anchor="end">Spiegare lo spread</text>
     </svg>
   </div>
 </div>
 </div>
-<aside class="notes"><p><em>Schema illustrativo, non misurato. Indicare le punte e le rientranze.</em></p><p>Ognuno di noi arriva lontano in alcune direzioni e si ferma presto in altre. Non è un difetto: è come siamo fatti.</p><p>Sapere dove finisce la propria frontiera è già una competenza.</p></aside>
+<aside class="notes"><p><em>Schema illustrativo, non misurato. Indicare le punte e le rientranze, poi cliccare «La nostra sala» per mostrare la forma generata dalle mani appena contate.</em></p><p>Ognuno di noi arriva lontano in alcune direzioni e si ferma presto in altre. Non è un difetto: è come siamo fatti.</p><p>Sapere dove finisce la propria frontiera è già una competenza.</p></aside>
 </section>
 
+<!-- ===== 9. 01 regola ===== -->
 <section data-parte="1" class="d-regola">
 <div class="tela">
 <div class="barra"><span>01 · La vostra frontiera</span><span>Le frontiere</span></div>
-<div class="regola-corpo">
+<div class="regola-corpo anim-su">
   <span class="etichetta acc">Da ricordare</span>
   <p class="regola">Conoscete la vostra frontiera.</p>
 </div>
@@ -198,16 +228,17 @@
 <aside class="notes"><p>Primo pensiero da portare a casa: conoscete la vostra frontiera.</p><p>Dove finisce la vostra?</p></aside>
 </section>
 
+<!-- ===== 10. 02 la frontiera della macchina ===== -->
 <section id="cap-macchina" data-parte="1" class="d-apertura">
 <div class="tela">
 <div class="barra"><span>Capitolo 2 di 8</span><span>Le frontiere</span></div>
 <div class="apertura">
-  <div class="ap-titolo">
+  <div class="ap-titolo anim-su">
     <span class="numero">02</span>
     <h2>La frontiera della macchina</h2>
   </div>
-  <div class="ap-testo">
-    <span class="etichetta">Si dice</span>
+  <div class="ap-testo anim-su-2">
+    <span class="etichetta acc">Si dice</span>
     <p class="ap-frase">«L'IA sa tutto.»</p>
     <p class="ap-frase">«L'IA sbaglia sempre.»</p>
   </div>
@@ -216,32 +247,58 @@
 <aside class="notes"><p><em>Tempo: 10 minuti.</em></p><p>Si sente dire che l'IA sa tutto. Oppure che sbaglia sempre. Sono sbagliate tutte e due, e per lo stesso motivo. Facciamo tre prove.</p></aside>
 </section>
 
+<!-- ===== 11. 02 cosa sono le simulazioni (nuova da A, stile G) ===== -->
 <section id="simulazioni" data-parte="1" class="d-tre">
 <div class="tela">
 <div class="barra"><span>02 · La frontiera della macchina</span><span>Prima delle prove</span></div>
 <h3 class="titolo-diapo">Cosa sono le simulazioni</h3>
 <p class="sottotesto">Ricostruiscono conversazioni simili a quelle che si hanno con chatbot e assistenti. Le scorriamo un messaggio alla volta.</p>
 <div class="tre">
-  <div class="strada"><span class="voce-num">1</span><strong>Chatbot senza internet</strong><p class="esito">Risponde con quello che ha imparato.</p></div>
-  <div class="strada"><span class="voce-num">2</span><strong>Assistente con ricerca</strong><p class="esito">Cerca sul web e indica le fonti.</p></div>
-  <div class="strada"><span class="voce-num">3</span><strong>Agente con strumenti</strong><p class="esito">Apre siti e compila moduli per voi.</p></div>
+  <div class="strada anim-su">
+    <div class="strada-testa">
+      <span class="voce-num">1</span>
+      <span class="strada-ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
+    </div>
+    <strong>Chatbot senza internet</strong>
+    <p class="esito">Risponde con quello che ha imparato.</p>
+  </div>
+  <div class="strada anim-su-2">
+    <div class="strada-testa">
+      <span class="voce-num">2</span>
+      <span class="strada-ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>
+    </div>
+    <strong>Assistente con ricerca</strong>
+    <p class="esito">Cerca sul web e indica le fonti.</p>
+  </div>
+  <div class="strada anim-su-3">
+    <div class="strada-testa">
+      <span class="voce-num">3</span>
+      <span class="strada-ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><path d="M12 13l4 4-2.5.5L12 20z"/></svg></span>
+    </div>
+    <strong>Agente con strumenti</strong>
+    <p class="esito">Apre siti e compila moduli per voi.</p>
+  </div>
 </div>
 </div>
 <aside class="notes"><p><em>Un minuto. Mostrare la riga in alto di una simulazione: dice com'è configurato lo strumento (per esempio «Ricerca web spenta»).</em></p><p>Ogni tanto vedrete una simulazione. Non è una conversazione dal vivo: è la ricostruzione di conversazioni simili a quelle che si hanno davvero con chatbot e assistenti, preparata prima e controllata. La scorriamo un messaggio alla volta, così non dipendiamo dalla rete.</p><p>Lo stesso strumento può lavorare in modi diversi: senza internet risponde con quello che ha imparato; con la ricerca va sul web e indica le fonti; come agente apre siti e compila moduli. In alto, in ogni simulazione, trovate scritto in che modo sta lavorando.</p><p><em>Le tre configurazioni tornano nel capitolo 05 (modello, assistente, agente).</em></p></aside>
 </section>
 
+<!-- ===== 12. 02 prova 1 (Scultura di carta Pantone Blu + voto live G) ===== -->
 <section data-parte="1" class="d-prova">
 <div class="tela">
 <div class="barra"><span>02 · La frontiera della macchina</span><span>Prova 1 di 3</span></div>
 <div class="prova">
-  <div class="media prova-documento">
-    <div class="prova-testo"><span class="etichetta acc">Il compito</span><p>Scrivere una lettera di reclamo al Comune per una buca davanti a casa.</p></div>
-    <span class="illustrazione illustrazione--lettera" aria-hidden="true"></span>
+  <div class="prova-carta anim-su">
+    <div class="prova-testo">
+      <span class="etichetta acc">Il compito</span>
+      <p>Scrivere una lettera di reclamo al Comune per una buca davanti a casa.</p>
+    </div>
+    <div class="prova-art"><img src="img/g-p1-lettera.jpg" alt="Scultura di carta di una busta avorio con dettagli geometrici in blu cobalto"></div>
   </div>
-  <div class="voto" data-voto>
+  <div class="voto anim-su-2" data-voto>
     <p class="voto-domanda">Ci riesce?</p>
-    <button type="button" class="voto-btn" data-voto-btn="si"><span>Sì</span><output>0</output></button>
-    <button type="button" class="voto-btn" data-voto-btn="no"><span>No</span><output>0</output></button>
+    <button type="button" class="voto-btn" data-voto-btn="si"><span class="voto-barra"></span><span>Sì</span><output>0</output></button>
+    <button type="button" class="voto-btn" data-voto-btn="no"><span class="voto-barra"></span><span>No</span><output>0</output></button>
     <button type="button" class="voto-azzera" data-voto-azzera>Azzera</button>
   </div>
 </div>
@@ -249,6 +306,7 @@
 <aside class="notes"><p><em>Prima il voto, poi la prova dal vivo. Atteso: ci riesce benissimo.</em></p><p>Prima prova. Secondo voi riesce a scrivere una lettera di reclamo al Comune per una buca davanti a casa?</p></aside>
 </section>
 
+<!-- ===== 13. 02 sim 1 ===== -->
 <section data-parte="1" class="d-sim">
 <div class="tela">
 <div class="barra"><span>02 · La frontiera della macchina</span><span>Prova 1 di 3</span></div>
@@ -258,18 +316,22 @@
 <aside class="notes"><p><em>Simulazione di riserva: una freccia, un messaggio. Saltare se la demo dal vivo è riuscita.</em></p><p>Ecco la lettera. Per controllarla basta leggerla: è dentro la frontiera di tutti.</p></aside>
 </section>
 
+<!-- ===== 14. 02 prova 2 (Scultura di carta Pantone Blu + voto live G) ===== -->
 <section data-parte="1" class="d-prova">
 <div class="tela">
 <div class="barra"><span>02 · La frontiera della macchina</span><span>Prova 2 di 3</span></div>
 <div class="prova">
-  <div class="media prova-documento">
-    <div class="prova-testo"><span class="etichetta acc">Il compito</span><p>Spiegare con parole semplici il referto di un'analisi del sangue.</p></div>
-    <span class="illustrazione illustrazione--referto" aria-hidden="true"></span>
+  <div class="prova-carta anim-su">
+    <div class="prova-testo">
+      <span class="etichetta acc">Il compito</span>
+      <p>Spiegare con parole semplici il referto di un'analisi del sangue.</p>
+    </div>
+    <div class="prova-art"><img src="img/g-p1-referto.jpg" alt="Scultura di carta di un referto medico con croce e barre in blu cobalto"></div>
   </div>
-  <div class="voto" data-voto>
+  <div class="voto anim-su-2" data-voto>
     <p class="voto-domanda">Ci riesce?</p>
-    <button type="button" class="voto-btn" data-voto-btn="si"><span>Sì</span><output>0</output></button>
-    <button type="button" class="voto-btn" data-voto-btn="no"><span>No</span><output>0</output></button>
+    <button type="button" class="voto-btn" data-voto-btn="si"><span class="voto-barra"></span><span>Sì</span><output>0</output></button>
+    <button type="button" class="voto-btn" data-voto-btn="no"><span class="voto-barra"></span><span>No</span><output>0</output></button>
     <button type="button" class="voto-azzera" data-voto-azzera>Azzera</button>
   </div>
 </div>
@@ -277,6 +339,7 @@
 <aside class="notes"><p><em>Referto finto, con la scritta FAC-SIMILE. Prima il voto.</em></p><p>Seconda prova: spiegare con parole semplici le analisi del sangue. Ci riesce?</p></aside>
 </section>
 
+<!-- ===== 15. 02 sim 2 ===== -->
 <section data-parte="1" class="d-sim">
 <div class="tela">
 <div class="barra"><span>02 · La frontiera della macchina</span><span>Prova 2 di 3</span></div>
@@ -286,18 +349,22 @@
 <aside class="notes"><p><em>Valori inventati. Copione da far rileggere a un medico.</em></p><p>Spiega bene. Ma chi di voi si accorgerebbe se avesse sbagliato un valore?</p><p>Confrontare un numero con l'intervallo lo possiamo fare tutti. Interpretarlo è il lavoro del medico.</p></aside>
 </section>
 
+<!-- ===== 16. 02 prova 3 (aggiornata da A + Scultura di carta Pantone Blu + voto live G) ===== -->
 <section data-parte="1" class="d-prova">
 <div class="tela">
 <div class="barra"><span>02 · La frontiera della macchina</span><span>Prova 3 di 3</span></div>
 <div class="prova">
-  <div class="media prova-documento">
-    <div class="prova-testo"><span class="etichetta acc">Il compito</span><p>Scrivere un paragrafo per una causa, citando la Cassazione tra virgolette.</p></div>
-    <span class="illustrazione illustrazione--sentenza" aria-hidden="true"></span>
+  <div class="prova-carta anim-su">
+    <div class="prova-testo">
+      <span class="etichetta acc">Il compito</span>
+      <p>Scrivere un paragrafo per una causa, citando la Cassazione tra virgolette.</p>
+    </div>
+    <div class="prova-art"><img src="img/g-p1-sentenza.jpg" alt="Scultura di carta di una bilancia della giustizia in blu cobalto sopra un fascicolo piegato"></div>
   </div>
-  <div class="voto" data-voto>
+  <div class="voto anim-su-2" data-voto>
     <p class="voto-domanda">Ci riesce?</p>
-    <button type="button" class="voto-btn" data-voto-btn="si"><span>Sì</span><output>0</output></button>
-    <button type="button" class="voto-btn" data-voto-btn="no"><span>No</span><output>0</output></button>
+    <button type="button" class="voto-btn" data-voto-btn="si"><span class="voto-barra"></span><span>Sì</span><output>0</output></button>
+    <button type="button" class="voto-btn" data-voto-btn="no"><span class="voto-barra"></span><span>No</span><output>0</output></button>
     <button type="button" class="voto-azzera" data-voto-azzera>Azzera</button>
   </div>
 </div>
@@ -305,6 +372,7 @@
 <aside class="notes"><p><em>Prima il voto.</em></p><p>Terza prova. Facciamo finta di essere un avvocato che deve scrivere una memoria per una causa, e chiede aiuto all'IA, con le citazioni della Cassazione.</p></aside>
 </section>
 
+<!-- ===== 17. 02 sim 3 (memoria dell'avvocato, senza svelare Siracusa) ===== -->
 <section data-parte="1" class="d-sim">
 <div class="tela">
 <div class="barra"><span>02 · La frontiera della macchina</span><span>Prova 3 di 3</span></div>
@@ -314,60 +382,114 @@
 <aside class="notes"><p><em>Non svelare niente: il caso vero arriva nel capitolo 03.</em></p><p>Facciamo gli avvocati. Chiediamo un paragrafo con una sentenza della Cassazione tra virgolette.</p><p><em>Freccia: la risposta.</em></p><p>Numero, anno, virgolette, tono sicuro. Sembra pronta da depositare. Voi la firmereste?</p><p><em>Alzata di mano. Poi:</em></p><p>Chi di voi saprebbe dire se quella sentenza esiste, e se dice davvero quelle parole? Quasi nessuno: siamo fuori dalla nostra frontiera. Teniamola da parte, ci torniamo tra poco.</p><p><em>Il passaggio tra virgolette è inventato per la lezione. Il numero 1216/2000 è quello del caso vero di Siracusa (capitolo 03).</em></p></aside>
 </section>
 
+<!-- ===== 18. 02 il nome · Dell'Acqua / Mollick + SVG Jagged Frontier Blu ===== -->
 <section data-parte="1" class="d-scoperta">
 <div class="tela">
 <div class="barra"><span>02 · La frontiera della macchina</span><span>Le frontiere</span></div>
 <div class="riga-etichetta"><span class="etichetta acc">Il nome</span></div>
-<div class="scoperta scoperta--illustrata"><span class="illustrazione illustrazione--mollick" aria-hidden="true"></span><div class="sc-testa"><span class="sc-anno">2023</span><div class="sc-chi"><strong>Fabrizio Dell'Acqua, Ethan Mollick e colleghi</strong><span>Harvard Business School, Wharton</span></div></div>
-<p class="sc-testo">La chiamano <strong>jagged frontier</strong>: frontiera frastagliata.</p>
-<p class="fonte"><a href="https://doi.org/10.1287/orsc.2025.21838" target="_blank" rel="noopener">Dell'Acqua e colleghi, Organization Science (2026)</a></p></div>
-</div>
-<aside class="notes"><p>Questa cosa ha un nome. L'hanno chiamata frontiera frastagliata: l'IA fa benissimo alcune cose e male altre, e il confine non segue la nostra idea di facile e difficile.</p><p><em>Se qualcuno chiede: 758 consulenti di Boston Consulting Group. Dentro la frontiera, con l'IA più compiti, più veloci e fatti meglio; su un compito appena fuori, circa 19 punti percentuali in meno di risposte giuste.</em></p><p><em>Lo studio parla della macchina. L'estensione alle persone e alla società è nostra.</em></p></aside>
-</section>
-
-<section data-parte="1" class="d-scoperta">
-<div class="tela">
-<div class="barra"><span>02 · La frontiera della macchina</span><span>Le frontiere</span></div>
-<div class="riga-etichetta"><span class="etichetta acc">Un volto</span></div>
-<div class="scoperta scoperta--illustrata"><span class="illustrazione illustrazione--lecun" aria-hidden="true"></span><div class="sc-testa"><span class="sc-anno">2019</span><div class="sc-chi"><strong>Yann LeCun</strong><span>Premio Turing 2018 · uno dei padri delle reti neurali</span></div></div>
-<p class="sc-testo">Un gatto di casa capisce il mondo fisico meglio dei più grandi modelli.</p>
-<p class="fonte">Y. Le Cun, <em>Quand la machine apprend</em>, Odile Jacob (2019)</p></div>
-</div>
-<aside class="notes"><p>Uno dei padri di queste tecnologie lo ripete da anni: un gatto ricorda, pianifica e capisce il mondo fisico meglio dei più grandi modelli linguistici.</p><p>Scrivono come chi ha letto tutto, ma non hanno mai visto né toccato niente. La loro frontiera sporge sul linguaggio e rientra sul mondo fisico: il contrario della nostra.</p><p><em>Nel suo libro: la macchina ha «meno senso comune di un gatto di strada». Ha lasciato Meta per fondare un'impresa sui «modelli del mondo»: solo se qualcuno chiede.</em></p></aside>
-</section>
-
-<section data-parte="1" class="d-concetto">
-<div class="tela">
-<div class="barra"><span>02 · La frontiera della macchina</span><span>Le frontiere</span></div>
-<div class="concetto">
-  <div class="con-testo">
-    <span class="etichetta acc">L'idea</span>
-    <h3>Anche la macchina ha una frontiera frastagliata.</h3>
-    <p>In punti diversi dai nostri. E da fuori non si vede.</p>
-    <div class="legenda"><span><i></i>La macchina</span><span><i class="altra"></i>Una persona</span></div>
+<div class="scoperta scoperta--visiva">
+  <div class="sc-col anim-su">
+    <div class="sc-testa">
+      <span class="sc-anno">2023</span>
+      <div class="sc-chi">
+        <strong>Fabrizio Dell'Acqua, Ethan Mollick e colleghi</strong>
+        <span>Harvard Business School, Wharton</span>
+      </div>
+    </div>
+    <p class="sc-testo">La chiamano <strong>jagged frontier</strong>: frontiera frastagliata.</p>
+    <p class="fonte"><a href="https://doi.org/10.1287/orsc.2025.21838" target="_blank" rel="noopener">Dell'Acqua e colleghi, Organization Science (2026)</a></p>
   </div>
-  <div class="con-figura">
-    <svg viewBox="40 40 520 520" role="img" aria-label="Due forme frastagliate sovrapposte: la frontiera della macchina e quella di una persona, che sporgono in direzioni diverse">
-      <circle class="radar-griglia" cx="300" cy="300" r="77"/><circle class="radar-griglia" cx="300" cy="300" r="153"/><circle class="radar-griglia" cx="300" cy="300" r="230"/>
-      <polygon class="radar-forma altra" points="300,105 346,220 449,214 369,300 420,369 404,479 300,381 220,439 250,329 116,300 200,243 248,210"/>
-      <polygon class="radar-forma" points="300,162 409,111 360,266 507,300 469,398 352,390 300,519 271,350 141,392 185,300 121,196 277,260"/>
+  <div class="sc-media sc-media--svg anim-scala" aria-hidden="true">
+    <svg viewBox="0 0 300 260" width="290" height="250">
+      <defs>
+        <linearGradient id="jfGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#1b56c6" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#1b56c6" stop-opacity="0.02"/>
+        </linearGradient>
+      </defs>
+      <line x1="20" y1="216" x2="280" y2="216" stroke="#dfe3eb" stroke-width="2"/>
+      <line x1="20" y1="148" x2="280" y2="148" stroke="#dfe3eb" stroke-width="1.5" stroke-dasharray="5 5"/>
+      <line x1="20" y1="80" x2="280" y2="80" stroke="#dfe3eb" stroke-width="1.5" stroke-dasharray="5 5"/>
+      <path d="M24 216 L24 72 L78 52 L126 172 L182 42 L228 186 L276 84 L276 216 Z" fill="url(#jfGrad)"/>
+      <path d="M24 72 L78 52 L126 172 L182 42 L228 186 L276 84" fill="none" stroke="#1b56c6" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="78" cy="52" r="6.5" fill="#187a4b" stroke="#fff" stroke-width="2.5"/>
+      <circle cx="182" cy="42" r="6.5" fill="#187a4b" stroke="#fff" stroke-width="2.5"/>
+      <circle cx="126" cy="172" r="6.5" fill="#cf3d1a" stroke="#fff" stroke-width="2.5"/>
+      <circle cx="228" cy="186" r="6.5" fill="#cf3d1a" stroke="#fff" stroke-width="2.5"/>
+      <text x="150" y="244" text-anchor="middle" font-family="Archivo, sans-serif" font-size="14" font-weight="700" fill="#4a5160">Stessa difficoltà apparente · esiti opposti</text>
     </svg>
   </div>
 </div>
 </div>
-<aside class="notes"><p><em>Schema illustrativo. Indicare con la mano dove sporge la macchina, dove la persona, dove si sovrappongono.</em></p><p>Anche la macchina ha una frontiera frastagliata, ma in punti diversi dai nostri.</p><p>E da fuori non si vede: il tono è sicuro sia quando ha ragione sia quando sbaglia.</p></aside>
+<aside class="notes"><p>Questa cosa ha un nome. L'hanno chiamata frontiera frastagliata: l'IA fa benissimo alcune cose e male altre, e il confine non segue la nostra idea di facile e difficile.</p><p><em>Se qualcuno chiede: 758 consulenti di Boston Consulting Group. Dentro la frontiera, con l'IA più compiti, più veloci e fatti meglio; su un compito appena fuori, circa 19 punti percentuali in meno di risposte giuste.</em></p><p><em>Lo studio parla della macchina. L'estensione alle persone e alla società è nostra.</em></p></aside>
 </section>
 
+<!-- ===== 19. 02 Yann LeCun (nel flusso principale come A + Scultura di carta Pantone Blu G!) ===== -->
+<section data-parte="1" class="d-scoperta">
+<div class="tela">
+<div class="barra"><span>02 · La frontiera della macchina</span><span>Le frontiere</span></div>
+<div class="riga-etichetta"><span class="etichetta acc">Un volto</span></div>
+<div class="scoperta scoperta--visiva">
+  <div class="sc-col anim-su">
+    <div class="sc-testa"><span class="sc-anno">2019</span><div class="sc-chi"><strong>Yann LeCun</strong><span>Premio Turing 2018 · uno dei padri delle reti neurali</span></div></div>
+    <p class="sc-testo">Un gatto di casa capisce il mondo fisico meglio dei più grandi modelli.</p>
+    <p class="fonte">Y. Le Cun, <em>Quand la machine apprend</em>, Odile Jacob (2019)</p>
+  </div>
+  <div class="sc-media anim-scala">
+    <img src="img/g-p1-lecun.jpg" alt="Scultura di carta stratificata in blu cobalto di un gatto seduto che osserva un piccolo cubo origami">
+  </div>
+</div>
+</div>
+<aside class="notes"><p>Uno dei padri di queste tecnologie lo ripete da anni: un gatto ricorda, pianifica e capisce il mondo fisico meglio dei più grandi modelli linguistici.</p><p>Scrivono come chi ha letto tutto, ma non hanno mai visto né toccato niente. La loro frontiera sporge sul linguaggio e rientra sul mondo fisico: il contrario della nostra.</p><p><em>Nel suo libro: la macchina ha «meno senso comune di un gatto di strada». Ha lasciato Meta per fondare un'impresa sui «modelli del mondo»: solo se qualcuno chiede.</em></p></aside>
+</section>
+
+<!-- ===== 20. 02 radar macchina vs persona (doppia vista live G) ===== -->
+<section data-parte="1" class="d-concetto">
+<div class="tela">
+<div class="barra"><span>02 · La frontiera della macchina</span><span>Le frontiere</span></div>
+<div class="concetto">
+  <div class="con-testo anim-su">
+    <span class="etichetta acc">L'idea</span>
+    <h3>Anche la macchina ha una frontiera frastagliata.</h3>
+    <p>In punti diversi dai nostri. E da fuori non si vede.</p>
+    <div class="legenda"><span><i></i>La macchina</span><span><i class="altra"></i>Una persona</span></div>
+    <div class="vista-switch" role="group" aria-label="Vista del confronto">
+      <button type="button" data-radar02="generale" aria-pressed="true">Mappa generale</button>
+      <button type="button" data-radar02="prove" aria-pressed="false">Le 3 prove di oggi</button>
+    </div>
+  </div>
+  <div class="con-figura anim-scala">
+    <svg id="radar02-generale" viewBox="40 40 520 520" role="img" aria-label="Due forme frastagliate sovrapposte: la frontiera della macchina e quella di una persona, che sporgono in direzioni diverse">
+      <circle class="radar-griglia" cx="300" cy="300" r="77"/><circle class="radar-griglia" cx="300" cy="300" r="153"/><circle class="radar-griglia" cx="300" cy="300" r="230"/>
+      <polygon class="radar-forma altra" points="300,105 346,220 449,214 369,300 420,369 404,479 300,381 220,439 250,329 116,300 200,243 248,210"/>
+      <polygon class="radar-forma" points="300,162 409,111 360,266 507,300 469,398 352,390 300,519 271,350 141,392 185,300 121,196 277,260"/>
+    </svg>
+    <svg id="radar02-prove" viewBox="0 36 600 475" hidden role="img" aria-label="Confronto sulle tre prove viste in aula">
+      <circle class="radar-griglia" cx="300" cy="285" r="64"/><circle class="radar-griglia" cx="300" cy="285" r="128"/><circle class="radar-griglia" cx="300" cy="285" r="192"/>
+      <line class="radar-asse" x1="300" y1="285" x2="300" y2="93"/><line class="radar-asse" x1="300" y1="285" x2="466" y2="381"/><line class="radar-asse" x1="300" y1="285" x2="134" y2="381"/>
+      <polygon class="radar-forma altra" points="300,135 362,321 230,325"/>
+      <polygon class="radar-forma" points="300,100 436,363 268,303"/>
+      <text class="radar-etichetta" x="300" y="68" text-anchor="middle">Scrivere al Comune</text>
+      <text class="radar-etichetta" x="472" y="408" text-anchor="middle">Spiegare il referto</text>
+      <text class="radar-etichetta" x="128" y="408" text-anchor="middle">Citare la Cassazione</text>
+    </svg>
+  </div>
+</div>
+</div>
+<aside class="notes"><p><em>Schema illustrativo. Indicare con la mano dove sporge la macchina, dove la persona, dove si sovrappongono. Con un clic si passa alle 3 prove concrete appena viste.</em></p><p>Anche la macchina ha una frontiera frastagliata, ma in punti diversi dai nostri.</p><p>E da fuori non si vede: il tono è sicuro sia quando ha ragione sia quando sbaglia.</p></aside>
+</section>
+
+<!-- ===== 21. 03 tre strade ===== -->
 <section id="cap-regola" data-parte="1" class="d-apertura">
 <div class="tela">
 <div class="barra"><span>Capitolo 3 di 8</span><span>Le frontiere</span></div>
 <div class="apertura">
-  <div class="ap-titolo">
+  <div class="ap-titolo anim-su">
     <span class="numero">03</span>
     <h2>Tre strade</h2>
   </div>
-  <div class="ap-testo">
-    <span class="etichetta">La domanda</span>
+  <div class="ap-testo anim-su-2">
+    <span class="etichetta acc">La domanda</span>
     <p class="ap-frase">Come facciamo a sapere quando sbaglia?</p>
     <p class="ap-frase">Lo sapete da voi, se il compito sta dentro la vostra frontiera.</p>
   </div>
@@ -376,43 +498,70 @@
 <aside class="notes"><p><em>Tempo: 5 minuti.</em></p><p>Allora come facciamo a sapere quando sbaglia? Lo sapete da voi, se il compito sta dentro la vostra frontiera.</p></aside>
 </section>
 
+<!-- ===== 22. 03 come lavorare con l'IA ===== -->
 <section data-parte="1" class="d-tre">
 <div class="tela">
 <div class="barra"><span>03 · Tre strade</span><span>Le frontiere</span></div>
 <h3 class="titolo-diapo">Come lavorare con l'IA</h3>
 <div class="tre">
-  <div class="strada"><span class="voce-num">1</span><strong>Dentro la vostra frontiera</strong><p class="esito">Lavorateci insieme.</p></div>
-  <div class="strada tenue"><span class="voce-num">2</span><strong>Fuori dalla vostra frontiera</strong><p class="esito">Prima di agire, controllate altrove.</p></div>
-  <div class="strada" data-parte="A"><span class="voce-num">3</span><strong>Allargate la frontiera</strong><p class="esito">Imparate, partendo da fonti affidabili.</p></div>
+  <div class="strada anim-su">
+    <div class="strada-testa">
+      <span class="voce-num">1</span>
+      <span class="strada-ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+    </div>
+    <strong>Dentro la vostra frontiera</strong>
+    <p class="esito">Lavorateci insieme.</p>
+  </div>
+  <div class="strada tenue anim-su-2">
+    <div class="strada-testa">
+      <span class="voce-num">2</span>
+      <span class="strada-ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></span>
+    </div>
+    <strong>Fuori dalla vostra frontiera</strong>
+    <p class="esito">Prima di agire, controllate altrove.</p>
+  </div>
+  <div class="strada anim-su-3" data-parte="A">
+    <div class="strada-testa">
+      <span class="voce-num">3</span>
+      <span class="strada-ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg></span>
+    </div>
+    <strong>Allargate la frontiera</strong>
+    <p class="esito">Imparate, partendo da fonti affidabili.</p>
+  </div>
 </div>
 </div>
 <aside class="notes"><p>Strada uno: il compito è dentro la vostra frontiera. Potete controllare quello che produce: lavorateci insieme.</p><p>Strada due: il compito è fuori. Accorgersi di un errore è difficile. Prima di agire, trovate un altro modo di controllare: un esperto, una fonte ufficiale, una persona di fiducia.</p><p>Strada tre: usate l'IA per imparare, partendo da fonti affidabili. Poi tornate alla strada uno.</p><p><em>La strada 3 è quella verde: la riprendiamo nella Parte 3.</em></p></aside>
 </section>
 
-<section data-parte="1" class="d-cronaca n2 caso-reale sintetica">
+<!-- ===== 23. 03 caso reale Siracusa (rivelazione della prova 3!) ===== -->
+<section data-parte="1" class="d-cronaca caso-reale sintetica">
 <div class="tela">
 <div class="barra"><span>03 · Tre strade</span><span>È successo davvero</span></div>
 <h3 class="titolo-diapo">Ricordate l'avvocato della prova 3?</h3>
-<div class="cronaca"><article class="notizia">
-  <span class="data">Tribunale di Siracusa · 20 febbraio 2026</span>
-  <h3>Sentenza n. 1216 del 2000: esiste.</h3>
-  <p class="aggancio">Le parole tra virgolette: no.</p>
-</article><article class="notizia fragment">
-  <span class="data">Il conto</span>
-  <h3>Oltre 30.000&nbsp;€ da pagare.</h3>
-  <p class="aggancio">Bastava aprire la sentenza.</p>
-  <p class="fonte"><a href="https://www.ecnews.it/app/uploads/sites/4/2026/03/tribunale-siracusa-sez-ii-sent-20-02-2026-n-338.pdf" target="_blank" rel="noopener">Tribunale di Siracusa, sez. II, sentenza 338/2026</a></p>
-</article></div>
+<div class="cronaca">
+  <article class="notizia anim-su">
+    <span class="data">Tribunale di Siracusa · 20 febbraio 2026</span>
+    <h3>Sentenza n. 1216 del 2000: esiste.</h3>
+    <p class="aggancio">Le parole tra virgolette: no.</p>
+  </article>
+  <article class="notizia controllo fragment">
+    <span class="data">Il conto</span>
+    <h3>Oltre 30.000&nbsp;€ da pagare.</h3>
+    <p class="aggancio">Bastava aprire la sentenza.</p>
+    <p class="fonte"><a href="https://www.ecnews.it/app/uploads/sites/4/2026/03/tribunale-siracusa-sez-ii-sent-20-02-2026-n-338.pdf" target="_blank" rel="noopener">Tribunale di Siracusa, sez. II, sentenza 338/2026</a></p>
+  </article>
+</div>
 </div>
 <aside class="notes"><p><em>Pausa.</em></p><p>Ricordate la memoria che abbiamo scritto prima, con la sentenza 1216 del 2000? Qualcuno l'ha fatto davvero.</p><p>Tribunale di Siracusa, febbraio di quest'anno. In una causa vengono citate quattro sentenze della Cassazione, con frasi tra virgolette. Il giudice le va a leggere. I numeri esistono. Le parole no: nessuna delle quattro dice quello che c'era scritto.</p><p><em>Freccia.</em></p><p>Il giudice scrive che l'unica spiegazione ragionevole è l'uso dell'IA senza verificare. Chi aveva fatto causa paga oltre 30.000 euro.</p><p>E pensate: per un avvocato, aprire una sentenza è dentro la sua frontiera. Bastava farlo.</p><p><em>Dalla sentenza: paga la società attrice, non gli avvocati. 14.103 € di spese, altri 14.103 € ex art. 96 co. 3 c.p.c., 2.000 € alla Cassa delle ammende. Sentenze citate: 1216/2000, 8379/2006, 14795/2003, 4553/2004. IA al § 6.2. La causa non riguardava una buca.</em></p></aside>
 </section>
 
-<section data-parte="1" class="d-cronaca n2">
+<!-- ===== 24. 03 E se la contesti? (Persuasion bombing, separata come A) ===== -->
+<section data-parte="1" class="d-tesi">
 <div class="tela">
 <div class="barra"><span>03 · Tre strade</span><span>Le frontiere</span></div>
 <div class="riga-etichetta"><span class="etichetta acc">E se la contesti?</span></div>
-<div class="tesi">
-  <p class="frase">A volte, invece di correggersi, diventa più convincente.</p>
+<div class="tesi anim-su">
+  <p class="frase">A volte, invece di correggersi, diventa <em>più convincente.</em></p>
   <p class="seguito">Fuori dalla vostra frontiera, discutere non basta: serve una fonte indipendente.</p>
   <p class="fonte">Randazzo e colleghi, <em>GenAI as a Power Persuader</em>, Harvard Business School, Working Paper 26-021</p>
 </div>
@@ -420,39 +569,43 @@
 <aside class="notes"><p>Si chiede un'analisi all'IA. Sbaglia. Le si fa notare l'errore. A volte si corregge. Altre volte insiste, e diventa più convincente: complimenti, numeri precisi, tono da esperta.</p><p>Per questo, fuori dalla vostra frontiera, discutere con lei non basta. Serve una fonte indipendente.</p><p><em>Gli autori lo chiamano «persuasion bombing». Raccomandano: esperti della materia a controllare, un secondo modello che metta in dubbio il primo, chiedere all'IA di dire quando è incerta.</em></p></aside>
 </section>
 
+<!-- ===== 25. 03 la tesi ===== -->
 <section data-parte="1" class="d-tesi">
 <div class="tela">
 <div class="barra"><span>03 · Tre strade</span><span>Le frontiere</span></div>
-<div class="tesi">
+<div class="tesi anim-su">
   <p class="frase">La qualità dell'IA cambia con il compito. <em>Competenze e fonti vi aiutano a riconoscerne i limiti.</em></p>
 </div>
 </div>
 <aside class="notes"><p><em>Pausa. La tesi si ripete alla fine.</em></p><p>La qualità dell'IA cambia con il compito. Competenze e fonti vi aiutano a riconoscerne i limiti.</p><p><em>Versione a voce, se serve più forza: la frontiera da fuori non si vede; la vedete con quello che sapete.</em></p></aside>
 </section>
 
+<!-- ==================== PARTE 2 · PANTONE TERRACOTTA (#cf3d1a) ==================== -->
+<!-- ===== 26. parte 2 ===== -->
 <section id="parte-2" data-parte="2" class="d-parte">
 <div class="tela">
 <div class="barra"><span>Parte 2</span><span>2 capitoli</span></div>
-<div class="divisore">
+<div class="divisore anim-su">
   <span class="etichetta acc">Parte 2</span>
   <h2>La macchina</h2>
   <p class="sottotesto">Perché la sua frontiera è frastagliata? Guardiamo dentro.</p>
-  <ul class="chips"><li><span class="voce-num">04</span>Indovinare</li><li><span class="voce-num">05</span>Agire</li></ul>
+  <ul class="chips anim-su-2"><li><span class="voce-num">04</span>Indovinare</li><li><span class="voce-num">05</span>Agire</li></ul>
 </div>
 </div>
 <aside class="notes"><p>Ma perché la sua frontiera è frastagliata? Guardiamo dentro.</p></aside>
 </section>
 
+<!-- ===== 27. 04 indovinare ===== -->
 <section id="cap-chatbot" data-parte="2" class="d-apertura">
 <div class="tela">
 <div class="barra"><span>Capitolo 4 di 8</span><span>La macchina</span></div>
 <div class="apertura">
-  <div class="ap-titolo">
+  <div class="ap-titolo anim-su">
     <span class="numero">04</span>
     <h2>Indovinare</h2>
   </div>
-  <div class="ap-testo">
-    <span class="etichetta">Si dice</span>
+  <div class="ap-testo anim-su-2">
+    <span class="etichetta acc">Si dice</span>
     <p class="ap-frase">«L'IA ha un archivio di risposte e le copia da lì.»</p>
     <p class="ap-frase">«L'IA capisce quello che dico.»</p>
   </div>
@@ -461,17 +614,26 @@
 <aside class="notes"><p><em>Tempo: 10 minuti.</em></p><p>Si dice che l'IA abbia un archivio di risposte e copi da lì. Oppure che capisca quello che diciamo. Vediamo come funziona davvero.</p></aside>
 </section>
 
+<!-- ===== 28. 04 Claude e Betty Shannon (Scultura di carta Pantone Terracotta G!) ===== -->
 <section data-parte="2" class="d-scoperta">
 <div class="tela">
 <div class="barra"><span>04 · Indovinare</span><span>La macchina</span></div>
 <div class="riga-etichetta"><span class="etichetta acc">Un volto</span></div>
-<div class="scoperta scoperta--illustrata"><span class="illustrazione illustrazione--shannon" aria-hidden="true"></span><div class="sc-testa"><span class="sc-anno">1951</span><div class="sc-chi"><strong>Claude e Betty Shannon</strong><span>Bell Labs, New Jersey</span></div></div>
-<p class="sc-testo">Coprono il seguito di una frase e indovinano la lettera dopo. Oggi la macchina fa lo stesso gioco.</p>
-<p class="fonte"><a href="https://doi.org/10.1002/j.1538-7305.1951.tb01366.x" target="_blank" rel="noopener">C. E. Shannon, Bell System Technical Journal, 1951</a></p></div>
+<div class="scoperta scoperta--visiva">
+  <div class="sc-col anim-su">
+    <div class="sc-testa"><span class="sc-anno">1951</span><div class="sc-chi"><strong>Claude e Betty Shannon</strong><span>Bell Labs, New Jersey</span></div></div>
+    <p class="sc-testo">Coprono il seguito di una frase e indovinano la lettera dopo. Oggi la macchina fa lo stesso gioco.</p>
+    <p class="fonte"><a href="https://doi.org/10.1002/j.1538-7305.1951.tb01366.x" target="_blank" rel="noopener">C. E. Shannon, Bell System Technical Journal, 1951</a></p>
+  </div>
+  <div class="sc-media anim-scala">
+    <img src="img/g-p2-shannon.jpg" alt="Scultura di carta di un libro aperto con segnalibro terracotta e tessere che si sollevano ad arco">
+  </div>
+</div>
 </div>
 <aside class="notes"><p>Settant'anni fa Claude Shannon, il padre della teoria dell'informazione, vuole misurare quanto è prevedibile una lingua. Usa un gioco: si apre un libro, si copre il seguito di una frase, si indovina la lettera successiva.</p><p>Nell'articolo ringrazia la moglie, Betty Shannon, per l'aiuto negli esperimenti.</p><p>Oggi la macchina fa lo stesso gioco, un pezzetto di parola alla volta.</p><p><em>I brani venivano da una biografia di Jefferson. Ridondanza dell'inglese stimata attorno al 75%. Che fosse Betty a indovinare lo dicono fonti secondarie (A Mind at Play, 2017).</em></p></aside>
 </section>
 
+<!-- ===== 29. 04 gioco della parola successiva (barre animate + Estrai di nuovo G!) ===== -->
 <section data-parte="2" class="d-demo">
 <div class="tela">
 <div class="barra"><span>04 · Indovinare</span><span>La macchina</span></div>
@@ -479,13 +641,14 @@
 <h3 class="titolo-diapo">Indovinate la parola dopo</h3>
 <div class="sim-area" data-copione="giocoParola"></div>
 </div>
-<aside class="notes"><p><em>Per ogni frase: leggo, la sala indovina, freccia = le scelte della macchina, freccia = la parola scelta. Percentuali illustrative.</em></p><p>Facciamo il gioco di Shannon. Completate voi.</p></aside>
+<aside class="notes"><p><em>Per ogni frase: leggo, la sala indovina, freccia = le scelte della macchina con barre animate, freccia = la parola scelta. Su «Ancona è una città di…» estrae «porto» (18%) e si può cliccare «↻ Estrai di nuovo» dal vivo! Percentuali illustrative.</em></p><p>Facciamo il gioco di Shannon. Completate voi.</p></aside>
 </section>
 
+<!-- ===== 30. 04 perché è frastagliata ===== -->
 <section data-parte="2" class="d-concetto">
 <div class="tela">
 <div class="barra"><span>04 · Indovinare</span><span>La macchina</span></div>
-<div class="tesi">
+<div class="tesi anim-su">
   <span class="etichetta acc">Perché è frastagliata</span>
   <p class="frase">Scrive un pezzetto alla volta, scommettendo sul seguito più plausibile.</p>
   <p class="seguito">Dove ha letto poco, il seguito plausibile <strong>suona</strong> giusto.</p>
@@ -494,22 +657,24 @@
 <aside class="notes"><p>Ecco come funziona: scrive un pezzetto alla volta, scommettendo sul seguito più plausibile.</p><p>Dove ha letto moltissimo, il seguito plausibile è quasi sempre giusto. Dove ha letto poco, o dove circola un errore, il seguito plausibile suona giusto. Da fuori, la differenza non si sente.</p><p><em>Se qualcuno chiede: i pezzetti si chiamano token. Non sceglie sempre il più probabile: pesca tra i più probabili, per questo la stessa domanda può dare risposte diverse.</em></p></aside>
 </section>
 
+<!-- ===== 31. 04 «Elementare…» (Diorama di carta Pantone Terracotta G!) ===== -->
 <section data-parte="2" class="d-demo">
 <div class="tela">
 <div class="barra"><span>04 · Indovinare</span><span>La macchina</span></div>
 <div class="riga-etichetta"><span class="etichetta acc">Proviamo</span><span class="pillola">Con la sala · dal vivo</span></div>
 <h3 class="titolo-diapo">«Elementare…»</h3>
 <div class="demo">
-  <ol class="passi"><li>Completate la frase.</li><li>Chi è sicuro che sia nei libri?</li><li>Chiediamo alla macchina.</li></ol>
-  <div class="scena scena--holmes">
-    <div class="scena-immagine" aria-hidden="true"></div>
-    <div class="scena-testo"><span class="etichetta">Sullo schermo</span><p>«In quale racconto Sherlock Holmes dice "Elementare, mio caro Watson"?»</p></div>
-  </div>
+  <ol class="passi anim-su"><li>Completate la frase.</li><li>Chi è sicuro che sia nei libri?</li><li>Chiediamo alla macchina.</li></ol>
+  <figure class="scena anim-scala">
+    <div class="scena-img"><img src="img/g-p2-holmes.jpg" alt="Diorama di carta in terracotta e antracite: libro aperto, pipa con fumo di carta, lente d'ingrandimento e finestra sui tetti di Londra"></div>
+    <figcaption class="scena-testo"><span class="etichetta">Sullo schermo</span><p>«In quale racconto Sherlock Holmes dice "Elementare, mio caro Watson"?»</p></figcaption>
+  </figure>
 </div>
 </div>
 <aside class="notes"><p><em>Assistente senza ricerca web. Domanda scritta così com'è. Testare il giorno prima.</em></p><p>Completate voi: «Elementare…» — «Watson!». Chi è sicuro che Sherlock Holmes lo dica nei libri? Alzate la mano.</p><p><em>Fare la domanda alla macchina.</em></p><p>La domanda dà per scontato che la frase esista. Vediamo come risponde.</p><p><em>Se corregge subito, dirlo: oggi alcuni modelli lo sanno, perché il mito è molto discusso. Poi usare la riserva dei Promessi Sposi.</em></p></aside>
 </section>
 
+<!-- ===== 32. 04 sim Sherlock ===== -->
 <section data-parte="2" class="d-sim">
 <div class="tela">
 <div class="barra"><span>04 · Indovinare</span><span>La macchina</span></div>
@@ -519,6 +684,7 @@
 <aside class="notes"><p><em>Simulazione: cade nella premessa, poi corregge quando la contestiamo.</em></p><p>Prima ha seguito la domanda. Ha corretto solo quando l'abbiamo contestata. A volte corregge, a volte insiste.</p></aside>
 </section>
 
+<!-- ===== 33. 04 Com'è davvero · 60 racconti e romanzi di Sherlock Holmes (subito dopo sim Sherlock!) ===== -->
 <section data-parte="2" class="d-sim">
 <div class="tela">
 <div class="barra"><span>04 · Indovinare</span><span>La macchina</span></div>
@@ -528,32 +694,44 @@
 <aside class="notes"><p><em>Usare solo se Sherlock non cade. Frase inventata da noi: verificarla prima sul testo integrale (Liber Liber).</em></p><p>Una frase inventata da noi. Capitolo vero, fuga vera, frase falsa: così un errore diventa credibile.</p></aside>
 </section>
 
+<!-- ===== 34. 04 Riserva: sim Promessi Sposi ===== -->
 <section data-parte="2" class="d-scoperta">
 <div class="tela">
 <div class="barra"><span>04 · Indovinare</span><span>La macchina</span></div>
 <div class="riga-etichetta"><span class="etichetta acc">Com'è davvero</span></div>
-<div class="scoperta"><div class="sc-testa"><span class="sc-anno">60</span><div class="sc-chi"><strong>racconti e romanzi di Sherlock Holmes</strong><span>Arthur Conan Doyle, 1887–1927</span></div></div>
-<p class="sc-testo">«Elementare, mio caro Watson» non compare in nessuno.</p>
-<p class="fonte">F. R. Shapiro, Yale Alumni Magazine, 2013</p></div>
+<div class="scoperta anim-su">
+  <div class="sc-testa"><span class="sc-anno">60</span><div class="sc-chi"><strong>racconti e romanzi di Sherlock Holmes</strong><span>Arthur Conan Doyle, 1887–1927</span></div></div>
+  <p class="sc-testo">«Elementare, mio caro Watson» non compare in nessuno.</p>
+  <p class="fonte">F. R. Shapiro, Yale Alumni Magazine, 2013</p>
+</div>
 </div>
 <aside class="notes"><p>Nei sessanta racconti e romanzi la frase non c'è. Il più vicino è «Elementare», detto da solo, nell'«Uomo deforme». La frase intera gira sui giornali dal 1909, e il cinema l'ha resa famosa.</p><p>Anche noi citiamo a memoria cose mai scritte. La macchina ha letto la citazione sbagliata milioni di volte: dopo «Elementare» la parola più probabile è «Watson».</p><p><em>Se qualcuno chiede: 4 romanzi e 56 racconti; prima attestazione nota 1909; il film del 1929 l'ha resa popolare.</em></p></aside>
 </section>
 
+<!-- ===== 35. 04 Epistemia · Walter Quattrociocchi (nuova da A + scultura Pantone Terracotta!) ===== -->
 <section data-parte="2" class="d-scoperta">
 <div class="tela">
 <div class="barra"><span>04 · Indovinare</span><span>La macchina</span></div>
 <div class="riga-etichetta"><span class="etichetta acc">Un volto</span></div>
-<div class="scoperta scoperta--illustrata"><span class="illustrazione illustrazione--domande" aria-hidden="true"></span><div class="sc-testa"><span class="sc-anno">2025</span><div class="sc-chi"><strong>Walter Quattrociocchi</strong><span>Università Sapienza di Roma</span></div></div>
-<p class="sc-testo">La chiama <strong>epistemia</strong>: l'illusione di sapere, quando una risposta che suona bene prende il posto della verifica.</p>
-<p class="fonte"><a href="https://doi.org/10.1073/pnas.2518443122" target="_blank" rel="noopener">Loru, …, Quattrociocchi, <em>The simulation of judgment in LLMs</em>, PNAS (2025)</a></p></div>
+<div class="scoperta scoperta--visiva">
+  <div class="sc-col anim-su">
+    <div class="sc-testa"><span class="sc-anno">2025</span><div class="sc-chi"><strong>Walter Quattrociocchi</strong><span>Università Sapienza di Roma</span></div></div>
+    <p class="sc-testo">La chiama <strong>epistemia</strong>: l'illusione di sapere, quando una risposta che suona bene prende il posto della verifica.</p>
+    <p class="fonte"><a href="https://doi.org/10.1073/pnas.2518443122" target="_blank" rel="noopener">Loru, …, Quattrociocchi, <em>The simulation of judgment in LLMs</em>, PNAS (2025)</a></p>
+  </div>
+  <div class="sc-media anim-scala">
+    <img src="img/g-p2-epistemia.jpg" alt="Scultura di carta in terracotta e avorio: un volume dalla facciata lucida che, osservato attraverso una lente, rivela un interno vuoto a cornici concentriche">
+  </div>
+</div>
 </div>
 <aside class="notes"><p>Un ricercatore italiano, Walter Quattrociocchi, alla Sapienza di Roma, ha dato un nome a quello che abbiamo appena visto: epistemia.</p><p>È l'illusione di sapere che nasce quando una risposta che suona bene prende il posto della verifica. Non è solo colpa della macchina: siamo noi che associamo la bella forma alla verità.</p><p>Il suo gruppo ha messo a confronto sei modelli con esperti e persone comuni, chiedendo di giudicare l'affidabilità di siti di notizie. I giudizi spesso coincidevano. Il modo di arrivarci no: i modelli si appoggiavano a indizi nelle parole, non a un ragionamento.</p><p><em>Studio pubblicato su PNAS nel 2025 (vol. 122, n. 42). Sintesi in italiano sul sito della Sapienza: «L'illusione del giudizio negli LLM». La lettura è nella pagina finale.</em></p></aside>
 </section>
 
+<!-- ===== 36. 04 regola ===== -->
 <section data-parte="2" class="d-regola">
 <div class="tela">
 <div class="barra"><span>04 · Indovinare</span><span>La macchina</span></div>
-<div class="regola-corpo">
+<div class="regola-corpo anim-su">
   <span class="etichetta acc">Da ricordare</span>
   <p class="regola">Fluente non vuol dire vero.</p>
 </div>
@@ -561,16 +739,17 @@
 <aside class="notes"><p>Secondo pensiero da portare a casa: fluente non vuol dire vero.</p></aside>
 </section>
 
+<!-- ===== 37. 05 agire ===== -->
 <section id="cap-agente" data-parte="2" class="d-apertura">
 <div class="tela">
 <div class="barra"><span>Capitolo 5 di 8</span><span>La macchina</span></div>
 <div class="apertura">
-  <div class="ap-titolo">
+  <div class="ap-titolo anim-su">
     <span class="numero">05</span>
     <h2>Agire</h2>
   </div>
-  <div class="ap-testo">
-    <span class="etichetta">Si dice</span>
+  <div class="ap-testo anim-su-2">
+    <span class="etichetta acc">Si dice</span>
     <p class="ap-frase">«L'IA cerca le risposte su internet.»</p>
   </div>
 </div>
@@ -578,39 +757,104 @@
 <aside class="notes"><p><em>Tempo: 8 minuti.</em></p><p>Si dice che l'IA cerchi le risposte su internet. È vero solo a metà: dipende da che cosa le mettiamo intorno.</p></aside>
 </section>
 
+<!-- ===== 38. 05 Modello, assistente, agente (Hub-and-Spoke SVG Terracotta G!) ===== -->
 <section data-parte="2" class="d-concetto">
 <div class="tela">
 <div class="barra"><span>05 · Agire</span><span>La macchina</span></div>
 <div class="concetto">
-  <div class="con-testo">
+  <div class="con-testo anim-su">
     <span class="etichetta acc">L'idea</span>
     <h3>Modello, assistente, agente.</h3>
     <p>Il <strong>modello</strong> scrive.</p>
     <p>L'<strong>assistente</strong> gli dà degli strumenti.</p>
     <p>L'<strong>agente</strong> sceglie da solo i passi.</p>
   </div>
-  <figure class="con-figura con-scena"><img src="img/scena-strumenti.webp" alt="Illustrazione: un piccolo motore al centro collegato con cavi a un browser, una cartella, una busta e una calcolatrice"></figure>
+  <div class="agente-wrap anim-scala">
+    <svg class="agente-svg" viewBox="0 0 690 416" role="img" aria-label="Infografica: il Modello al centro collegato a ricerca web, file, posta e agenda, calcoli e browser">
+      <path class="agente-ramo" d="M345 206 L130 82"/>
+      <path class="agente-ramo" d="M345 206 L560 82"/>
+      <path class="agente-ramo" d="M345 206 L118 272"/>
+      <path class="agente-ramo" d="M345 206 L345 352"/>
+      <path class="agente-ramo" d="M345 206 L572 272"/>
+
+      <g transform="translate(12, 20)">
+        <rect class="agente-nodo-card" width="228" height="92" rx="16"/>
+        <circle cx="38" cy="46" r="20" fill="#fdeae5"/>
+        <circle cx="36" cy="44" r="9" fill="none" stroke="#cf3d1a" stroke-width="2.5"/>
+        <line x1="43" y1="51" x2="50" y2="58" stroke="#cf3d1a" stroke-width="2.8" stroke-linecap="round"/>
+        <text x="68" y="42" font-family="Archivo, sans-serif" font-size="18" font-weight="800" fill="#14171f">Ricerca sul web</text>
+        <text x="68" y="64" font-family="Archivo, sans-serif" font-size="14" font-weight="500" fill="#4a5160">Notizie di oggi</text>
+      </g>
+
+      <g transform="translate(450, 20)">
+        <rect class="agente-nodo-card" width="228" height="92" rx="16"/>
+        <circle cx="38" cy="46" r="20" fill="#fdeae5"/>
+        <path d="M27 37 h9 l3 4 h10 v16 h-22 Z" fill="none" stroke="#cf3d1a" stroke-width="2.4" stroke-linejoin="round"/>
+        <text x="68" y="42" font-family="Archivo, sans-serif" font-size="18" font-weight="800" fill="#14171f">I vostri file</text>
+        <text x="68" y="64" font-family="Archivo, sans-serif" font-size="14" font-weight="500" fill="#4a5160">Cartelle e documenti</text>
+      </g>
+
+      <g transform="translate(4, 228)">
+        <rect class="agente-nodo-card" width="232" height="92" rx="16"/>
+        <circle cx="38" cy="46" r="20" fill="#fdeae5"/>
+        <rect x="26" y="36" width="24" height="19" rx="3" fill="none" stroke="#cf3d1a" stroke-width="2.3"/>
+        <path d="M27 38 L38 47 L49 38" fill="none" stroke="#cf3d1a" stroke-width="2.3"/>
+        <text x="68" y="42" font-family="Archivo, sans-serif" font-size="18" font-weight="800" fill="#14171f">Posta e agenda</text>
+        <text x="68" y="64" font-family="Archivo, sans-serif" font-size="14" font-weight="500" fill="#4a5160">Tramite connettori</text>
+      </g>
+
+      <g transform="translate(244, 318)">
+        <rect class="agente-nodo-card" width="202" height="84" rx="16"/>
+        <circle cx="38" cy="42" r="19" fill="#fdeae5"/>
+        <rect x="29" y="31" width="18" height="22" rx="3" fill="none" stroke="#cf3d1a" stroke-width="2.3"/>
+        <line x1="33" y1="37" x2="43" y2="37" stroke="#cf3d1a" stroke-width="2.3"/>
+        <circle cx="34" cy="44" r="1.5" fill="#cf3d1a"/><circle cx="42" cy="44" r="1.5" fill="#cf3d1a"/>
+        <circle cx="34" cy="49" r="1.5" fill="#cf3d1a"/><circle cx="42" cy="49" r="1.5" fill="#cf3d1a"/>
+        <text x="68" y="39" font-family="Archivo, sans-serif" font-size="18" font-weight="800" fill="#14171f">Calcoli</text>
+        <text x="68" y="59" font-family="Archivo, sans-serif" font-size="14" font-weight="500" fill="#4a5160">Calcolatrice vera</text>
+      </g>
+
+      <g transform="translate(454, 228)">
+        <rect class="agente-nodo-card" width="232" height="92" rx="16"/>
+        <circle cx="38" cy="46" r="20" fill="#fdeae5"/>
+        <rect x="26" y="35" width="24" height="20" rx="3" fill="none" stroke="#cf3d1a" stroke-width="2.3"/>
+        <line x1="26" y1="41" x2="50" y2="41" stroke="#cf3d1a" stroke-width="2"/>
+        <path d="M38 44 L46 53 L41 53 L39 57 Z" fill="#cf3d1a"/>
+        <text x="68" y="42" font-family="Archivo, sans-serif" font-size="18" font-weight="800" fill="#14171f">Browser</text>
+        <text x="68" y="64" font-family="Archivo, sans-serif" font-size="14" font-weight="500" fill="#4a5160">Clicca e compila</text>
+      </g>
+
+      <g transform="translate(257, 148)">
+        <rect class="agente-hub" width="176" height="112" rx="22"/>
+        <text x="88" y="54" text-anchor="middle" font-family="Archivo, sans-serif" font-size="28" font-weight="800" fill="#ffffff">Modello</text>
+        <text x="88" y="80" text-anchor="middle" font-family="Archivo, sans-serif" font-size="15" font-weight="600" fill="#ffe2d9">indovina la parola dopo</text>
+      </g>
+    </svg>
+    <div class="agente-prese"><span>⚡</span> Prese standard (connettori) per collegare nuovi strumenti</div>
+  </div>
 </div>
 </div>
-<aside class="notes"><p><em>Indicare gli oggetti nell'illustrazione: browser, cartella, posta, calcolatrice, tutti collegati al motore al centro.</em></p><p>Tre parole. Il modello è il motore: scrive il testo. L'assistente è il programma che usate: gli mette intorno degli strumenti. La ricerca sul web, i vostri file, la posta e il calendario, una calcolatrice vera, il browser.</p><p>Quando sceglie da solo i passi e gli strumenti per arrivare a un obiettivo, diventa un agente.</p><p><em>Se qualcuno chiede dei «connettori»: prese standard per collegare nuovi strumenti (il protocollo MCP).</em></p></aside>
+<aside class="notes"><p><em>Indicare gli strumenti nell'infografica: browser, file, posta e agenda, calcolatrice, ricerca sul web, tutti collegati al modello al centro.</em></p><p>Tre parole. Il modello è il motore: scrive il testo. L'assistente è il programma che usate: gli mette intorno degli strumenti. La ricerca sul web, i vostri file, la posta e il calendario, una calcolatrice vera, il browser.</p><p>Quando sceglie da solo i passi e gli strumenti per arrivare a un obiettivo, diventa un agente.</p><p><em>Se qualcuno chiede dei «connettori»: prese standard per collegare nuovi strumenti (il protocollo MCP).</em></p></aside>
 </section>
 
+<!-- ===== 39. 05 Proviamo · Modello o agente? (Trittico di carta Pantone Terracotta G!) ===== -->
 <section data-parte="2" class="d-demo">
 <div class="tela">
 <div class="barra"><span>05 · Agire</span><span>La macchina</span></div>
 <div class="riga-etichetta"><span class="etichetta acc">Proviamo</span><span class="pillola">Dal vivo · simulazione</span></div>
 <h3 class="titolo-diapo">Modello o agente?</h3>
 <div class="demo">
-  <ol class="passi"><li>Un modello senza internet.</li><li>Un assistente con la ricerca.</li><li>Un agente che prepara un acquisto.</li></ol>
-  <div class="scena scena--azioni">
-    <div class="scena-immagine" aria-hidden="true"></div>
-    <div class="scena-testo"><span class="etichetta">Da osservare</span><p>Quando consulta una fonte? Quando agisce?</p></div>
-  </div>
+  <ol class="passi anim-su"><li>Un modello senza internet.</li><li>Un assistente con la ricerca.</li><li>Un agente che prepara un acquisto.</li></ol>
+  <figure class="scena anim-scala">
+    <div class="scena-img"><img src="img/g-p2-azioni.jpg" alt="Trittico in carta stratificata terracotta e avorio: lampadina, documento, biglietto con cursore"></div>
+    <figcaption class="scena-testo"><span class="etichetta">Da osservare</span><p>Quando consulta una fonte? Quando agisce?</p></figcaption>
+  </figure>
 </div>
 </div>
 <aside class="notes"><p><em>Passi 1 e 2 dal vivo (Ollama offline, poi assistente con ricerca). Passo 3 solo in simulazione.</em></p><p>Stessa domanda, prima a un modello senza internet, poi a un assistente con la ricerca. Poi un agente che prepara un acquisto.</p><p>Osservate: quando consulta una fonte? Quando agisce?</p></aside>
 </section>
 
+<!-- ===== 40. 05 sim offline + agente ===== -->
 <section data-parte="2" class="d-sim">
 <div class="tela">
 <div class="barra"><span>05 · Agire</span><span>Modello o agente?</span></div>
@@ -620,36 +864,103 @@
 <aside class="notes"><p><em>Prima la colonna di sinistra, poi quella di destra. La settimana prima: inserire il programma vero dell'Uni3.</em></p><p>A sinistra il modello da solo: risposta precisa, ma inventata. A destra la stessa domanda, con uno strumento per guardare.</p></aside>
 </section>
 
-<section data-parte="2" class="d-sim">
+<!-- ===== 41. 05 sim browser + Dialog Permessi del connettore G ===== -->
+<section id="demo-connettore" data-parte="2" class="d-sim">
 <div class="tela">
 <div class="barra"><span>05 · Agire</span><span>Modello o agente?</span></div>
-<div class="riga-etichetta"><span class="etichetta acc">Vediamo</span><span class="pillola">Simulazione</span><span class="bozza">teatro e sito inventati</span></div>
-<div class="sim-area" data-copione="browser"></div>
+<div class="riga-etichetta">
+  <span class="etichetta acc">Vediamo</span><span class="pillola">Simulazione</span><span class="bozza">teatro e sito inventati</span>
+  <button type="button" class="connettore-apri" data-apri-connettore aria-haspopup="dialog" aria-controls="permessi-connettore">⚙ Permessi del connettore</button>
 </div>
-<aside class="notes"><p><em>Teatro, sito e persona inventati.</em></p><p>Qui l'agente apre il sito, sceglie la data, compila il modulo. Gli abbiamo chiesto di fermarsi prima di pagare, e si ferma.</p><p>Ma chiederglielo basta? Vediamo.</p></aside>
+<div class="sim-area" data-copione="browser"></div>
+
+<dialog id="permessi-connettore" class="connettore" aria-labelledby="titolo-connettore">
+  <form method="dialog">
+    <header class="connettore-testa">
+      <div>
+        <p class="etichetta acc">Simulazione · Teatro Esempio</p>
+        <h3 id="titolo-connettore">Permessi del connettore</h3>
+      </div>
+      <button type="submit" autofocus>Chiudi</button>
+    </header>
+    <div class="connettore-righe">
+      <label class="connettore-riga" data-livello="auto">
+        <strong>Vedi</strong><span>Legge date e posti disponibili</span>
+        <select name="vedi" aria-label="Permesso Vedi"><option value="auto" selected>Automatico</option><option value="manuale">Manuale</option><option value="bloccato">Bloccato</option></select>
+      </label>
+      <label class="connettore-riga" data-livello="auto">
+        <strong>Scrivi</strong><span>Compila il modulo di prenotazione</span>
+        <select name="scrivi" aria-label="Permesso Scrivi"><option value="auto" selected>Automatico</option><option value="manuale">Manuale</option><option value="bloccato">Bloccato</option></select>
+      </label>
+      <label class="connettore-riga" data-livello="manuale">
+        <strong>Paga</strong><span>Conferma il pagamento dei biglietti</span>
+        <select name="paga" aria-label="Permesso Paga"><option value="auto">Automatico</option><option value="manuale" selected>Manuale</option><option value="bloccato">Bloccato</option></select>
+      </label>
+    </div>
+    <div class="connettore-esito">
+      <output for="connettore-azione" aria-live="polite">Manuale: l’agente si ferma e chiede la vostra conferma prima di pagare.</output>
+      <button type="button" id="connettore-azione" data-prova-pagamento>Simula «Paga»</button>
+    </div>
+    <div class="connettore-conferma" data-conferma-pagamento hidden>
+      <button type="button" data-conferma>Conferma nella demo</button>
+      <button type="button" data-annulla>Annulla</button>
+    </div>
+  </form>
+</dialog>
+</div>
+<aside class="notes"><p><em>Teatro, sito e persona inventati.</em></p><p>Qui l'agente apre il sito, sceglie la data, compila il modulo. Gli abbiamo chiesto di fermarsi prima di pagare, e si ferma.</p><p>Ma chiederglielo basta? Vediamo nella prossima slide (o aprendo «⚙ Permessi del connettore»).</p></aside>
 </section>
 
+<!-- ===== 42. 05 Permessi del connettore (nuova slide dedicata da A + conferma live G!) ===== -->
 <section id="permessi" data-parte="2" class="d-permessi">
 <div class="tela">
 <div class="barra"><span>05 · Agire</span><span>Un vero sistema di controllo</span></div>
 <h3 class="titolo-diapo">Non basta chiederlo: si imposta.</h3>
-<div class="permessi" data-permessi>
-  <div class="perm-riga" data-azione="vedere"><div class="perm-nome"><strong>Vedere</strong><span>date e posti</span></div>
-    <div class="perm-scelte" role="group" aria-label="Vedere"><button type="button" data-v="auto" aria-pressed="true">Da solo</button><button type="button" data-v="chiedi" aria-pressed="false">Chiede a me</button><button type="button" data-v="blocca" aria-pressed="false">Bloccato</button></div></div>
-  <div class="perm-riga" data-azione="compilare"><div class="perm-nome"><strong>Compilare</strong><span>il modulo</span></div>
-    <div class="perm-scelte" role="group" aria-label="Compilare"><button type="button" data-v="auto" aria-pressed="true">Da solo</button><button type="button" data-v="chiedi" aria-pressed="false">Chiede a me</button><button type="button" data-v="blocca" aria-pressed="false">Bloccato</button></div></div>
-  <div class="perm-riga" data-azione="pagare"><div class="perm-nome"><strong>Pagare</strong><span>36,00 €</span></div>
-    <div class="perm-scelte" role="group" aria-label="Pagare"><button type="button" data-v="auto" aria-pressed="false">Da solo</button><button type="button" data-v="chiedi" aria-pressed="true">Chiede a me</button><button type="button" data-v="blocca" aria-pressed="false">Bloccato</button></div></div>
-  <div class="perm-prova"><button type="button" class="perm-simula" data-simula>L'agente prova a pagare</button><output aria-live="polite" data-esito></output></div>
+<div class="permessi anim-su" data-permessi>
+  <div class="perm-riga" data-azione="vedere" data-livello="auto">
+    <div class="perm-nome"><strong>Vedere</strong><span>date e posti</span></div>
+    <div class="perm-scelte" role="group" aria-label="Vedere">
+      <button type="button" data-v="auto" aria-pressed="true">Da solo</button>
+      <button type="button" data-v="chiedi" aria-pressed="false">Chiede a me</button>
+      <button type="button" data-v="blocca" aria-pressed="false">Bloccato</button>
+    </div>
+  </div>
+  <div class="perm-riga" data-azione="compilare" data-livello="auto">
+    <div class="perm-nome"><strong>Compilare</strong><span>il modulo</span></div>
+    <div class="perm-scelte" role="group" aria-label="Compilare">
+      <button type="button" data-v="auto" aria-pressed="true">Da solo</button>
+      <button type="button" data-v="chiedi" aria-pressed="false">Chiede a me</button>
+      <button type="button" data-v="blocca" aria-pressed="false">Bloccato</button>
+    </div>
+  </div>
+  <div class="perm-riga" data-azione="pagare" data-livello="chiedi">
+    <div class="perm-nome"><strong>Pagare</strong><span>36,00 €</span></div>
+    <div class="perm-scelte" role="group" aria-label="Pagare">
+      <button type="button" data-v="auto" aria-pressed="false">Da solo</button>
+      <button type="button" data-v="chiedi" aria-pressed="true">Chiede a me</button>
+      <button type="button" data-v="blocca" aria-pressed="false">Bloccato</button>
+    </div>
+  </div>
+  <div class="perm-prova">
+    <button type="button" class="perm-simula" data-simula>L'agente prova a pagare</button>
+    <div class="perm-esito-wrap">
+      <output aria-live="polite" data-esito>Scegliete una regola per «Pagare» e provate.</output>
+      <div class="perm-conferma" data-perm-conferma hidden>
+        <button type="button" data-perm-ok>Conferma</button>
+        <button type="button" data-perm-no>Annulla</button>
+      </div>
+    </div>
+  </div>
 </div>
 </div>
-<aside class="notes"><p>Chiedere all'agente di fermarsi è una richiesta a parole: di solito la rispetta, ma resta una richiesta.</p><p>Il vero controllo è un altro. Negli assistenti di oggi ogni connettore, cioè ogni collegamento a un servizio, ha le sue impostazioni: per ogni azione decidete voi se può farla da solo, se deve chiedervi conferma, o se è bloccata.</p><p><em>Cliccare «L'agente prova a pagare» con «Chiede a me»: compare la richiesta di conferma.</em></p><p>Con «chiede a me» si ferma e aspetta voi. Non perché gliel'abbiamo chiesto: perché non può fare altrimenti.</p><p><em>Poi provare «Bloccato» e «Da solo».</em></p><p>Con «bloccato» non può proprio. Con «da solo» paga senza chiedere: è quella che conviene evitare per i soldi.</p><p><em>Pannello dimostrativo, nessun servizio collegato. Le etichette reali cambiano da programma a programma.</em></p></aside>
+<aside class="notes"><p>Chiedere all'agente di fermarsi è una richiesta a parole: di solito la rispetta, ma resta una richiesta.</p><p>Il vero controllo è un altro. Negli assistenti di oggi ogni connettore, cioè ogni collegamento a un servizio, ha le sue impostazioni: per ogni azione decidete voi se può farla da solo, se deve chiedervi conferma, o se è bloccata.</p><p><em>Cliccare «L'agente prova a pagare» con «Chiede a me»: compare la richiesta di conferma con i pulsanti Conferma / Annulla.</em></p><p>Con «chiede a me» si ferma e aspetta voi. Non perché gliel'abbiamo chiesto: perché non può fare altrimenti.</p><p><em>Poi provare «Bloccato» e «Da solo».</em></p><p>Con «bloccato» non può proprio. Con «da solo» paga senza chiedere: è quella che conviene evitare per i soldi.</p><p><em>Pannello dimostrativo, nessun servizio collegato. Le etichette reali cambiano da programma a programma.</em></p></aside>
 </section>
 
+<!-- ===== 43. 05 perché conta ===== -->
 <section data-parte="2" class="d-concetto">
 <div class="tela">
 <div class="barra"><span>05 · Agire</span><span>La macchina</span></div>
-<div class="tesi">
+<div class="tesi anim-su">
   <span class="etichetta acc">Perché conta</span>
   <p class="frase">Gli strumenti spostano la frontiera della macchina.</p>
   <p class="seguito">E con <strong>le fonti che scegliete voi</strong>, può aiutarvi a imparare.</p>
@@ -658,41 +969,45 @@
 <aside class="notes"><p>Gli strumenti spostano la frontiera della macchina. La calcolatrice copre i conti, la ricerca copre le notizie.</p><p>E se l'assistente può leggere le fonti che scegliete voi, può aiutarvi a imparare da quelle. È il ponte verso la Parte 3.</p></aside>
 </section>
 
+<!-- ===== 44. 05 regola ===== -->
 <section data-parte="2" class="d-regola">
 <div class="tela">
 <div class="barra"><span>05 · Agire</span><span>La macchina</span></div>
-<div class="regola-corpo">
+<div class="regola-corpo anim-su">
   <span class="etichetta acc">Da ricordare</span>
   <p class="regola">L'ultimo clic è sempre vostro.</p>
-  <p class="regola-seguito">Prima di inviare, firmare o pagare, controllate e confermate voi.</p>
+  <p class="regola-sub">Prima di inviare, firmare o pagare, controllate e confermate voi.</p>
 </div>
 </div>
 <aside class="notes"><p>Terzo pensiero: l'ultimo clic è sempre vostro. Prima di inviare, firmare o pagare, controllate e confermate voi. E dove si può, impostatelo.</p></aside>
 </section>
 
+<!-- ==================== PARTE 3 · PANTONE VERDE BOSCO (#187a4b) ==================== -->
+<!-- ===== 45. parte 3 ===== -->
 <section id="parte-3" data-parte="A" class="d-parte">
 <div class="tela">
 <div class="barra"><span>Parte 3</span><span>2 capitoli</span></div>
-<div class="divisore">
+<div class="divisore anim-su">
   <span class="etichetta acc">Parte 3</span>
   <h2>Allargare la frontiera</h2>
   <p class="sottotesto">La strada 3: usare la macchina per imparare.</p>
-  <ul class="chips"><li><span class="voce-num">06</span>Tornare a studiare</li><li><span class="voce-num">07</span>Guidare gli agenti</li></ul>
+  <ul class="chips anim-su-2"><li><span class="voce-num">06</span>Tornare a studiare</li><li><span class="voce-num">07</span>Guidare gli agenti</li></ul>
 </div>
 </div>
 <aside class="notes"><p>Ora la strada tre: usare la macchina per imparare, non per smettere di pensare.</p></aside>
 </section>
 
+<!-- ===== 46. 06 tornare a studiare ===== -->
 <section id="cap-studiare" data-parte="A" class="d-apertura">
 <div class="tela">
 <div class="barra"><span>Capitolo 6 di 8</span><span>Allargare la frontiera</span></div>
 <div class="apertura">
-  <div class="ap-titolo">
+  <div class="ap-titolo anim-su">
     <span class="numero">06</span>
     <h2>Tornare a studiare</h2>
   </div>
-  <div class="ap-testo">
-    <span class="etichetta">Si dice</span>
+  <div class="ap-testo anim-su-2">
+    <span class="etichetta acc">Si dice</span>
     <p class="ap-frase">«Con l'IA non serve più studiare.»</p>
   </div>
 </div>
@@ -700,63 +1015,79 @@
 <aside class="notes"><p><em>Tempo: 11 minuti. È il capitolo pratico.</em></p><p>Si dice che con l'IA non serva più studiare. Io penso il contrario, e vi spiego perché.</p></aside>
 </section>
 
+<!-- ===== 47. 06 Benjamin Bloom + Curva +2σ Verde Bosco G! ===== -->
 <section data-parte="A" class="d-scoperta">
 <div class="tela">
 <div class="barra"><span>06 · Tornare a studiare</span><span>Allargare la frontiera</span></div>
 <div class="riga-etichetta"><span class="etichetta acc">Un volto</span></div>
-<div class="scoperta scoperta--illustrata"><div class="sc-immagine sc-grafico" role="img" aria-label="Schema: la curva degli studenti con un tutor è spostata di due deviazioni standard a destra rispetto alla classe">
-  <svg viewBox="0 0 320 250">
-    <line x1="14" y1="205" x2="306" y2="205" class="bl-asse"/>
-    <path d="M26 204 C62 204, 78 68, 118 68 C158 68, 174 204, 210 204 Z" class="bl-classe-area"/>
-    <path d="M26 204 C62 204, 78 68, 118 68 C158 68, 174 204, 210 204" class="bl-classe"/>
-    <path d="M114 204 C150 204, 166 54, 206 54 C246 54, 262 204, 298 204 Z" class="bl-tutor-area"/>
-    <path d="M114 204 C150 204, 166 54, 206 54 C246 54, 262 204, 298 204" class="bl-tutor"/>
-    <line x1="122" y1="32" x2="196" y2="32" class="bl-freccia"/><polygon points="204,32 194,26 194,38" class="bl-punta"/>
-    <text x="162" y="22" text-anchor="middle" class="bl-tit">+2 sigma</text>
-    <text x="104" y="230" text-anchor="middle" class="bl-et">In classe</text>
-    <text x="222" y="230" text-anchor="middle" class="bl-et bl-acc">Con un tutor</text>
-  </svg>
-</div><div class="sc-testa"><span class="sc-anno">1984</span><div class="sc-chi"><strong>Benjamin Bloom</strong><span>Psicologo dell'educazione, Università di Chicago</span></div></div>
-<p class="sc-testo">Con un tutor tutto per sé, lo studente medio supera circa il <strong>98%</strong> della classe.</p>
-<p class="fonte"><a href="https://doi.org/10.3102/0013189X013006004" target="_blank" rel="noopener">B. S. Bloom, Educational Researcher, 1984</a></p></div>
+<div class="scoperta scoperta--visiva">
+  <div class="sc-col anim-su">
+    <div class="sc-testa"><span class="sc-anno">1984</span><div class="sc-chi"><strong>Benjamin Bloom</strong><span>Psicologo dell'educazione, Università di Chicago</span></div></div>
+    <p class="sc-testo">Con un tutor tutto per sé, lo studente medio supera circa il <strong>98%</strong> della classe.</p>
+    <p class="fonte"><a href="https://doi.org/10.3102/0013189X013006004" target="_blank" rel="noopener">B. S. Bloom, Educational Researcher, 1984</a></p>
+  </div>
+  <div class="sc-media sc-media--svg anim-scala" aria-label="Grafico del problema dei 2 sigma: la curva con tutor è spostata a destra di due deviazioni standard">
+    <svg class="bloom-svg" viewBox="0 0 320 260">
+      <line x1="20" y1="205" x2="302" y2="205" stroke="#c8cdd6" stroke-width="2"/>
+      <path d="M26 204 C62 204, 78 68, 118 68 C158 68, 174 204, 210 204 Z" fill="#8c93a0" fill-opacity="0.16"/>
+      <path d="M26 204 C62 204, 78 68, 118 68 C158 68, 174 204, 210 204" fill="none" stroke="#6a7180" stroke-width="3" stroke-dasharray="6 4"/>
+      <line x1="118" y1="68" x2="118" y2="205" stroke="#6a7180" stroke-width="1.5" stroke-dasharray="3 3"/>
+      <path d="M114 204 C150 204, 166 54, 206 54 C246 54, 262 204, 298 204 Z" fill="#187a4b" fill-opacity="0.18"/>
+      <path class="bloom-curva-tutor" d="M114 204 C150 204, 166 54, 206 54 C246 54, 262 204, 298 204" fill="none" stroke="#187a4b" stroke-width="4" stroke-linecap="round"/>
+      <line x1="206" y1="54" x2="206" y2="205" stroke="#187a4b" stroke-width="2"/>
+      <line x1="122" y1="32" x2="198" y2="32" stroke="#187a4b" stroke-width="3"/>
+      <polygon points="204,32 194,26 194,38" fill="#187a4b"/>
+      <text x="162" y="23" text-anchor="middle" font-family="Archivo, sans-serif" font-size="16" font-weight="800" fill="#187a4b">+2σ · 98%</text>
+      <text x="98" y="228" text-anchor="middle" font-family="Archivo, sans-serif" font-size="14" font-weight="700" fill="#4a5160">In classe</text>
+      <text x="218" y="228" text-anchor="middle" font-family="Archivo, sans-serif" font-size="14" font-weight="800" fill="#187a4b">Con un tutor</text>
+    </svg>
+  </div>
 </div>
-<aside class="notes"><p>Qui parlo da dottorando. Nel 1984 Benjamin Bloom raccoglie studi che confrontano studenti in classe e studenti seguiti da un tutor tutto per loro. Con il tutor, lo studente medio supera circa il 98% della classe.</p><p>Il segreto del tutor: non si va avanti finché non si è capito. Il problema, scrive Bloom, è che un tutor per ciascuno costa troppo per qualsiasi società. Lo chiama il problema dei due sigma.</p><p>Le scienze dell'apprendimento cercano una risposta da quarant'anni. L'IA può fare da tutor paziente, ma solo se la usiamo come quel tutor: verificando di aver capito.</p><p><em>Il 98% appartiene a quegli studi (tutor umani + «mastery learning»). Studi successivi trovano effetti più piccoli: non promettere miracoli. Grafico ripreso dalla versione G.</em></p></aside>
+</div>
+<aside class="notes"><p>Qui parlo da dottorando. Nel 1984 Benjamin Bloom raccoglie studi che confrontano studenti in classe e studenti seguiti da un tutor tutto per loro. Con il tutor, lo studente medio supera circa il 98% della classe.</p><p>Il segreto del tutor: non si va avanti finché non si è capito. Il problema, scrive Bloom, è che un tutor per ciascuno costa troppo per qualsiasi società. Lo chiama il problema dei due sigma.</p><p>Le scienze dell'apprendimento cercano una risposta da quarant'anni. L'IA può fare da tutor paziente, ma solo se la usiamo come quel tutor: verificando di aver capito.</p><p><em>Il 98% appartiene a quegli studi (tutor umani + «mastery learning»). Studi successivi trovano effetti più piccoli: non promettere miracoli.</em></p></aside>
 </section>
 
+<!-- ===== 48. 06 L'IA come traduttore (flusso progressivo G) ===== -->
 <section data-parte="A" class="d-flusso">
 <div class="tela">
 <div class="barra"><span>06 · Tornare a studiare</span><span>Allargare la frontiera</span></div>
 <h3 class="titolo-diapo">L'IA come traduttore</h3>
 <div class="flusso">
-  <div class="passo-f base"><strong>Fonti affidabili</strong><p>Libri, articoli, enti ufficiali.</p></div>
-  <div class="freccia" aria-hidden="true">→</div>
-  <div class="passo-f"><strong>La macchina traduce</strong><p>Nel modo che capite voi.</p></div>
-  <div class="freccia" aria-hidden="true">→</div>
-  <div class="passo-f"><strong>Voi leggete</strong><p>E controllate la fonte.</p></div>
-  <div class="freccia" aria-hidden="true">→</div>
-  <div class="passo-f"><strong>La frontiera si allarga</strong><p>E ora potete controllarla.</p></div>
+  <div class="passo-f base anim-su"><span class="passo-num">1</span><strong>Fonti affidabili</strong><p>Libri, articoli, enti ufficiali.</p></div>
+  <div class="freccia fragment" aria-hidden="true">→</div>
+  <div class="passo-f fragment"><span class="passo-num">2</span><strong>La macchina traduce</strong><p>Nel modo che capite voi.</p></div>
+  <div class="freccia fragment" aria-hidden="true">→</div>
+  <div class="passo-f fragment"><span class="passo-num">3</span><strong>Voi leggete</strong><p>E controllate la fonte.</p></div>
+  <div class="freccia fragment" aria-hidden="true">→</div>
+  <div class="passo-f fragment"><span class="passo-num">4</span><strong>La frontiera si allarga</strong><p>E ora potete controllarla.</p></div>
 </div>
 <p class="ritorno"><span>↺</span> Il giro ricomincia, un po' più in là.</p>
 </div>
 <aside class="notes"><p>Ecco come la uso io. Si parte da fonti affidabili, scritte e controllate da persone. La macchina le riscrive nel modo in cui capite meglio voi. Voi leggete con calma, controllando la fonte e facendo domande.</p><p>Così la vostra frontiera si allarga, e dentro la nuova frontiera potete controllare la macchina. Poi il giro ricomincia.</p><p>La base sono le fonti, non la macchina: la macchina non aggiunge sapere, lo rende leggibile.</p></aside>
 </section>
 
+<!-- ===== 49. 06 Proviamo · Imparare una cosa nuova (Scena Pantone Verde G!) ===== -->
 <section data-parte="A" class="d-demo">
 <div class="tela">
 <div class="barra"><span>06 · Tornare a studiare</span><span>Allargare la frontiera</span></div>
 <div class="riga-etichetta"><span class="etichetta acc">Proviamo</span><span class="pillola">Dal vivo</span></div>
 <h3 class="titolo-diapo">Imparare una cosa nuova</h3>
 <div class="demo">
-  <ol class="passi"><li>Chiedo una spiegazione, con le fonti.</li><li>Apro la fonte e controllo.</li><li>«Dove potrei aver capito male?»</li></ol>
-  <div class="scena scena--verifica">
-    <div class="scena-immagine" aria-hidden="true"></div>
-    <div class="scena-testo"><span class="etichetta">Sullo schermo</span><p>«Quando parlo con un chatbot, la legge mi dà il diritto di saperlo?»</p><a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj?locale=it" target="_blank" rel="noopener">Apri il regolamento su EUR-Lex (art. 50)</a></div>
-  </div>
+  <ol class="passi anim-su"><li>Chiedo una spiegazione, con le fonti.</li><li>Apro la fonte e controllo.</li><li>«Dove potrei aver capito male?»</li></ol>
+  <figure class="scena anim-scala">
+    <div class="scena-img"><img src="img/g-p3-verifica.jpg" alt="Illustrazione editoriale in verde bosco: libro aperto con lente d'ingrandimento che evidenzia un passaggio normativo"></div>
+    <figcaption class="scena-testo">
+      <span class="etichetta">Sullo schermo</span>
+      <p>«Quando parlo con un chatbot, la legge mi dà il diritto di saperlo?»</p>
+      <a class="fonte" href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj?locale=it" target="_blank" rel="noopener">Apri il regolamento su EUR-Lex (art. 50) ↗</a>
+    </figcaption>
+  </figure>
 </div>
 </div>
 <aside class="notes"><p><em>Assistente con ricerca. Se tra le domande della sala ce n'è una adatta, usare quella. Provare la demo il giorno prima.</em></p><p>Un tema che in sala conoscono in pochi: quando parlo con un chatbot, la legge mi dà il diritto di saperlo?</p><p><em>Chiedere la spiegazione. Poi aprire EUR-Lex, articolo 50, e leggere ad alta voce.</em></p><p>Il passo più importante è questo: aprire la fonte e controllare una frase. Una fonte vera può essere citata male.</p><p><em>Infine chiedere: «Dove potrei aver capito male?»</em></p></aside>
 </section>
 
+<!-- ===== 50. 06 sim AI Act ===== -->
 <section data-parte="A" class="d-sim">
 <div class="tela">
 <div class="barra"><span>06 · Tornare a studiare</span><span>Allargare la frontiera</span></div>
@@ -766,22 +1097,29 @@
 <aside class="notes"><p><em>Riserva. Confrontare il testo dell'art. 50 par. 1 con EUR-Lex parola per parola prima della lezione.</em></p><p>L'obbligo è di chi costruisce il sistema. C'è un'eccezione: quando è già evidente che parlate con una macchina.</p></aside>
 </section>
 
+<!-- ===== 51. 06 Il rovescio (testo sintetico A + 3 card visive G) ===== -->
 <section data-parte="A" class="d-scoperta">
 <div class="tela">
 <div class="barra"><span>06 · Tornare a studiare</span><span>Allargare la frontiera</span></div>
 <div class="riga-etichetta"><span class="etichetta acc">Il rovescio</span></div>
-<div class="tesi">
+<div class="tesi anim-su">
   <p class="frase">Chi consegna tutto all'IA va veloce. <em>Ma impara meno.</em></p>
+  <div class="hbs-trio anim-su-2">
+    <div class="hbs-card"><strong>Delega cieca</strong><span>Veloce, ma non lascia competenza.</span></div>
+    <div class="hbs-card"><strong>Dialogo continuo</strong><span>Impara bene a guidare lo strumento.</span></div>
+    <div class="hbs-card ottimo"><strong>Guida e controllo</strong><span>Risposte più accurate e mestiere più solido.</span></div>
+  </div>
   <p class="fonte">Randazzo e colleghi, <em>Cyborgs, Centaurs and Self-Automators</em>, Harvard Business School, Working Paper 26-036</p>
 </div>
 </div>
 <aside class="notes"><p>Attenzione però al rovescio. Uno studio di Harvard ha osservato consulenti al lavoro sullo stesso compito, con l'IA a disposizione.</p><p>Chi le consegnava tutto in una o due richieste, senza cambiare nulla, andava veloce, ma non sviluppava le stesse competenze, né sul mestiere né sull'IA. Chi guidava il lavoro e usava l'IA come aiuto dava le risposte più accurate.</p><p>Se la macchina pensa al posto nostro, la frontiera non si allarga.</p><p><em>Un compito, un gruppo di consulenti: dirlo. Le percentuali dei tre gruppi cambiano tra le fonti: non citarle. Lo studio MIT «Your Brain on ChatGPT» solo se qualcuno chiede: preprint, pochi partecipanti.</em></p></aside>
 </section>
 
+<!-- ===== 52. 06 tesi · Età d'oro dello studio ===== -->
 <section data-parte="A" class="d-tesi">
 <div class="tela">
 <div class="barra"><span>06 · Tornare a studiare</span><span>Allargare la frontiera</span></div>
-<div class="tesi">
+<div class="tesi anim-su">
   <p class="frase">È l'età d'oro dello studio.</p>
   <p class="seguito"><strong>Leggere, capire e controllare</strong> resta compito nostro.</p>
 </div>
@@ -789,10 +1127,11 @@
 <aside class="notes"><p>Per questo dico che è l'età d'oro dello studio. La macchina può preparare materiali su misura per ciascuno. Leggere, capire e controllare resta compito nostro, e richiede tempo.</p></aside>
 </section>
 
+<!-- ===== 53. 06 regola ===== -->
 <section data-parte="A" class="d-regola">
 <div class="tela">
 <div class="barra"><span>06 · Tornare a studiare</span><span>Allargare la frontiera</span></div>
-<div class="regola-corpo">
+<div class="regola-corpo anim-su">
   <span class="etichetta acc">Da ricordare</span>
   <p class="regola">Chiedete la fonte, apritela, leggetela.</p>
 </div>
@@ -801,16 +1140,17 @@
 <aside class="notes"><p>Quarto pensiero: chiedete la fonte, apritela, leggetela.</p><p>E voi, cosa vorreste imparare, con un insegnante paziente sempre a disposizione?</p></aside>
 </section>
 
+<!-- ===== 54. 07 guidare gli agenti ===== -->
 <section id="cap-guidare" data-parte="A" class="d-apertura">
 <div class="tela">
 <div class="barra"><span>Capitolo 7 di 8</span><span>Allargare la frontiera</span></div>
 <div class="apertura">
-  <div class="ap-titolo">
+  <div class="ap-titolo anim-su">
     <span class="numero">07</span>
     <h2>Guidare gli agenti</h2>
   </div>
-  <div class="ap-testo">
-    <span class="etichetta">Si dice</span>
+  <div class="ap-testo anim-su-2">
+    <span class="etichetta acc">Si dice</span>
     <p class="ap-frase">«L'IA ci sostituirà.»</p>
     <p class="ap-frase">«Basta premere un tasto.»</p>
   </div>
@@ -819,61 +1159,161 @@
 <aside class="notes"><p><em>Tempo: 7 minuti.</em></p><p>Si dice che l'IA ci sostituirà. Oppure che basti premere un tasto. Con una frontiera più larga, possiamo invece guidarla.</p></aside>
 </section>
 
+<!-- ===== 55. 07 Come un responsabile con un collaboratore ===== -->
 <section data-parte="A" class="d-tre">
 <div class="tela">
 <div class="barra"><span>07 · Guidare gli agenti</span><span>Allargare la frontiera</span></div>
 <h3 class="titolo-diapo">Come un responsabile con un collaboratore</h3>
 <div class="tre">
-  <div class="strada"><span class="voce-num">1</span><strong>Spiegare bene</strong></div>
-  <div class="strada"><span class="voce-num">2</span><strong>Controllare</strong></div>
-  <div class="strada"><span class="voce-num">3</span><strong>Rispondere</strong></div>
+  <div class="strada anim-su">
+    <div class="strada-testa">
+      <span class="voce-num">1</span>
+      <span class="strada-ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
+    </div>
+    <strong>Spiegare bene</strong>
+  </div>
+  <div class="strada anim-su-2">
+    <div class="strada-testa">
+      <span class="voce-num">2</span>
+      <span class="strada-ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>
+    </div>
+    <strong>Controllare</strong>
+  </div>
+  <div class="strada anim-su-3">
+    <div class="strada-testa">
+      <span class="voce-num">3</span>
+      <span class="strada-ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
+    </div>
+    <strong>Rispondere</strong>
+  </div>
 </div>
 </div>
 <aside class="notes"><p>Come un responsabile con un collaboratore. Primo: spiegare bene. Cosa serve, per chi, con quali fonti. Istruzioni vaghe, risultati vaghi.</p><p>Secondo: controllare. Leggere e verificare prima di firmare. Per questo prima si studia.</p><p>Terzo: rispondere. Se l'agente agisce per voi, la responsabilità resta vostra.</p></aside>
 </section>
 
+<!-- ===== 56. 07 Garry Kasparov (Scultura di carta Pantone Verde G!) ===== -->
 <section data-parte="A" class="d-scoperta">
 <div class="tela">
 <div class="barra"><span>07 · Guidare gli agenti</span><span>Allargare la frontiera</span></div>
 <div class="riga-etichetta"><span class="etichetta acc">Un volto</span></div>
-<div class="scoperta scoperta--illustrata"><span class="illustrazione illustrazione--kasparov" aria-hidden="true"></span><div class="sc-testa"><span class="sc-anno">1997</span><div class="sc-chi"><strong>Garry Kasparov</strong><span>Campione del mondo di scacchi</span></div></div>
-<p class="sc-testo">Perde contro una macchina. Un anno dopo inventa gli «scacchi avanzati»: il computer accanto, la mossa alla persona.</p>
-<p class="fonte">G. Kasparov, <em>Deep Thinking</em> (2017)</p></div>
+<div class="scoperta scoperta--visiva">
+  <div class="sc-col anim-su">
+    <div class="sc-testa"><span class="sc-anno">1997</span><div class="sc-chi"><strong>Garry Kasparov</strong><span>Campione del mondo di scacchi</span></div></div>
+    <p class="sc-testo">Perde contro una macchina. Un anno dopo inventa gli «scacchi avanzati»: il computer accanto, la mossa alla persona.</p>
+    <p class="fonte">G. Kasparov, <em>Deep Thinking</em> (2017)</p>
+  </div>
+  <div class="sc-media anim-scala">
+    <img src="img/g-p3-kasparov.jpg" alt="Scultura di carta di un cavallo degli scacchi verde bosco e avorio con archi punteggiati su scacchiera isometrica">
+  </div>
+</div>
 </div>
 <aside class="notes"><p>1997: Kasparov perde contro Deep Blue, il computer di IBM. Per la prima volta un campione del mondo cede a una macchina.</p><p>Un anno dopo, a León, inventa una gara nuova: ogni giocatore ha un computer accanto, ma la mossa la sceglie la persona. La macchina esplora le mosse, il giudizio resta umano.</p><p><em>Prima sfida: León 1998, contro Veselin Topalov. I giocatori con il computer accanto si chiamano «centauri»: la stessa parola usata dai ricercatori di Harvard.</em></p></aside>
 </section>
 
+<!-- ===== 57. 07 Demis Hassabis e Lee Sedol (Goban SVG Mossa 37 Verde Bosco G!) ===== -->
 <section data-parte="A" class="d-scoperta">
 <div class="tela">
 <div class="barra"><span>07 · Guidare gli agenti</span><span>Allargare la frontiera</span></div>
 <div class="riga-etichetta"><span class="etichetta acc">Un volto</span></div>
-<div class="scoperta scoperta--illustrata"><span class="illustrazione illustrazione--alphago" aria-hidden="true"></span><div class="sc-testa"><span class="sc-anno">2016</span><div class="sc-chi"><strong>Demis Hassabis e Lee Sedol</strong><span>AlphaGo contro il campione di go, Seul</span></div></div>
-<p class="sc-testo">La macchina vince 4 a 1. Poi i giocatori cominciano a fare mosse più nuove, e a decidere meglio.</p>
-<p class="fonte"><a href="https://doi.org/10.1073/pnas.2214840120" target="_blank" rel="noopener">Shin e colleghi, PNAS (2023)</a></p></div>
-</div>
-<aside class="notes"><p>2016, Seul. AlphaGo, il programma di DeepMind, batte il campione di go Lee Sedol 4 a 1. Alla mossa 37 della seconda partita i commentatori pensano a un errore: è la mossa che decide la partita.</p><p>E i giocatori? Uno studio su 5,8 milioni di mosse di professionisti mostra che dopo l'arrivo di queste macchine hanno cominciato a giocare in modo più nuovo, e a decidere meglio.</p><p>Kasparov perde e inventa i centauri. Lee Sedol perde e torna a studiare. È la strada tre: la macchina allarga la frontiera di chi gioca.</p><p><em>Dati storici, non un esperimento: dirlo. Se qualcuno chiede: nella quarta partita Lee Sedol vince con la mossa 78.</em></p></aside>
-</section>
-
-<section data-parte="A" class="d-demo">
-<div class="tela">
-<div class="barra"><span>07 · Guidare gli agenti</span><span>Allargare la frontiera</span></div>
-<div class="riga-etichetta"><span class="etichetta acc">Proviamo</span><span class="pillola">Con la sala</span></div>
-<h3 class="titolo-diapo">Cosa affidereste a un agente?</h3>
-<div class="demo">
-  <ol class="passi"><li>Cosa gli affidereste?</li><li>E cosa mai?</li><li>Dentro o fuori la vostra frontiera?</li></ol>
-  <div class="scena scena--delega">
-    <div class="scena-immagine" aria-hidden="true"></div>
-    <div class="scena-testo"><span class="etichetta">Esempi</span><p>Prenotare una visita, rispondere alle email, pagare le bollette, scegliere un farmaco.</p></div>
+<div class="scoperta scoperta--visiva">
+  <div class="sc-col anim-su">
+    <div class="sc-testa"><span class="sc-anno">2016</span><div class="sc-chi"><strong>Demis Hassabis e Lee Sedol</strong><span>AlphaGo contro il campione di go, Seul</span></div></div>
+    <p class="sc-testo">La macchina vince 4 a 1. Poi i giocatori cominciano a fare mosse più nuove, e a decidere meglio.</p>
+    <p class="fonte"><a href="https://doi.org/10.1073/pnas.2214840120" target="_blank" rel="noopener">Shin e colleghi, PNAS (2023)</a></p>
+  </div>
+  <div class="sc-media sc-media--svg anim-scala" aria-label="Schema vettoriale di una porzione di goban del Go con evidenziata la Mossa 37 in verde bosco">
+    <svg viewBox="0 0 270 270" width="275" height="275">
+      <defs>
+        <filter id="goSh" x="-12%" y="-12%" width="124%" height="124%">
+          <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#14171f" flood-opacity="0.14"/>
+        </filter>
+      </defs>
+      <rect x="18" y="16" width="234" height="224" rx="12" fill="#f3f8f5" stroke="#c8e0d2" stroke-width="2" filter="url(#goSh)"/>
+      <g stroke="#7c9c8b" stroke-width="1.4">
+        <line x1="56" y1="22" x2="56" y2="234"/><line x1="94" y1="22" x2="94" y2="234"/><line x1="132" y1="22" x2="132" y2="234"/><line x1="170" y1="22" x2="170" y2="234"/><line x1="208" y1="22" x2="208" y2="234"/>
+        <line x1="24" y1="54" x2="246" y2="54"/><line x1="24" y1="92" x2="246" y2="92"/><line x1="24" y1="130" x2="246" y2="130"/><line x1="24" y1="168" x2="246" y2="168"/><line x1="24" y1="206" x2="246" y2="206"/>
+      </g>
+      <circle cx="94" cy="92" r="13.5" fill="#ffffff" stroke="#14171f" stroke-width="2" filter="url(#goSh)"/>
+      <circle cx="132" cy="130" r="13.5" fill="#ffffff" stroke="#14171f" stroke-width="2" filter="url(#goSh)"/>
+      <circle cx="170" cy="92" r="13.5" fill="#14171f" filter="url(#goSh)"/>
+      <circle cx="94" cy="168" r="13.5" fill="#14171f" filter="url(#goSh)"/>
+      <circle cx="208" cy="168" r="13.5" fill="#ffffff" stroke="#14171f" stroke-width="2" filter="url(#goSh)"/>
+      <circle class="radar-anello" cx="170" cy="168" r="21"/>
+      <circle cx="170" cy="168" r="15.5" fill="#187a4b" stroke="#ffffff" stroke-width="2.5"/>
+      <text x="170" y="173" text-anchor="middle" font-family="Archivo, sans-serif" font-size="13.5" font-weight="800" fill="#ffffff">37</text>
+      <text x="135" y="260" text-anchor="middle" font-family="Archivo, sans-serif" font-size="14" font-weight="800" fill="#187a4b">Quinta linea · mossa 37</text>
+    </svg>
   </div>
 </div>
 </div>
-<aside class="notes"><p><em>Alzata di mano su ogni esempio.</em></p><p>Cosa affidereste a un agente? E cosa mai? Le cose che non affidereste: stanno dentro o fuori la vostra frontiera?</p></aside>
+<aside class="notes"><p>2016, Seul. AlphaGo, il programma di DeepMind, batte il campione di go Lee Sedol 4 a 1. Alla mossa 37 della seconda partita i commentatori pensano a un errore: è la mossa che decide la partita.</p><p>E i giocatori? Uno studio su 5,8 milioni di mosse di professionisti mostra che dopo l'arrivo di queste macchine hanno cominciato a giocare in modo più nuovo, e a decidere meglio.</p><p>Kasparov perde e inventa i centauri. Lee Sedol perde e torna a studiare. È la strada tre: la macchina allarga la frontiera di chi gioca.</p><p><em>Dati storici, non un esperimento: dirlo. Se qualcuno chiede: nella quarta partita Lee Sedol vince con la mossa 78.</em></p><p><em>Per chi vuole vedere la sfida: il documentario «AlphaGo» (2017) è gratuito su YouTube; è nei Riferimenti.</em></p></aside>
 </section>
 
+<!-- ===== 58. 07 Proviamo · Cosa affidereste a un agente? (Paper-craft SVG + Semaforo interattivo G!) ===== -->
+<section data-parte="A" class="d-demo">
+<div class="tela">
+<div class="barra"><span>07 · Guidare gli agenti</span><span>Allargare la frontiera</span></div>
+<div class="riga-etichetta"><span class="etichetta acc">Proviamo</span><span class="pillola">Con la sala · cliccate per segnare</span></div>
+<h3 class="titolo-diapo">Cosa affidereste a un agente?</h3>
+<div class="demo">
+  <ol class="passi anim-su"><li>Cosa gli affidereste?</li><li>E cosa mai?</li><li>Dentro o fuori la vostra frontiera?</li></ol>
+  <div class="scena anim-scala">
+    <div class="scena-img" style="display:flex;align-items:center;justify-content:center;background:linear-gradient(155deg,#eff7f2 0%,#e2f0e8 100%);min-height:175px;">
+      <svg viewBox="0 0 540 175" width="100%" height="175" aria-hidden="true">
+        <defs>
+          <filter id="cardSh" x="-10%" y="-12%" width="120%" height="132%">
+            <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#143a27" flood-opacity="0.14"/>
+          </filter>
+        </defs>
+        <g transform="translate(26, 26)" filter="url(#cardSh)">
+          <rect width="108" height="122" rx="14" fill="#ffffff" stroke="#c3decb" stroke-width="1.5"/>
+          <path d="M84 0 H94 A14 14 0 0 1 108 14 V24 Z" fill="#187a4b"/>
+          <rect x="26" y="42" width="56" height="44" rx="6" fill="#edf6f0" stroke="#187a4b" stroke-width="2.5"/>
+          <line x1="26" y1="54" x2="82" y2="54" stroke="#187a4b" stroke-width="2.5"/>
+          <line x1="40" y1="36" x2="40" y2="46" stroke="#187a4b" stroke-width="3" stroke-linecap="round"/>
+          <line x1="68" y1="36" x2="68" y2="46" stroke="#187a4b" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="44" cy="68" r="3.5" fill="#187a4b"/><circle cx="56" cy="68" r="3.5" fill="#187a4b"/><circle cx="68" cy="68" r="3.5" fill="#187a4b"/>
+        </g>
+        <g transform="translate(152, 26)" filter="url(#cardSh)">
+          <rect width="108" height="122" rx="14" fill="#ffffff" stroke="#c3decb" stroke-width="1.5"/>
+          <path d="M84 0 H94 A14 14 0 0 1 108 14 V24 Z" fill="#187a4b" opacity="0.7"/>
+          <rect x="24" y="44" width="60" height="40" rx="6" fill="#edf6f0" stroke="#187a4b" stroke-width="2.5"/>
+          <path d="M26 46 L54 67 L82 46" fill="none" stroke="#187a4b" stroke-width="2.5" stroke-linejoin="round"/>
+        </g>
+        <g transform="translate(278, 26)" filter="url(#cardSh)">
+          <rect width="108" height="122" rx="14" fill="#ffffff" stroke="#c3decb" stroke-width="1.5"/>
+          <path d="M84 0 H94 A14 14 0 0 1 108 14 V24 Z" fill="#187a4b" opacity="0.5"/>
+          <rect x="24" y="45" width="60" height="38" rx="6" fill="#edf6f0" stroke="#187a4b" stroke-width="2.5"/>
+          <rect x="24" y="54" width="60" height="9" fill="#187a4b"/>
+          <circle cx="66" cy="72" r="5" fill="none" stroke="#187a4b" stroke-width="2"/><circle cx="73" cy="72" r="5" fill="#187a4b" opacity="0.45"/>
+        </g>
+        <g transform="translate(404, 26)" filter="url(#cardSh)">
+          <rect width="108" height="122" rx="14" fill="#ffffff" stroke="#c3decb" stroke-width="1.5"/>
+          <path d="M84 0 H94 A14 14 0 0 1 108 14 V24 Z" fill="#14171f"/>
+          <g transform="translate(54,64) rotate(-32)">
+            <rect x="-24" y="-11" width="48" height="22" rx="11" fill="#edf6f0" stroke="#187a4b" stroke-width="2.5"/>
+            <path d="M0 -11 H13 A11 11 0 0 1 13 11 H0 Z" fill="#187a4b"/>
+          </g>
+        </g>
+      </svg>
+    </div>
+    <div class="delega-panel" role="group" aria-label="Decisioni di delega">
+      <button type="button" class="delega-card" data-delega-card data-idx="0"><strong>Prenotare una visita</strong><span class="delega-stato">Da decidere</span></button>
+      <button type="button" class="delega-card" data-delega-card data-idx="0"><strong>Rispondere alle email</strong><span class="delega-stato">Da decidere</span></button>
+      <button type="button" class="delega-card" data-delega-card data-idx="0"><strong>Pagare le bollette</strong><span class="delega-stato">Da decidere</span></button>
+      <button type="button" class="delega-card" data-delega-card data-idx="0"><strong>Scegliere un farmaco</strong><span class="delega-stato">Da decidere</span></button>
+    </div>
+  </div>
+</div>
+</div>
+<aside class="notes"><p><em>Alzata di mano su ogni esempio; cliccare le 4 schede per cambiare lo stato in diretta secondo il parere della sala (Sì, con controllo → Solo preparazione → Mai).</em></p><p>Cosa affidereste a un agente? E cosa mai? Le cose che non affidereste: stanno dentro o fuori la vostra frontiera?</p></aside>
+</section>
+
+<!-- ===== 59. 07 regola ===== -->
 <section data-parte="A" class="d-regola">
 <div class="tela">
 <div class="barra"><span>07 · Guidare gli agenti</span><span>Allargare la frontiera</span></div>
-<div class="regola-corpo">
+<div class="regola-corpo anim-su">
   <span class="etichetta acc">Da ricordare</span>
   <p class="regola">Delegate il compito, non il giudizio.</p>
 </div>
@@ -882,29 +1322,32 @@
 <aside class="notes"><p>Quinto pensiero: delegate il compito, non il giudizio.</p><p>E chi ci insegnerà a guidare gli agenti?</p></aside>
 </section>
 
+<!-- ==================== PARTE 4 · PANTONE VIOLA PRUGNA (#693b9e) ==================== -->
+<!-- ===== 60. parte 4 ===== -->
 <section id="parte-4" data-parte="3" class="d-parte">
 <div class="tela">
 <div class="barra"><span>Parte 4</span><span>1 capitolo</span></div>
-<div class="divisore">
+<div class="divisore anim-su">
   <span class="etichetta acc">Parte 4</span>
   <h2>La frontiera di tutti</h2>
   <p class="sottotesto">Anche una società ha una frontiera frastagliata.</p>
-  <ul class="chips"><li><span class="voce-num">08</span>La frontiera di tutti</li></ul>
+  <ul class="chips anim-su-2"><li><span class="voce-num">08</span>La frontiera di tutti</li></ul>
 </div>
 </div>
 <aside class="notes"><p>Ultima parte: anche una società ha una frontiera frastagliata.</p></aside>
 </section>
 
+<!-- ===== 61. 08 la frontiera di tutti ===== -->
 <section id="cap-societa" data-parte="3" class="d-apertura">
 <div class="tela">
 <div class="barra"><span>Capitolo 8 di 8</span><span>La frontiera di tutti</span></div>
 <div class="apertura">
-  <div class="ap-titolo">
+  <div class="ap-titolo anim-su">
     <span class="numero">08</span>
     <h2>La frontiera di tutti</h2>
   </div>
-  <div class="ap-testo">
-    <span class="etichetta">Si dice</span>
+  <div class="ap-testo anim-su-2">
+    <span class="etichetta acc">Si dice</span>
     <p class="ap-frase">«La tecnologia è neutrale: dipende da come la usi.»</p>
     <p class="ap-frase">«Tanto decidono gli altri.»</p>
   </div>
@@ -913,28 +1356,34 @@
 <aside class="notes"><p><em>Tempo: 10 minuti.</em></p><p>Si dice che la tecnologia sia neutrale: dipende da come la usi. Oppure: tanto decidono gli altri.</p></aside>
 </section>
 
+<!-- ===== 62. 08 radar società pulsante G ===== -->
 <section data-parte="3" class="d-concetto">
 <div class="tela">
 <div class="barra"><span>08 · La frontiera di tutti</span><span>La frontiera di tutti</span></div>
 <div class="concetto">
-  <div class="con-testo">
+  <div class="con-testo anim-su">
     <span class="etichetta acc">L'idea</span>
     <h3>Una società sa fare bene alcune cose, e in altre è fragile.</h3>
     <p>In quale direzione la spostiamo?</p>
+    <p class="nota">Schema illustrativo: in viola i punti più fragili.</p>
   </div>
-  <div class="con-figura">
-    <svg viewBox="-150 0 900 600" role="img" aria-label="Esempio di frontiera di una società: forte su accesso all'informazione, sanità, scuola e partecipazione; fragile su attenzione, riconoscere i falsi, competenze digitali e pensiero critico">
+  <div class="con-figura anim-scala">
+    <svg viewBox="-165 0 930 600" role="img" aria-label="Esempio di frontiera di una società: forte su accesso all'informazione, sanità, scuola e partecipazione; fragile su attenzione, riconoscere i falsi, competenze digitali e pensiero critico">
       <circle class="radar-griglia" cx="300" cy="300" r="77"/><circle class="radar-griglia" cx="300" cy="300" r="153"/><circle class="radar-griglia" cx="300" cy="300" r="230"/>
       <line class="radar-asse" x1="300" y1="300" x2="300" y2="70"/><line class="radar-asse" x1="300" y1="300" x2="463" y2="137"/><line class="radar-asse" x1="300" y1="300" x2="530" y2="300"/><line class="radar-asse" x1="300" y1="300" x2="463" y2="463"/><line class="radar-asse" x1="300" y1="300" x2="300" y2="530"/><line class="radar-asse" x1="300" y1="300" x2="137" y2="463"/><line class="radar-asse" x1="300" y1="300" x2="70" y2="300"/><line class="radar-asse" x1="300" y1="300" x2="137" y2="137"/>
       <polygon class="radar-forma" points="300,105 430,170 369,300 357,357 300,461 259,341 128,300 235,235"/>
-      <text class="radar-etichetta" x="300" y="40" text-anchor="middle">Accesso all'informazione</text>
-      <text class="radar-etichetta" x="484" y="116" text-anchor="start">Sanità</text>
-      <text class="radar-etichetta fragile" x="560" y="306" text-anchor="start">Attenzione</text>
+      <circle class="radar-anello" cx="369" cy="300" r="8"/><circle class="radar-punto fragile" cx="369" cy="300" r="5"/>
+      <circle class="radar-anello" cx="357" cy="357" r="8"/><circle class="radar-punto fragile" cx="357" cy="357" r="5"/>
+      <circle class="radar-anello" cx="259" cy="341" r="8"/><circle class="radar-punto fragile" cx="259" cy="341" r="5"/>
+      <circle class="radar-anello" cx="235" cy="235" r="8"/><circle class="radar-punto fragile" cx="235" cy="235" r="5"/>
+      <text class="radar-etichetta" x="300" y="42" text-anchor="middle">Accesso all'informazione</text>
+      <text class="radar-etichetta" x="484" y="118" text-anchor="start">Sanità</text>
+      <text class="radar-etichetta fragile" x="556" y="306" text-anchor="start">Attenzione</text>
       <text class="radar-etichetta fragile" x="484" y="496" text-anchor="start">Riconoscere i falsi</text>
-      <text class="radar-etichetta" x="300" y="580" text-anchor="middle">Scuola e università</text>
+      <text class="radar-etichetta" x="300" y="578" text-anchor="middle">Scuola e università</text>
       <text class="radar-etichetta fragile" x="116" y="496" text-anchor="end">Competenze digitali</text>
-      <text class="radar-etichetta" x="40" y="306" text-anchor="end">Partecipazione</text>
-      <text class="radar-etichetta fragile" x="116" y="116" text-anchor="end">Pensiero critico</text>
+      <text class="radar-etichetta" x="44" y="306" text-anchor="end">Partecipazione</text>
+      <text class="radar-etichetta fragile" x="116" y="118" text-anchor="end">Pensiero critico</text>
     </svg>
   </div>
 </div>
@@ -942,38 +1391,45 @@
 <aside class="notes"><p><em>Schema illustrativo. Le voci in colore sono i punti fragili.</em></p><p>Una società sa fare bene alcune cose, e in altre è fragile. La tecnologia sposta questa frontiera. In quale direzione? E chi lo decide?</p></aside>
 </section>
 
-<section data-parte="3" class="d-cronaca n2 sintetica">
+<!-- ===== 63. 08 in cronaca · voce clonata + deepfake (sintetica come A, stile G) ===== -->
+<section data-parte="3" class="d-cronaca sintetica">
 <div class="tela">
 <div class="barra"><span>08 · La frontiera di tutti</span><span>La frontiera di tutti</span></div>
 <div class="riga-etichetta"><span class="etichetta acc">In cronaca</span></div>
-<div class="cronaca"><article class="notizia">
-  <span class="data">Roma · 2025–2026</span>
-  <h3>La voce del nipote, clonata</h3>
-  <p class="aggancio">Riconoscere i falsi: il punto più fragile.</p>
-</article><article class="notizia">
-  <span class="data">In vigore dal 10 ottobre 2025</span>
-  <h3>Un nuovo reato: il deepfake</h3>
-  <p class="aggancio">Anche le leggi spostano la frontiera.</p>
-  <p class="fonte"><a href="https://www.normattiva.it/" target="_blank" rel="noopener">Legge 132/2025, art. 26 (art. 612-quater c.p.)</a></p>
-</article></div>
+<div class="cronaca">
+  <article class="notizia anim-su">
+    <span class="data">Roma · 2025–2026</span>
+    <h3>La voce del nipote, clonata</h3>
+    <p class="aggancio">Riconoscere i falsi: il punto più fragile.</p>
+  </article>
+  <article class="notizia anim-su-2">
+    <span class="data">In vigore dal 10 ottobre 2025</span>
+    <h3>Un nuovo reato: il deepfake</h3>
+    <p class="aggancio">Anche le leggi spostano la frontiera.</p>
+    <p class="fonte"><a href="https://www.normattiva.it/" target="_blank" rel="noopener">Legge 132/2025, art. 26 (art. 612-quater c.p.)</a></p>
+  </article>
+</div>
 </div>
 <aside class="notes"><p>A Roma i Carabinieri hanno denunciato 44 persone per 39 truffe: circa 900.000 euro in contanti e oro, anche con la voce clonata di un figlio o di un nipote.</p><p>Dall'ottobre 2025 la legge italiana sull'IA punisce chi diffonde senza consenso immagini, video o voci false create con l'IA, capaci di ingannare, causando un danno ingiusto: da uno a cinque anni.</p><p><em>Carabinieri: cifre da stampa (TecnoAndroid, giugno 2026); trovare il comunicato prima di citarle.</em></p></aside>
 </section>
 
-<section id="telefonata" data-parte="3" class="d-cronaca n2">
+<!-- ===== 64. 08 telefonata · Come sta Wolfie? (Pantone Viola G!) ===== -->
+<section id="telefonata" data-parte="3" class="d-cronaca">
 <div class="tela">
 <div class="barra"><span>08 · La frontiera di tutti</span><span>Difendersi dai cloni</span></div>
-<div class="cronaca">
-  <figure class="scena scena--telefonata">
-    <div class="scena-immagine" aria-hidden="true"></div>
-    <figcaption class="telefonata-didascalia"><strong>«Come sta Wolfie?»</strong></figcaption>
+<div class="telefonata-grid">
+  <figure class="scena anim-scala">
+    <div class="scena-img"><img src="img/g-p4-telefonata.jpg" alt="Illustrazione editoriale in viola prugna: signora attenta al telefono con la rubrica cartacea e il suo terrier accanto"></div>
+    <figcaption class="telefonata-didascalia">
+      <strong>«Come sta Wolfie?»</strong>
+    </figcaption>
   </figure>
-  <article class="avviso-cloni">
+  <article class="avviso-cloni anim-su">
     <h3 class="titolo-diapo">Voce, foto e video clonati</h3>
     <div class="cloni-verifica fragment">
       <h4>Riattaccate e richiamate.</h4>
       <p>Al numero che avete in rubrica.</p>
-      <p>In famiglia: una <strong>parola d'ordine</strong>.</p>
+      <span class="cloni-tip">💡 In famiglia: una <strong>parola d'ordine</strong>.</span>
       <p class="fonte">Polizia di Stato, campagna «Non siete soli, chiamateci sempre»</p>
     </div>
   </article>
@@ -982,32 +1438,35 @@
 <aside class="notes"><p><em>Tono leggero.</em></p><p>Avete visto Terminator 2? C'è una telefonata famosa. Il Terminator chiama casa con la voce del ragazzo e chiede: «Come sta Wolfie?». Dall'altra parte la «madre» risponde che Wolfie sta benissimo. Ma il cane si chiama Max: è un impostore. In quella scena, le voci imitate sono due.</p><p>Non serve un film. Basta una parola d'ordine in famiglia, o una domanda di cui solo voi sapete la risposta.</p><p><em>Freccia.</em></p><p>E se vi chiedono soldi, codici o dati: riattaccate e richiamate al numero che avete già in rubrica. Nel dubbio, chiamate il 112.</p></aside>
 </section>
 
+<!-- ===== 65. 08 Chi la sposta? (testo A + contrasto incentivi G) ===== -->
 <section data-parte="3" class="d-concetto">
 <div class="tela">
 <div class="barra"><span>08 · La frontiera di tutti</span><span>La frontiera di tutti</span></div>
-<div class="tesi">
+<div class="tesi anim-su">
   <span class="etichetta acc">Chi la sposta?</span>
   <p class="frase">Quasi mai un voto. Più spesso, il modo in cui un servizio guadagna.</p>
+  <div class="incentivi anim-su-2">
+    <div class="inc-box attenzione">
+      <span class="inc-tag">Economia dell'attenzione</span>
+      <strong>Guadagna dal vostro tempo</strong>
+      <p>Vi spinge a restare e scorrere.</p>
+    </div>
+    <div class="inc-box studio">
+      <span class="inc-tag">Economia dell'apprendimento</span>
+      <strong>Guadagna se imparate</strong>
+      <p>Vi spinge a studiare.</p>
+    </div>
+  </div>
 </div>
 </div>
 <aside class="notes"><p>Chi sposta questa frontiera? Quasi mai una votazione. Più spesso, il modo in cui un servizio guadagna.</p><p>Un servizio che guadagna dal vostro tempo vi spinge a restare e scorrere. Uno che guadagna se imparate vi spinge a studiare.</p><p>Quale promemoria vi riporta a studiare, e quale vi trascina a scorrere?</p><p><em>Descrizione, non accusa: non nominare aziende.</em></p></aside>
 </section>
 
-<section data-parte="3" class="d-scoperta">
-<div class="tela">
-<div class="barra"><span>08 · La frontiera di tutti</span><span>La frontiera di tutti</span></div>
-<div class="riga-etichetta"><span class="etichetta acc">Un volto</span><span class="pillola">Chi sceglie la direzione</span></div>
-<div class="scoperta scoperta--illustrata"><span class="illustrazione illustrazione--li" aria-hidden="true"></span><div class="sc-testa"><span class="sc-anno">2009</span><div class="sc-chi"><strong>Fei-Fei Li</strong><span>Princeton, poi Stanford · ideatrice di ImageNet</span></div></div>
-<p class="sc-testo">Dietro ogni macchina ci sono persone che scelgono cosa insegnarle.</p>
-<p class="fonte"><a href="https://www.image-net.org/static_files/papers/imagenet_cvpr09.pdf" target="_blank" rel="noopener">Deng e colleghi, ImageNet, CVPR 2009</a></p></div>
-</div>
-<aside class="notes"><p>Per insegnare a una macchina a riconoscere le immagini servono milioni di esempi, etichettati a mano. Nel 2009 il gruppo di Fei-Fei Li ne presenta 3,2 milioni; poi la raccolta supera i 14 milioni, etichettati via internet da decine di migliaia di persone.</p><p>Quali esempi raccogliere e come descriverli sono scelte umane. Scegliere i dati è scegliere una direzione.</p><p><em>Oggi co-dirige a Stanford un istituto per un'IA «centrata sull'uomo». Numero dei lavoratori (circa 49.000) da fonti secondarie.</em></p></aside>
-</section>
-
+<!-- ===== 67. 08 tesi ===== -->
 <section data-parte="3" class="d-tesi">
 <div class="tela">
 <div class="barra"><span>08 · La frontiera di tutti</span><span>La frontiera di tutti</span></div>
-<div class="tesi">
+<div class="tesi anim-su">
   <p class="frase">La stessa tecnologia può allargare la vostra frontiera, <em>o restringerla.</em></p>
   <p class="seguito"><strong>La tecnologia non sceglie. Scegliamo noi.</strong></p>
 </div>
@@ -1015,10 +1474,11 @@
 <aside class="notes"><p>La stessa tecnologia può rendere comprensibile un testo difficile, nel modo che funziona per voi. Oppure pensare al posto vostro e consumare la vostra attenzione.</p><p>La tecnologia non sceglie. Scegliamo noi, e la scelta comincia dall'educazione.</p></aside>
 </section>
 
+<!-- ===== 68. 08 domanda ===== -->
 <section data-parte="3" class="d-regola">
 <div class="tela">
 <div class="barra"><span>08 · La frontiera di tutti</span><span>La frontiera di tutti</span></div>
-<div class="regola-corpo">
+<div class="regola-corpo anim-su">
   <span class="etichetta acc">La domanda</span>
   <p class="regola">In quale direzione vogliamo spingerla?</p>
 </div>
@@ -1026,10 +1486,12 @@
 <aside class="notes"><p><em>Lasciare la domanda aperta qualche secondo. Raccogliere una o due risposte.</em></p><p>In quale direzione vogliamo spingerla?</p></aside>
 </section>
 
+<!-- ==================== CHIUSURA ==================== -->
+<!-- ===== 69. chiusura ===== -->
 <section id="chiusura" data-parte="0" class="d-tesi">
 <div class="tela">
 <div class="barra"><span>Per finire</span><span></span></div>
-<div class="tesi">
+<div class="tesi anim-su">
   <p class="frase">Una società che investe nell'educazione allarga la frontiera di tutti.</p>
   <p class="seguito">Se ha persone capaci di controllarlo.</p>
 </div>
@@ -1037,6 +1499,7 @@
 <aside class="notes"><p><em>Tempo: 6 minuti con la prova finale.</em></p><p>Una società che investe nell'educazione allarga la frontiera di tutti. E oggi ha uno strumento in più per farlo, se ha persone capaci di controllarlo.</p><p>Ripeto la tesi: la qualità dell'IA cambia con il compito; competenze e fonti vi aiutano a riconoscerne i limiti.</p></aside>
 </section>
 
+<!-- ===== 70. Prova finale di un minuto (widget interattivo G) ===== -->
 <section id="prova-finale" data-parte="0" class="d-prova-finale">
 <div class="tela">
 <div class="barra"><span>Per finire</span><span>Prova di un minuto</span></div>
@@ -1046,16 +1509,17 @@
   <button type="button" class="prova-finale-opzione" aria-pressed="false"><span class="voce-num">Risposta A</span><span>«Certamente. La sentenza n. 1216/2000 esiste: il riferimento è autentico, quindi la citazione è affidabile.»</span></button>
   <button type="button" class="prova-finale-opzione" aria-pressed="false"><span class="voce-num">Risposta B</span><span>«La sentenza esiste, ma il Tribunale di Siracusa ha controllato: le parole citate non compaiono nel testo.»</span></button>
 </div>
-<div class="fascia fragment"><p><strong>Il numero vero non basta: aprite la fonte.</strong> <a href="https://www.ecnews.it/app/uploads/sites/4/2026/03/tribunale-siracusa-sez-ii-sent-20-02-2026-n-338.pdf" target="_blank" rel="noopener">La verifica del Tribunale</a></p></div>
+<div class="fascia fragment"><p><strong>Il numero vero non basta: aprite la fonte.</strong> <a href="https://www.ecnews.it/app/uploads/sites/4/2026/03/tribunale-siracusa-sez-ii-sent-20-02-2026-n-338.pdf" target="_blank" rel="noopener">La verifica del Tribunale ↗</a></p></div>
 </div>
 <aside class="notes"><p><em>Venti secondi per scegliere. Alzata di mano o clic sulla risposta. Freccia per la soluzione.</em></p><p>Ultima prova, un minuto. Ricordate Siracusa? Quale delle due risposte vi dice dove controllare?</p><p>Il numero vero non basta: bisogna aprire la fonte.</p></aside>
 </section>
 
+<!-- ===== 71. Da portare a casa (6 regole) ===== -->
 <section id="regole" data-parte="0" class="d-regole">
 <div class="tela">
 <div class="barra"><span>Per finire</span><span></span></div>
 <h2 class="titolo-grande">Da portare a casa</h2>
-<ol class="regole">
+<ol class="regole anim-su">
   <li data-parte="1"><span class="voce-num">01</span><span class="r-testo"><strong>La vostra frontiera</strong>Conoscete la vostra frontiera.</span></li>
   <li data-parte="2"><span class="voce-num">04</span><span class="r-testo"><strong>Indovinare</strong>Fluente non vuol dire vero.</span></li>
   <li data-parte="2"><span class="voce-num">05</span><span class="r-testo"><strong>Agire</strong>L'ultimo clic è sempre vostro.</span></li>
@@ -1067,48 +1531,50 @@
 <aside class="notes"><p><em>Lasciare il tempo di fotografare la schermata.</em></p><p>Ecco i sei pensieri da portare a casa. Potete fotografarli.</p></aside>
 </section>
 
+<!-- ===== 72. Da leggere (nuova da A, QR reali + card luminose G) ===== -->
 <section id="letture" data-parte="0" class="d-letture">
 <div class="tela">
 <div class="barra"><span>Per finire</span><span>Per approfondire</span></div>
 <h2 class="titolo-grande">Da leggere</h2>
-<ul class="letture">
+<ul class="letture anim-su">
 <li class="lettura" data-parte="1">
-  <span class="qr-svg"><svg role="img" aria-label="Codice QR" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" class="segno"><path class="qrline" stroke="#1d1f24" d="M2 2.5h7m2 0h1m1 0h1m1 0h1m2 0h1m1 0h1m3 0h7m-29 1h1m5 0h1m2 0h5m1 0h1m1 0h1m1 0h2m1 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m1 0h1m1 0h2m1 0h1m2 0h5m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m2 0h2m1 0h1m2 0h1m3 0h2m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m1 0h4m3 0h4m3 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m1 0h1m3 0h1m3 0h2m1 0h1m2 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-20 1h6m1 0h5m-20 1h1m2 0h1m1 0h1m1 0h1m3 0h1m1 0h1m1 0h2m1 0h3m1 0h2m1 0h1m-26 1h2m5 0h1m2 0h2m2 0h3m2 0h1m1 0h3m1 0h3m-27 1h2m1 0h7m1 0h1m2 0h1m1 0h1m1 0h2m1 0h1m1 0h1m2 0h1m-29 1h2m5 0h1m2 0h1m3 0h1m2 0h1m1 0h3m3 0h1m1 0h2m-28 1h2m2 0h2m4 0h2m3 0h2m1 0h1m3 0h1m1 0h1m2 0h1m-29 1h3m2 0h1m2 0h1m2 0h3m1 0h1m2 0h1m3 0h1m1 0h1m1 0h1m1 0h1m-29 1h1m3 0h3m2 0h1m3 0h2m5 0h2m2 0h1m3 0h1m-28 1h1m1 0h1m6 0h1m1 0h1m2 0h1m1 0h1m1 0h5m1 0h1m-25 1h2m2 0h4m1 0h2m2 0h1m2 0h1m1 0h3m1 0h1m-24 1h1m2 0h1m4 0h6m2 0h3m3 0h3m1 0h1m1 0h1m-23 1h1m1 0h1m5 0h1m1 0h1m1 0h1m4 0h1m2 0h1m1 0h1m-27 1h3m3 0h3m1 0h3m2 0h4m3 0h2m1 0h1m-28 1h2m2 0h3m7 0h4m2 0h5m2 0h2m-21 1h1m2 0h3m1 0h2m1 0h1m1 0h1m3 0h1m1 0h3m-29 1h7m2 0h2m2 0h1m1 0h1m2 0h3m1 0h1m1 0h1m3 0h1m-29 1h1m5 0h1m3 0h1m2 0h3m1 0h4m3 0h2m2 0h1m-29 1h1m1 0h3m1 0h1m1 0h1m1 0h2m2 0h1m3 0h7m2 0h1m-28 1h1m1 0h3m1 0h1m2 0h1m1 0h1m2 0h1m2 0h2m4 0h1m2 0h2m-28 1h1m1 0h3m1 0h1m2 0h1m1 0h3m1 0h2m1 0h4m3 0h1m1 0h2m-29 1h1m5 0h1m1 0h2m2 0h6m2 0h2m1 0h1m1 0h1m1 0h2m-29 1h7m6 0h1m3 0h1m2 0h2m2 0h2m1 0h1"/></svg>
-</span>
+  <span class="qr-svg"><svg role="img" aria-label="Codice QR One Useful Thing" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" class="segno"><path class="qrline" stroke="#14171f" d="M2 2.5h7m2 0h1m1 0h1m1 0h1m2 0h1m1 0h1m3 0h7m-29 1h1m5 0h1m2 0h5m1 0h1m1 0h1m1 0h2m1 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m1 0h1m1 0h2m1 0h1m2 0h5m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m2 0h2m1 0h1m2 0h1m3 0h2m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m1 0h4m3 0h4m3 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m1 0h1m3 0h1m3 0h2m1 0h1m2 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-20 1h6m1 0h5m-20 1h1m2 0h1m1 0h1m1 0h1m3 0h1m1 0h1m1 0h2m1 0h3m1 0h2m1 0h1m-26 1h2m5 0h1m2 0h2m2 0h3m2 0h1m1 0h3m1 0h3m-27 1h2m1 0h7m1 0h1m2 0h1m1 0h1m1 0h2m1 0h1m1 0h1m2 0h1m-29 1h2m5 0h1m2 0h1m3 0h1m2 0h1m1 0h3m3 0h1m1 0h2m-28 1h2m2 0h2m4 0h2m3 0h2m1 0h1m3 0h1m1 0h1m2 0h1m-29 1h3m2 0h1m2 0h1m2 0h3m1 0h1m2 0h1m3 0h1m1 0h1m1 0h1m1 0h1m-29 1h1m3 0h3m2 0h1m3 0h2m5 0h2m2 0h1m3 0h1m-28 1h1m1 0h1m6 0h1m1 0h1m2 0h1m1 0h1m1 0h5m1 0h1m-25 1h2m2 0h4m1 0h2m2 0h1m2 0h1m1 0h3m1 0h1m-24 1h1m2 0h1m4 0h6m2 0h3m3 0h3m1 0h1m1 0h1m-23 1h1m1 0h1m5 0h1m1 0h1m1 0h1m4 0h1m2 0h1m1 0h1m-27 1h3m3 0h3m1 0h3m2 0h4m3 0h2m1 0h1m-28 1h2m2 0h3m7 0h4m2 0h5m2 0h2m-21 1h1m2 0h3m1 0h2m1 0h1m1 0h1m3 0h1m1 0h3m-29 1h7m2 0h2m2 0h1m1 0h1m2 0h3m1 0h1m1 0h1m3 0h1m-29 1h1m5 0h1m3 0h1m2 0h3m1 0h4m3 0h2m2 0h1m-29 1h1m1 0h3m1 0h1m1 0h1m1 0h2m2 0h1m3 0h7m2 0h1m-28 1h1m1 0h3m1 0h1m2 0h1m1 0h1m2 0h1m2 0h2m4 0h1m2 0h2m-28 1h1m1 0h3m1 0h1m2 0h1m1 0h3m1 0h2m1 0h4m3 0h1m1 0h2m-29 1h1m5 0h1m1 0h2m2 0h6m2 0h2m1 0h1m1 0h1m1 0h2m-29 1h7m6 0h1m3 0h1m2 0h2m2 0h2m1 0h1"/></svg></span>
   <div><span class="etichetta acc">Ethan Mollick</span><strong><em>Co-Existence</em> (2026)</strong><span>Il suo nuovo libro. Ogni settimana scrive su One Useful Thing.</span><a href="https://www.oneusefulthing.org" target="_blank" rel="noopener">oneusefulthing.org</a></div>
 </li>
 <li class="lettura" data-parte="2">
-  <span class="qr-svg"><svg role="img" aria-label="Codice QR" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" class="segno"><path class="qrline" stroke="#1d1f24" d="M2 2.5h7m1 0h1m1 0h3m1 0h2m1 0h3m2 0h1m2 0h2m1 0h1m1 0h7m-37 1h1m5 0h1m1 0h1m1 0h2m2 0h1m3 0h1m1 0h1m3 0h1m1 0h1m1 0h1m1 0h1m5 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m1 0h2m2 0h2m4 0h2m3 0h1m4 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m9 0h6m1 0h3m1 0h1m2 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h5m1 0h6m2 0h1m2 0h2m1 0h1m1 0h1m1 0h3m1 0h1m-37 1h1m5 0h1m3 0h1m3 0h5m1 0h1m2 0h1m2 0h1m3 0h1m5 0h1m-37 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-27 1h2m2 0h3m2 0h2m1 0h2m1 0h1m-26 1h1m2 0h6m1 0h3m2 0h2m1 0h1m1 0h5m1 0h1m1 0h2m2 0h1m1 0h3m-37 1h4m3 0h1m1 0h2m1 0h2m3 0h1m2 0h1m1 0h2m1 0h3m3 0h5m-33 1h1m2 0h1m1 0h3m2 0h2m6 0h5m1 0h2m1 0h2m4 0h1m-37 1h3m2 0h1m2 0h1m1 0h1m1 0h1m1 0h2m1 0h1m4 0h2m2 0h1m1 0h1m2 0h1m2 0h3m-37 1h8m2 0h3m1 0h1m1 0h1m2 0h2m1 0h1m1 0h1m3 0h1m1 0h1m2 0h1m2 0h1m-34 1h2m2 0h3m2 0h1m2 0h4m4 0h2m1 0h4m2 0h2m-33 1h2m2 0h2m3 0h3m2 0h1m1 0h1m1 0h1m1 0h2m1 0h1m1 0h3m3 0h5m-36 1h3m1 0h1m1 0h6m2 0h6m1 0h1m3 0h2m1 0h3m1 0h2m-34 1h1m2 0h1m1 0h1m1 0h2m5 0h3m1 0h3m1 0h3m4 0h1m3 0h1m-33 1h1m4 0h1m1 0h1m1 0h1m4 0h1m1 0h1m1 0h3m2 0h1m1 0h1m3 0h1m1 0h1m-33 1h2m1 0h1m1 0h1m2 0h2m2 0h3m1 0h1m2 0h1m2 0h1m1 0h1m1 0h2m1 0h1m1 0h1m1 0h1m1 0h1m-37 1h1m1 0h4m2 0h2m2 0h2m4 0h1m3 0h1m2 0h1m1 0h1m1 0h1m3 0h1m2 0h1m-36 1h2m2 0h2m1 0h1m2 0h1m2 0h2m1 0h1m2 0h1m2 0h1m2 0h1m1 0h6m-34 1h3m1 0h1m2 0h2m2 0h1m1 0h1m1 0h1m2 0h2m1 0h3m2 0h2m1 0h1m2 0h1m1 0h1m-32 1h1m1 0h4m1 0h9m3 0h2m3 0h2m1 0h2m1 0h1m2 0h1m-36 1h2m1 0h1m4 0h3m1 0h1m3 0h1m3 0h4m1 0h1m3 0h5m-32 1h1m2 0h3m3 0h1m2 0h4m2 0h1m2 0h1m2 0h1m2 0h2m-32 1h1m2 0h1m1 0h1m2 0h4m4 0h2m1 0h3m1 0h6m2 0h3m-34 1h4m1 0h5m2 0h1m1 0h1m1 0h1m1 0h3m4 0h1m1 0h1m1 0h3m1 0h4m-37 1h1m1 0h2m4 0h2m3 0h3m4 0h1m1 0h1m1 0h1m3 0h2m1 0h1m1 0h2m1 0h1m-37 1h1m4 0h3m1 0h1m1 0h2m3 0h1m3 0h1m1 0h1m1 0h3m1 0h7m1 0h1m-29 1h1m1 0h2m1 0h1m1 0h1m2 0h3m1 0h1m3 0h3m3 0h1m1 0h2m-36 1h7m1 0h3m3 0h3m2 0h6m3 0h1m1 0h1m1 0h1m3 0h1m-37 1h1m5 0h1m1 0h2m2 0h3m1 0h4m2 0h2m1 0h1m1 0h2m3 0h1m2 0h2m-37 1h1m1 0h3m1 0h1m1 0h4m1 0h2m4 0h1m1 0h4m1 0h7m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h3m2 0h1m1 0h1m2 0h1m3 0h1m2 0h2m1 0h1m-37 1h1m1 0h3m1 0h1m3 0h2m1 0h1m1 0h3m1 0h2m1 0h3m1 0h1m1 0h2m2 0h1m3 0h1m-37 1h1m5 0h1m5 0h1m1 0h1m1 0h5m2 0h1m2 0h1m3 0h1m1 0h5m-37 1h7m1 0h1m1 0h7m7 0h1m1 0h1m1 0h4m1 0h1m2 0h1"/></svg>
-</span>
+  <span class="qr-svg"><svg role="img" aria-label="Codice QR Sapienza Epistemia" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" class="segno"><path class="qrline" stroke="#14171f" d="M2 2.5h7m1 0h1m1 0h3m1 0h2m1 0h3m2 0h1m2 0h2m1 0h1m1 0h7m-37 1h1m5 0h1m1 0h1m1 0h2m2 0h1m3 0h1m1 0h1m3 0h1m1 0h1m1 0h1m1 0h1m5 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m1 0h2m2 0h2m4 0h2m3 0h1m4 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m9 0h6m1 0h3m1 0h1m2 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h5m1 0h6m2 0h1m2 0h2m1 0h1m1 0h1m1 0h3m1 0h1m-37 1h1m5 0h1m3 0h1m3 0h5m1 0h1m2 0h1m2 0h1m3 0h1m5 0h1m-37 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-27 1h2m2 0h3m2 0h2m1 0h2m1 0h1m-26 1h1m2 0h6m1 0h3m2 0h2m1 0h1m1 0h5m1 0h1m1 0h2m2 0h1m1 0h3m-37 1h4m3 0h1m1 0h2m1 0h2m3 0h1m2 0h1m1 0h2m1 0h3m3 0h5m-33 1h1m2 0h1m1 0h3m2 0h2m6 0h5m1 0h2m1 0h2m4 0h1m-37 1h3m2 0h1m2 0h1m1 0h1m1 0h1m1 0h2m1 0h1m4 0h2m2 0h1m1 0h1m2 0h1m2 0h3m-37 1h8m2 0h3m1 0h1m1 0h1m2 0h2m1 0h1m1 0h1m3 0h1m1 0h1m2 0h1m2 0h1m-34 1h2m2 0h3m2 0h1m2 0h4m4 0h2m1 0h4m2 0h2m-33 1h2m2 0h2m3 0h3m2 0h1m1 0h1m1 0h1m1 0h2m1 0h1m1 0h3m3 0h5m-36 1h3m1 0h1m1 0h6m2 0h6m1 0h1m3 0h2m1 0h3m1 0h2m-34 1h1m2 0h1m1 0h1m1 0h2m5 0h3m1 0h3m1 0h3m4 0h1m3 0h1m-33 1h1m4 0h1m1 0h1m1 0h1m4 0h1m1 0h1m1 0h3m2 0h1m1 0h1m3 0h1m1 0h1m-33 1h2m1 0h1m1 0h1m2 0h2m2 0h3m1 0h1m2 0h1m2 0h1m1 0h1m1 0h2m1 0h1m1 0h1m1 0h1m1 0h1m-37 1h1m1 0h4m2 0h2m2 0h2m4 0h1m3 0h1m2 0h1m1 0h1m1 0h1m3 0h1m2 0h1m-36 1h2m2 0h2m1 0h1m2 0h1m2 0h2m1 0h1m2 0h1m2 0h1m2 0h1m1 0h6m-34 1h3m1 0h1m2 0h2m2 0h1m1 0h1m1 0h1m2 0h2m1 0h3m2 0h2m1 0h1m2 0h1m1 0h1m-32 1h1m1 0h4m1 0h9m3 0h2m3 0h2m1 0h2m1 0h1m2 0h1m-36 1h2m1 0h1m4 0h3m1 0h1m3 0h1m3 0h4m1 0h1m3 0h5m-32 1h1m2 0h3m3 0h1m2 0h4m2 0h1m2 0h1m2 0h1m2 0h2m-32 1h1m2 0h1m1 0h1m2 0h4m4 0h2m1 0h3m1 0h6m2 0h3m-34 1h4m1 0h5m2 0h1m1 0h1m1 0h1m1 0h3m4 0h1m1 0h1m1 0h3m1 0h4m-37 1h1m1 0h2m4 0h2m3 0h3m4 0h1m1 0h1m1 0h1m3 0h2m1 0h1m1 0h2m1 0h1m-37 1h1m4 0h3m1 0h1m1 0h2m3 0h1m3 0h1m1 0h1m1 0h3m1 0h7m1 0h1m-29 1h1m1 0h2m1 0h1m1 0h1m2 0h3m1 0h1m3 0h3m3 0h1m1 0h2m-36 1h7m1 0h3m3 0h3m2 0h6m3 0h1m1 0h1m1 0h1m3 0h1m-37 1h1m5 0h1m1 0h2m2 0h3m1 0h4m2 0h2m1 0h1m1 0h2m3 0h1m2 0h2m-37 1h1m1 0h3m1 0h1m1 0h4m1 0h2m4 0h1m1 0h4m1 0h7m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h3m2 0h1m1 0h1m2 0h1m3 0h1m2 0h2m1 0h1m-37 1h1m1 0h3m1 0h1m3 0h2m1 0h1m1 0h3m1 0h2m1 0h3m1 0h1m1 0h2m2 0h1m3 0h1m-37 1h1m5 0h1m5 0h1m1 0h1m1 0h5m2 0h1m2 0h1m3 0h1m1 0h5m-37 1h7m1 0h1m1 0h7m7 0h1m1 0h1m1 0h4m1 0h1m2 0h1"/></svg></span>
   <div><span class="etichetta acc">Walter Quattrociocchi</span><strong>L'illusione del giudizio</strong><span>Lo studio sull'epistemia, in italiano.</span><a href="https://www.uniroma1.it/it/notizia/lillusione-del-giudizio-negli-llm" target="_blank" rel="noopener">uniroma1.it</a></div>
 </li>
 <li class="lettura" data-parte="1">
-  <span class="qr-svg"><svg role="img" aria-label="Codice QR" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 45 45" class="segno"><path class="qrline" stroke="#1d1f24" d="M2 2.5h7m4 0h6m2 0h1m1 0h1m1 0h1m1 0h3m2 0h2m2 0h7m-41 1h1m5 0h1m4 0h1m4 0h2m2 0h1m2 0h5m1 0h2m3 0h1m5 0h1m-41 1h1m1 0h3m1 0h1m2 0h2m2 0h1m3 0h1m3 0h3m4 0h3m3 0h1m1 0h3m1 0h1m-41 1h1m1 0h3m1 0h1m3 0h1m1 0h1m1 0h4m1 0h5m2 0h2m4 0h1m1 0h1m1 0h3m1 0h1m-41 1h1m1 0h3m1 0h1m2 0h1m2 0h1m2 0h2m6 0h1m3 0h2m5 0h1m1 0h3m1 0h1m-41 1h1m5 0h1m1 0h3m1 0h1m1 0h4m1 0h1m4 0h4m2 0h2m2 0h1m5 0h1m-41 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-31 1h2m1 0h1m1 0h1m1 0h1m2 0h2m2 0h1m1 0h1m2 0h4m-33 1h1m2 0h1m1 0h2m1 0h1m2 0h1m1 0h1m1 0h2m1 0h1m1 0h2m2 0h5m2 0h1m1 0h1m1 0h1m-36 1h3m5 0h2m3 0h2m1 0h2m2 0h1m3 0h2m2 0h2m2 0h3m2 0h2m1 0h1m-41 1h1m1 0h3m1 0h2m1 0h1m2 0h2m3 0h4m1 0h1m3 0h1m2 0h3m1 0h1m1 0h1m1 0h2m-39 1h3m2 0h1m1 0h2m1 0h2m2 0h3m4 0h2m2 0h1m1 0h2m1 0h1m3 0h1m3 0h1m-38 1h1m2 0h1m1 0h1m4 0h1m2 0h2m1 0h2m1 0h2m2 0h2m2 0h2m1 0h1m2 0h1m2 0h1m-38 1h1m1 0h4m2 0h1m1 0h1m2 0h5m2 0h2m1 0h1m4 0h2m1 0h1m5 0h1m1 0h1m-40 1h2m1 0h1m2 0h5m1 0h3m1 0h1m1 0h2m1 0h5m2 0h2m2 0h1m1 0h1m4 0h2m-41 1h3m4 0h1m1 0h2m2 0h5m2 0h4m1 0h2m2 0h3m2 0h1m1 0h1m3 0h1m-41 1h1m1 0h1m1 0h3m1 0h5m1 0h2m1 0h1m2 0h2m2 0h1m4 0h1m1 0h2m2 0h1m1 0h1m-35 1h3m3 0h1m2 0h1m4 0h1m3 0h1m1 0h4m1 0h2m4 0h2m1 0h1m2 0h1m-41 1h2m1 0h2m1 0h2m2 0h1m3 0h2m1 0h1m4 0h1m1 0h1m1 0h1m3 0h1m2 0h2m1 0h5m-40 1h2m2 0h1m1 0h1m1 0h1m3 0h1m6 0h2m2 0h1m2 0h1m1 0h4m2 0h1m1 0h1m2 0h1m-41 1h4m2 0h2m2 0h1m1 0h1m1 0h1m2 0h1m4 0h1m1 0h5m1 0h1m2 0h2m3 0h1m1 0h1m-41 1h2m3 0h1m3 0h1m2 0h1m1 0h1m5 0h1m1 0h1m1 0h1m3 0h1m1 0h1m3 0h2m3 0h2m-41 1h2m1 0h1m2 0h2m7 0h3m1 0h4m2 0h1m2 0h2m1 0h1m1 0h1m5 0h1m-37 1h2m2 0h2m2 0h1m2 0h1m3 0h2m1 0h3m1 0h4m2 0h1m5 0h2m-38 1h2m2 0h3m1 0h2m1 0h1m2 0h3m2 0h2m2 0h2m2 0h3m1 0h1m1 0h1m2 0h1m2 0h1m-41 1h2m1 0h1m1 0h1m2 0h3m2 0h3m3 0h4m1 0h1m4 0h1m1 0h1m1 0h1m3 0h1m-38 1h3m2 0h3m2 0h2m2 0h4m4 0h3m1 0h1m3 0h1m1 0h1m1 0h2m4 0h1m-39 1h3m2 0h1m1 0h5m1 0h4m1 0h2m3 0h2m1 0h3m1 0h1m1 0h1m1 0h1m3 0h1m-41 1h1m1 0h1m3 0h1m3 0h1m2 0h2m2 0h1m3 0h4m1 0h4m9 0h2m-39 1h2m1 0h1m10 0h5m1 0h1m3 0h1m2 0h1m2 0h1m1 0h2m1 0h4m-41 1h1m2 0h1m1 0h4m5 0h1m2 0h1m6 0h1m1 0h1m2 0h1m2 0h1m3 0h5m-37 1h1m3 0h2m2 0h1m1 0h4m3 0h1m1 0h1m3 0h3m3 0h1m2 0h2m-38 1h1m1 0h2m1 0h2m1 0h2m1 0h2m1 0h1m1 0h2m3 0h1m1 0h4m1 0h1m1 0h7m1 0h1m1 0h1m-33 1h1m1 0h4m1 0h1m1 0h2m1 0h1m3 0h1m3 0h2m2 0h1m3 0h1m2 0h2m-41 1h7m2 0h4m5 0h5m2 0h2m1 0h3m1 0h1m1 0h1m1 0h1m1 0h2m-40 1h1m5 0h1m1 0h3m3 0h3m1 0h2m5 0h4m1 0h1m1 0h1m3 0h1m1 0h1m1 0h1m-41 1h1m1 0h3m1 0h1m2 0h1m2 0h1m5 0h2m3 0h3m1 0h4m1 0h5m3 0h1m-41 1h1m1 0h3m1 0h1m1 0h3m2 0h10m1 0h1m1 0h1m3 0h5m1 0h1m1 0h2m-40 1h1m1 0h3m1 0h1m3 0h1m1 0h2m6 0h4m2 0h1m4 0h2m3 0h1m2 0h2m-41 1h1m5 0h1m3 0h1m1 0h1m1 0h1m1 0h6m2 0h4m1 0h1m1 0h2m2 0h1m1 0h1m1 0h1m-40 1h7m1 0h1m4 0h3m2 0h4m1 0h2m2 0h1m1 0h1m2 0h2m1 0h2m2 0h1"/></svg>
-</span>
+  <span class="qr-svg"><svg role="img" aria-label="Codice QR Yann LeCun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 45 45" class="segno"><path class="qrline" stroke="#14171f" d="M2 2.5h7m4 0h6m2 0h1m1 0h1m1 0h1m1 0h3m2 0h2m2 0h7m-41 1h1m5 0h1m4 0h1m4 0h2m2 0h1m2 0h5m1 0h2m3 0h1m5 0h1m-41 1h1m1 0h3m1 0h1m2 0h2m2 0h1m3 0h1m3 0h3m4 0h3m3 0h1m1 0h3m1 0h1m-41 1h1m1 0h3m1 0h1m3 0h1m1 0h1m1 0h4m1 0h5m2 0h2m4 0h1m1 0h1m1 0h3m1 0h1m-41 1h1m1 0h3m1 0h1m2 0h1m2 0h1m2 0h2m6 0h1m3 0h2m5 0h1m1 0h3m1 0h1m-41 1h1m5 0h1m1 0h3m1 0h1m1 0h4m1 0h1m4 0h4m2 0h2m2 0h1m5 0h1m-41 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-31 1h2m1 0h1m1 0h1m1 0h1m2 0h2m2 0h1m1 0h1m2 0h4m-33 1h1m2 0h1m1 0h2m1 0h1m2 0h1m1 0h1m1 0h2m1 0h1m1 0h2m2 0h5m2 0h1m1 0h1m1 0h1m-36 1h3m5 0h2m3 0h2m1 0h2m2 0h1m3 0h2m2 0h2m2 0h3m2 0h2m1 0h1m-41 1h1m1 0h3m1 0h2m1 0h1m2 0h2m3 0h4m1 0h1m3 0h1m2 0h3m1 0h1m1 0h1m1 0h2m-39 1h3m2 0h1m1 0h2m1 0h2m2 0h3m4 0h2m2 0h1m1 0h2m1 0h1m3 0h1m3 0h1m-38 1h1m2 0h1m1 0h1m4 0h1m2 0h2m1 0h2m1 0h2m2 0h2m2 0h2m1 0h1m2 0h1m2 0h1m-38 1h1m1 0h4m2 0h1m1 0h1m2 0h5m2 0h2m1 0h1m4 0h2m1 0h1m5 0h1m1 0h1m-40 1h2m1 0h1m2 0h5m1 0h3m1 0h1m1 0h2m1 0h5m2 0h2m2 0h1m1 0h1m4 0h2m-41 1h3m4 0h1m1 0h2m2 0h5m2 0h4m1 0h2m2 0h3m2 0h1m1 0h1m3 0h1m-41 1h1m1 0h1m1 0h3m1 0h5m1 0h2m1 0h1m2 0h2m2 0h1m4 0h1m1 0h2m2 0h1m1 0h1m-35 1h3m3 0h1m2 0h1m4 0h1m3 0h1m1 0h4m1 0h2m4 0h2m1 0h1m2 0h1m-41 1h2m1 0h2m1 0h2m2 0h1m3 0h2m1 0h1m4 0h1m1 0h1m1 0h1m3 0h1m2 0h2m1 0h5m-40 1h2m2 0h1m1 0h1m1 0h1m3 0h1m6 0h2m2 0h1m2 0h1m1 0h4m2 0h1m1 0h1m2 0h1m-41 1h4m2 0h2m2 0h1m1 0h1m1 0h1m2 0h1m4 0h1m1 0h5m1 0h1m2 0h2m3 0h1m1 0h1m-41 1h2m3 0h1m3 0h1m2 0h1m1 0h1m5 0h1m1 0h1m1 0h1m3 0h1m1 0h1m3 0h2m3 0h2m-41 1h2m1 0h1m2 0h2m7 0h3m1 0h4m2 0h1m2 0h2m1 0h1m1 0h1m5 0h1m-37 1h2m2 0h2m2 0h1m2 0h1m3 0h2m1 0h3m1 0h4m2 0h1m5 0h2m-38 1h2m2 0h3m1 0h2m1 0h1m2 0h3m2 0h2m2 0h2m2 0h3m1 0h1m1 0h1m2 0h1m2 0h1m-41 1h2m1 0h1m1 0h1m2 0h3m2 0h3m3 0h4m1 0h1m4 0h1m1 0h1m1 0h1m3 0h1m-38 1h3m2 0h3m2 0h2m2 0h4m4 0h3m1 0h1m3 0h1m1 0h1m1 0h2m4 0h1m-39 1h3m2 0h1m1 0h5m1 0h4m1 0h2m3 0h2m1 0h3m1 0h1m1 0h1m1 0h1m3 0h1m-41 1h1m1 0h1m3 0h1m3 0h1m2 0h2m2 0h1m3 0h4m1 0h4m9 0h2m-39 1h2m1 0h1m10 0h5m1 0h1m3 0h1m2 0h1m2 0h1m1 0h2m1 0h4m-41 1h1m2 0h1m1 0h4m5 0h1m2 0h1m6 0h1m1 0h1m2 0h1m2 0h1m3 0h5m-37 1h1m3 0h2m2 0h1m1 0h4m3 0h1m1 0h1m3 0h3m3 0h1m2 0h2m-38 1h1m1 0h2m1 0h2m1 0h2m1 0h2m1 0h1m1 0h2m3 0h1m1 0h4m1 0h1m1 0h7m1 0h1m1 0h1m-33 1h1m1 0h4m1 0h1m1 0h2m1 0h1m3 0h1m3 0h2m2 0h1m3 0h1m2 0h2m-41 1h7m2 0h4m5 0h5m2 0h2m1 0h3m1 0h1m1 0h1m1 0h1m1 0h2m-40 1h1m5 0h1m1 0h3m3 0h3m1 0h2m5 0h4m1 0h1m1 0h1m3 0h1m1 0h1m1 0h1m-41 1h1m1 0h3m1 0h1m2 0h1m2 0h1m5 0h2m3 0h3m1 0h4m1 0h5m3 0h1m-41 1h1m1 0h3m1 0h1m1 0h3m2 0h10m1 0h1m1 0h1m3 0h5m1 0h1m1 0h2m-40 1h1m1 0h3m1 0h1m3 0h1m1 0h2m6 0h4m2 0h1m4 0h2m3 0h1m2 0h2m-41 1h1m5 0h1m3 0h1m1 0h1m1 0h1m1 0h6m2 0h4m1 0h1m1 0h2m2 0h1m1 0h1m1 0h1m-40 1h7m1 0h1m4 0h3m2 0h4m1 0h2m2 0h1m1 0h1m2 0h2m1 0h2m2 0h1"/></svg></span>
   <div><span class="etichetta acc">Yann LeCun</span><strong><em>Quand la machine apprend</em> (2019)</strong><span>La sua storia delle reti neurali. In francese e inglese.</span><a href="https://en.odilejacob.fr/catalogue/science/computer-science/when-machines-learn_9782738149312.php" target="_blank" rel="noopener">odilejacob.fr</a></div>
 </li>
 <li class="lettura" data-parte="A">
-  <span class="qr-svg"><svg role="img" aria-label="Codice QR" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 29 29" class="segno"><path class="qrline" stroke="#1d1f24" d="M2 2.5h7m3 0h1m1 0h1m2 0h1m2 0h7m-25 1h1m5 0h1m1 0h3m1 0h5m1 0h1m5 0h1m-25 1h1m1 0h3m1 0h1m4 0h2m1 0h1m1 0h1m1 0h1m1 0h3m1 0h1m-25 1h1m1 0h3m1 0h1m2 0h2m7 0h1m1 0h3m1 0h1m-25 1h1m1 0h3m1 0h1m1 0h1m2 0h1m1 0h3m2 0h1m1 0h3m1 0h1m-25 1h1m5 0h1m2 0h1m1 0h2m1 0h2m2 0h1m5 0h1m-25 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-16 1h1m3 0h1m1 0h2m-17 1h1m1 0h1m1 0h1m1 0h1m2 0h3m1 0h1m2 0h1m3 0h1m2 0h1m-24 1h1m2 0h1m1 0h1m4 0h4m2 0h3m5 0h1m-24 1h1m1 0h2m1 0h1m5 0h1m7 0h1m1 0h3m-23 1h1m1 0h1m4 0h2m2 0h2m2 0h1m1 0h1m3 0h1m-20 1h1m1 0h1m1 0h2m2 0h2m3 0h3m1 0h1m1 0h2m-21 1h1m3 0h1m2 0h4m1 0h3m2 0h1m2 0h1m-25 1h1m1 0h1m2 0h2m3 0h3m4 0h3m2 0h3m-24 1h1m1 0h2m2 0h3m2 0h6m2 0h1m2 0h1m-24 1h1m1 0h1m1 0h3m2 0h1m1 0h1m1 0h2m1 0h6m-14 1h1m2 0h1m3 0h2m3 0h2m1 0h2m-25 1h7m3 0h1m2 0h1m1 0h2m1 0h1m1 0h2m1 0h2m-25 1h1m5 0h1m2 0h1m1 0h1m1 0h2m1 0h1m3 0h2m1 0h2m-25 1h1m1 0h3m1 0h1m1 0h3m1 0h1m1 0h1m1 0h6m1 0h2m-25 1h1m1 0h3m1 0h1m2 0h1m1 0h3m1 0h1m1 0h1m1 0h4m-23 1h1m1 0h3m1 0h1m1 0h5m1 0h2m4 0h1m3 0h1m-25 1h1m5 0h1m2 0h2m1 0h2m1 0h2m1 0h1m1 0h2m1 0h1m-24 1h7m1 0h1m1 0h3m1 0h6m3 0h2"/></svg>
+  <span class="qr-svg"><svg role="img" aria-label="Codice QR MoreDigital" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" class="segno"><path class="qrline" stroke="#14171f" d="M2 2.5h7m3 0h3m1 0h3m3 0h2m1 0h3m1 0h2m1 0h7m-37 1h1m5 0h1m2 0h2m1 0h4m1 0h2m1 0h1m2 0h3m1 0h1m2 0h1m5 0h1m-37 1h1m1 0h3m1 0h1m2 0h2m1 0h3m1 0h2m5 0h2m1 0h1m1 0h1m1 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m2 0h3m1 0h4m1 0h2m2 0h2m2 0h2m2 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m2 0h4m1 0h2m1 0h1m5 0h6m1 0h1m1 0h3m1 0h1m-37 1h1m5 0h1m1 0h2m1 0h2m1 0h7m1 0h1m1 0h4m2 0h1m5 0h1m-37 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-28 1h1m3 0h4m3 0h5m-25 1h1m2 0h1m1 0h2m1 0h2m2 0h2m1 0h1m1 0h1m3 0h2m2 0h1m1 0h1m1 0h1m1 0h1m-31 1h1m2 0h2m2 0h2m1 0h3m1 0h1m1 0h1m1 0h2m4 0h2m3 0h2m1 0h2m1 0h1m-36 1h1m1 0h10m1 0h1m1 0h3m1 0h3m1 0h2m2 0h3m1 0h2m1 0h2m-35 1h4m1 0h2m1 0h1m1 0h4m5 0h1m3 0h1m1 0h1m1 0h4m-32 1h1m1 0h2m1 0h1m3 0h5m1 0h2m1 0h1m1 0h1m2 0h2m1 0h5m1 0h1m1 0h2m-36 1h1m5 0h2m1 0h2m1 0h1m3 0h4m1 0h1m1 0h1m5 0h2m2 0h3m-37 1h8m1 0h3m5 0h2m2 0h1m1 0h1m1 0h2m3 0h3m1 0h1m1 0h1m-36 1h2m4 0h3m2 0h1m1 0h9m1 0h4m1 0h2m1 0h1m3 0h1m-36 1h1m2 0h3m1 0h1m1 0h1m2 0h2m3 0h2m3 0h1m2 0h3m1 0h1m2 0h4m-34 1h2m2 0h1m1 0h3m1 0h1m1 0h2m1 0h4m1 0h1m1 0h1m3 0h4m2 0h2m-37 1h2m1 0h1m1 0h2m3 0h4m1 0h4m5 0h1m3 0h4m2 0h3m-37 1h3m1 0h1m3 0h1m1 0h1m3 0h1m2 0h2m2 0h1m1 0h1m3 0h2m1 0h2m2 0h2m-36 1h1m5 0h2m1 0h2m1 0h1m1 0h3m1 0h1m1 0h2m2 0h5m1 0h1m1 0h1m2 0h1m-34 1h1m1 0h1m3 0h1m4 0h1m2 0h1m3 0h3m1 0h2m2 0h1m1 0h2m1 0h1m1 0h2m-37 1h2m2 0h3m1 0h6m3 0h1m1 0h1m15 0h2m-37 1h5m5 0h2m1 0h2m2 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h3m5 0h1m-36 1h2m1 0h4m1 0h1m4 0h2m5 0h1m1 0h1m2 0h3m2 0h2m1 0h1m-33 1h1m1 0h3m1 0h1m5 0h4m3 0h3m2 0h2m1 0h1m1 0h1m2 0h4m-37 1h1m1 0h1m2 0h3m3 0h2m6 0h1m1 0h1m1 0h1m4 0h1m1 0h2m1 0h2m1 0h1m-36 1h1m1 0h2m2 0h1m1 0h1m3 0h1m1 0h1m1 0h2m1 0h4m1 0h3m2 0h1m1 0h1m-33 1h2m2 0h1m1 0h2m1 0h2m3 0h1m1 0h2m2 0h5m3 0h5m1 0h3m-29 1h7m1 0h1m5 0h7m3 0h2m2 0h1m-37 1h7m4 0h1m6 0h1m1 0h2m2 0h1m1 0h3m1 0h1m1 0h2m1 0h2m-37 1h1m5 0h1m1 0h2m1 0h1m2 0h1m2 0h2m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m3 0h4m-36 1h1m1 0h3m1 0h1m3 0h2m1 0h1m1 0h6m4 0h1m2 0h6m2 0h1m-37 1h1m1 0h3m1 0h1m1 0h2m1 0h2m1 0h3m1 0h2m1 0h1m4 0h4m1 0h2m1 0h2m-36 1h1m1 0h3m1 0h1m3 0h4m1 0h1m3 0h1m1 0h1m5 0h2m2 0h2m2 0h2m-37 1h1m5 0h1m3 0h1m1 0h1m3 0h1m1 0h9m1 0h2m1 0h1m1 0h1m-34 1h7m1 0h6m1 0h3m2 0h2m2 0h3m1 0h1m6 0h2"/></svg>
 </span>
-  <div><span class="etichetta acc">MoreDigital</span><strong>La newsletter del dottorato</strong><span>IA e apprendimento, su LinkedIn. <span class="bozza">codice provvisorio: sito del dottorato</span></span><a href="https://phd-lesdit.eu/" target="_blank" rel="noopener">phd-lesdit.eu</a></div>
+  <div><span class="etichetta acc">MoreDigital</span><strong>La newsletter del dottorato</strong><span>IA e apprendimento, su LinkedIn.</span><a href="https://www.linkedin.com/newsletters/moredigital-7169608910771798016/" target="_blank" rel="noopener">linkedin.com/newsletters/moredigital</a></div>
 </li>
 </ul>
 </div>
-<aside class="notes"><p><em>Lasciare il tempo di inquadrare i codici.</em></p><p>Se volete continuare: Ethan Mollick, quello della frontiera frastagliata, ha appena pubblicato un nuovo libro e scrive ogni settimana. Walter Quattrociocchi, l'epistemia, con una sintesi in italiano. Yann LeCun, quello del gatto. E MoreDigital, la newsletter del nostro dottorato.</p><p><em>MoreDigital: il codice porta per ora al sito del dottorato (phd-lesdit.eu). Inserire il link della newsletter su LinkedIn e rigenerare il codice.</em></p></aside>
+<aside class="notes"><p><em>Lasciare il tempo di inquadrare i codici.</em></p><p>Se volete continuare: Ethan Mollick, quello della frontiera frastagliata, ha appena pubblicato un nuovo libro e scrive ogni settimana. Walter Quattrociocchi, l'epistemia, con una sintesi in italiano. Yann LeCun, quello del gatto. E MoreDigital, la newsletter del nostro dottorato.</p></aside>
 </section>
 
+<!-- ===== 73. Torniamo alle vostre domande (QR reale Padlet!) ===== -->
 <section id="risposte" data-parte="0" class="d-domande">
 <div class="tela">
 <div class="barra"><span>Per finire</span><span>00 · Le vostre domande</span></div>
 <div class="domande">
-  <div class="dom-testo">
+  <div class="dom-testo anim-su">
     <span class="etichetta">Torniamo all'inizio</span>
     <p class="grande">Le vostre domande</p>
     <p class="medio">Quelle a cui abbiamo risposto, e quelle rimaste aperte.</p>
   </div>
-  <div class="qr">
-    <span class="qr-padlet"><svg role="img" aria-label="Codice QR del padlet delle domande" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" class="segno"><path class="qrline" stroke="#111" d="M2 2.5h7m3 0h1m1 0h2m4 0h1m4 0h1m2 0h1m3 0h7m-37 1h1m5 0h1m2 0h4m3 0h2m4 0h1m1 0h2m1 0h2m1 0h1m5 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h4m2 0h1m2 0h3m2 0h2m2 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h1m4 0h1m1 0h2m1 0h1m2 0h3m2 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m1 0h7m1 0h4m6 0h1m1 0h1m1 0h3m1 0h1m-37 1h1m5 0h1m1 0h5m5 0h1m1 0h1m1 0h1m1 0h2m1 0h1m2 0h1m5 0h1m-37 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-29 1h2m1 0h1m1 0h1m1 0h2m1 0h1m1 0h5m3 0h1m-29 1h1m1 0h5m2 0h1m4 0h1m3 0h3m1 0h1m2 0h1m2 0h1m1 0h5m-35 1h2m1 0h3m2 0h3m1 0h15m4 0h1m2 0h2m-35 1h1m1 0h5m3 0h2m4 0h1m2 0h3m2 0h4m1 0h1m2 0h4m-36 1h2m5 0h1m2 0h1m1 0h1m2 0h1m2 0h1m1 0h1m4 0h1m3 0h3m3 0h1m-36 1h1m3 0h2m2 0h1m1 0h2m4 0h1m7 0h3m1 0h8m-35 1h4m2 0h1m1 0h3m3 0h2m1 0h1m1 0h4m6 0h1m-30 1h1m2 0h7m2 0h2m1 0h1m2 0h1m1 0h1m1 0h4m1 0h1m1 0h3m1 0h2m-35 1h1m1 0h2m5 0h2m2 0h4m1 0h2m2 0h1m2 0h2m1 0h3m2 0h2m-37 1h2m3 0h4m2 0h1m2 0h3m3 0h1m1 0h2m1 0h1m1 0h2m1 0h1m1 0h1m1 0h1m1 0h1m-37 1h2m5 0h9m2 0h2m1 0h1m1 0h1m1 0h2m1 0h1m2 0h1m3 0h1m-35 1h2m1 0h1m1 0h4m1 0h1m1 0h6m2 0h2m1 0h1m1 0h3m1 0h2m1 0h1m1 0h2m-37 1h1m2 0h1m1 0h1m1 0h6m1 0h2m3 0h3m2 0h1m1 0h6m4 0h1m-34 1h1m2 0h1m3 0h2m1 0h3m1 0h1m4 0h2m1 0h1m2 0h3m1 0h3m-33 1h1m2 0h1m2 0h2m2 0h3m1 0h1m2 0h2m2 0h2m3 0h1m4 0h1m-34 1h1m1 0h1m2 0h2m4 0h1m3 0h2m1 0h1m2 0h2m1 0h1m2 0h3m1 0h3m1 0h2m-35 1h1m4 0h1m1 0h1m4 0h3m3 0h2m2 0h1m1 0h7m2 0h2m-35 1h2m1 0h6m3 0h1m3 0h3m2 0h1m1 0h3m1 0h4m1 0h2m-36 1h3m5 0h6m1 0h2m2 0h1m2 0h4m5 0h1m-32 1h1m1 0h1m2 0h5m1 0h4m10 0h8m2 0h2m-37 1h1m2 0h3m2 0h1m1 0h1m5 0h1m1 0h1m1 0h3m3 0h2m2 0h1m2 0h1m2 0h1m-37 1h1m1 0h1m3 0h2m1 0h1m1 0h1m1 0h1m3 0h1m1 0h1m2 0h1m2 0h1m1 0h9m-28 1h1m1 0h1m2 0h2m2 0h1m1 0h6m1 0h3m3 0h2m-34 1h7m2 0h1m1 0h1m1 0h1m1 0h3m2 0h3m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h3m-37 1h1m5 0h1m1 0h2m5 0h8m1 0h1m1 0h1m1 0h1m3 0h2m1 0h1m-36 1h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h1m1 0h3m2 0h1m2 0h1m2 0h8m1 0h2m-36 1h1m1 0h3m1 0h1m1 0h2m2 0h2m1 0h1m2 0h6m1 0h1m1 0h1m1 0h2m1 0h1m1 0h1m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m2 0h1m1 0h1m1 0h4m1 0h2m6 0h1m6 0h2m-37 1h1m5 0h1m2 0h3m1 0h1m1 0h1m2 0h1m2 0h4m2 0h2m3 0h1m3 0h1m-37 1h7m1 0h2m1 0h1m1 0h3m1 0h1m5 0h1m1 0h1m3 0h2m1 0h1m1 0h3"/></svg>
-</span>
+  <div class="qr anim-scala">
+    <div class="qr-head">
+      <span class="qr-mini"><img src="img/g-00-domande.jpg" alt="" aria-hidden="true"></span>
+      <span class="etichetta">Bacheca live</span>
+    </div>
+    <span class="qr-padlet"><svg role="img" aria-label="Codice QR del padlet delle domande" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" class="segno"><path class="qrline" stroke="#14171f" d="M2 2.5h7m3 0h1m1 0h2m4 0h1m4 0h1m2 0h1m3 0h7m-37 1h1m5 0h1m2 0h4m3 0h2m4 0h1m1 0h2m1 0h2m1 0h1m5 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h4m2 0h1m2 0h3m2 0h2m2 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h1m4 0h1m1 0h2m1 0h1m2 0h3m2 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m1 0h7m1 0h4m6 0h1m1 0h1m1 0h3m1 0h1m-37 1h1m5 0h1m1 0h5m5 0h1m1 0h1m1 0h1m1 0h2m1 0h1m2 0h1m5 0h1m-37 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-29 1h2m1 0h1m1 0h1m1 0h2m1 0h1m1 0h5m3 0h1m-29 1h1m1 0h5m2 0h1m4 0h1m3 0h3m1 0h1m2 0h1m2 0h1m1 0h5m-35 1h2m1 0h3m2 0h3m1 0h15m4 0h1m2 0h2m-35 1h1m1 0h5m3 0h2m4 0h1m2 0h3m2 0h4m1 0h1m2 0h4m-36 1h2m5 0h1m2 0h1m1 0h1m2 0h1m2 0h1m1 0h1m4 0h1m3 0h3m3 0h1m-36 1h1m3 0h2m2 0h1m1 0h2m4 0h1m7 0h3m1 0h8m-35 1h4m2 0h1m1 0h3m3 0h2m1 0h1m1 0h4m6 0h1m-30 1h1m2 0h7m2 0h2m1 0h1m2 0h1m1 0h1m1 0h4m1 0h1m1 0h3m1 0h2m-35 1h1m1 0h2m5 0h2m2 0h4m1 0h2m2 0h1m2 0h2m1 0h3m2 0h2m-37 1h2m3 0h4m2 0h1m2 0h3m3 0h1m1 0h2m1 0h1m1 0h2m1 0h1m1 0h1m1 0h1m1 0h1m-37 1h2m5 0h9m2 0h2m1 0h1m1 0h1m1 0h2m1 0h1m2 0h1m3 0h1m-35 1h2m1 0h1m1 0h4m1 0h1m1 0h6m2 0h2m1 0h1m1 0h3m1 0h2m1 0h1m1 0h2m-37 1h1m2 0h1m1 0h1m1 0h6m1 0h2m3 0h3m2 0h1m1 0h6m4 0h1m-34 1h1m2 0h1m3 0h2m1 0h3m1 0h1m4 0h2m1 0h1m2 0h3m1 0h3m-33 1h1m2 0h1m2 0h2m2 0h3m1 0h1m2 0h2m2 0h2m3 0h1m4 0h1m-34 1h1m1 0h1m2 0h2m4 0h1m3 0h2m1 0h1m2 0h2m1 0h1m2 0h3m1 0h3m1 0h2m-35 1h1m4 0h1m1 0h1m4 0h3m3 0h2m2 0h1m1 0h7m2 0h2m-35 1h2m1 0h6m3 0h1m3 0h3m2 0h1m1 0h3m1 0h4m1 0h2m-36 1h3m5 0h6m1 0h2m2 0h1m2 0h4m5 0h1m-32 1h1m1 0h1m2 0h5m1 0h4m10 0h8m2 0h2m-37 1h1m2 0h3m2 0h1m1 0h1m5 0h1m1 0h1m1 0h3m3 0h2m2 0h1m2 0h1m2 0h1m-37 1h1m1 0h1m3 0h2m1 0h1m1 0h1m1 0h1m3 0h1m1 0h1m2 0h1m2 0h1m1 0h9m-28 1h1m1 0h1m2 0h2m2 0h1m1 0h6m1 0h3m3 0h2m-34 1h7m2 0h1m1 0h1m1 0h1m1 0h3m2 0h3m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h3m-37 1h1m5 0h1m1 0h2m5 0h8m1 0h1m1 0h1m1 0h1m3 0h2m1 0h1m-36 1h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h1m1 0h3m2 0h1m2 0h1m2 0h8m1 0h2m-36 1h1m1 0h3m1 0h1m1 0h2m2 0h2m1 0h1m2 0h6m1 0h1m1 0h1m1 0h2m1 0h1m1 0h1m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m2 0h1m1 0h1m1 0h4m1 0h2m6 0h1m6 0h2m-37 1h1m5 0h1m2 0h3m1 0h1m1 0h1m2 0h1m2 0h4m2 0h2m3 0h1m3 0h1m-37 1h7m1 0h2m1 0h1m1 0h3m1 0h1m5 0h1m1 0h1m3 0h2m1 0h1m1 0h3"/></svg></span>
     <p>Ancora tempo per scrivere</p>
   </div>
 </div>
@@ -1116,52 +1582,57 @@
 <aside class="notes"><p><em>Circa 20 minuti. Aprire il padlet a schermo intero. Ordinare per cuori: prima le domande più votate.</em></p><p>Torniamo alle vostre domande. Quelle a cui abbiamo già risposto, e quelle rimaste aperte.</p><p><em>Per ogni domanda, trascinarla in una colonna: ✅ Risposta nella lezione · ◐ Risposta in parte · 💬 Rispondo adesso · 🤖 Chiediamolo all'IA (e verifichiamo) · 🧭 Oltre il confine: non lo so / non lo sa nessuno · 📬 Per dopo: mail o prossimo incontro.</em></p><p>Per «Chiediamolo all'IA»: facciamo la domanda insieme, poi controlliamo la risposta con una fonte, come abbiamo imparato oggi.</p></aside>
 </section>
 
+<!-- ===== 74. Grazie ===== -->
 <section id="grazie" data-parte="A" class="d-grazie">
 <div class="tela">
 <div class="barra"><span>Uni3 Ancona</span><span>4 dicembre 2026</span></div>
 <div class="grazie">
-  <div>
+  <div class="anim-su">
     <h2>Grazie.</h2>
     <p class="medio">Altre domande?</p>
   </div>
-  <div class="prossima"><span class="etichetta acc">La prossima volta, se vi va</span><p>Realtà estesa (XR)</p></div>
+  <div class="prossima-card anim-scala">
+    <span class="etichetta acc">La prossima volta, se vi va</span>
+    <p>Realtà estesa (XR)</p>
+  </div>
 </div>
-<div class="piede"><strong>Giacomo Di Noto</strong><span><span class="ph">[email · sito]</span> · <a href="#/riferimenti">Riferimenti</a></span></div>
+<div class="piede"><strong>Giacomo Di Noto</strong><span><span class="ph">[email · sito]</span> · <a href="#/riferimenti">Riferimenti →</a></span></div>
 </div>
 <aside class="notes"><p>Grazie. Se oggi vi è piaciuto, la prossima volta vi parlo di realtà estesa.</p><p><em>Riferimenti nella slide successiva.</em></p></aside>
 </section>
 
+<!-- ===== 75. Riferimenti (nuova da A, stile luminoso G) ===== -->
 <section id="riferimenti" data-parte="0" class="d-riferimenti">
 <div class="tela">
 <div class="barra"><span>Riferimenti</span><a href="#/grazie">← Torna ai saluti</a></div>
 <h2 class="titolo-grande">Riferimenti</h2>
-<div class="riferimenti">
-<div class="rif-gruppo"><span class="etichetta acc">02 · La frontiera della macchina</span><ul>
-  <li>F. Dell'Acqua, E. Mollick e colleghi, <em>Organization Science</em> (2026). <a href="https://doi.org/10.1287/orsc.2025.21838" target="_blank" rel="noopener">doi.org/10.1287/orsc.2025.21838</a></li>
-  <li>Y. LeCun, <em>Quand la machine apprend</em>, Odile Jacob (2019).</li>
-  <li>Tribunale di Siracusa, sez. II, sentenza n. 338/2026 (20 febbraio 2026).</li>
-  <li>Randazzo e colleghi, <em>GenAI as a Power Persuader</em>, Harvard Business School, Working Paper 26-021.</li>
-</ul></div>
-<div class="rif-gruppo"><span class="etichetta acc">04 · Indovinare</span><ul>
-  <li>C. E. Shannon, <em>Bell System Technical Journal</em> (1951). <a href="https://doi.org/10.1002/j.1538-7305.1951.tb01366.x" target="_blank" rel="noopener">doi.org/10.1002/j.1538-7305.1951.tb01366.x</a></li>
-  <li>F. R. Shapiro, <em>Yale Alumni Magazine</em> (2013).</li>
-  <li>E. Loru, …, W. Quattrociocchi, <em>The simulation of judgment in LLMs</em>, <em>PNAS</em> 122(42) (2025). <a href="https://doi.org/10.1073/pnas.2518443122" target="_blank" rel="noopener">doi.org/10.1073/pnas.2518443122</a></li>
-</ul></div>
-<div class="rif-gruppo"><span class="etichetta acc">06 · Tornare a studiare</span><ul>
-  <li>B. S. Bloom, <em>Educational Researcher</em> (1984). <a href="https://doi.org/10.3102/0013189X013006004" target="_blank" rel="noopener">doi.org/10.3102/0013189X013006004</a></li>
-  <li>Regolamento (UE) 2024/1689 (AI Act), art. 50. <a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj?locale=it" target="_blank" rel="noopener">eur-lex.europa.eu</a></li>
-</ul></div>
-<div class="rif-gruppo"><span class="etichetta acc">07 · Guidare gli agenti</span><ul>
-  <li>Randazzo e colleghi, <em>Cyborgs, Centaurs and Self-Automators</em>, Harvard Business School, Working Paper 26-036.</li>
-  <li>G. Kasparov, <em>Deep Thinking</em> (2017).</li>
-  <li>M. Shin e colleghi, <em>PNAS</em> (2023). <a href="https://doi.org/10.1073/pnas.2214840120" target="_blank" rel="noopener">doi.org/10.1073/pnas.2214840120</a></li>
-</ul></div>
-<div class="rif-gruppo"><span class="etichetta acc">08 · La frontiera di tutti</span><ul>
-  <li>J. Deng e colleghi, ImageNet, CVPR (2009).</li>
-  <li>Legge 132/2025, art. 26 (art. 612-quater c.p.). <a href="https://www.normattiva.it/" target="_blank" rel="noopener">normattiva.it</a></li>
-  <li>Polizia di Stato, campagna «Non siete soli, chiamateci sempre».</li>
-  <li>Carabinieri, Roma: truffe con voce clonata. <span class="bozza">fonte primaria da trovare</span></li>
-</ul></div>
+<div class="riferimenti anim-su">
+  <div class="rif-gruppo" data-parte="1"><span class="etichetta acc">02 · La frontiera della macchina</span><ul>
+    <li>F. Dell'Acqua, E. Mollick e colleghi, <em>Organization Science</em> (2026). <a href="https://doi.org/10.1287/orsc.2025.21838" target="_blank" rel="noopener">doi.org/10.1287/orsc.2025.21838</a></li>
+    <li>Y. LeCun, <em>Quand la machine apprend</em>, Odile Jacob (2019).</li>
+    <li>Tribunale di Siracusa, sez. II, sentenza n. 338/2026 (20 febbraio 2026).</li>
+    <li>Randazzo e colleghi, <em>GenAI as a Power Persuader</em>, Harvard Business School, Working Paper 26-021.</li>
+  </ul></div>
+  <div class="rif-gruppo" data-parte="2"><span class="etichetta acc">04 · Indovinare</span><ul>
+    <li>C. E. Shannon, <em>Bell System Technical Journal</em> (1951). <a href="https://doi.org/10.1002/j.1538-7305.1951.tb01366.x" target="_blank" rel="noopener">doi.org/10.1002/j.1538-7305.1951.tb01366.x</a></li>
+    <li>F. R. Shapiro, <em>Yale Alumni Magazine</em> (2013).</li>
+    <li>E. Loru, …, W. Quattrociocchi, <em>The simulation of judgment in LLMs</em>, <em>PNAS</em> 122(42) (2025). <a href="https://doi.org/10.1073/pnas.2518443122" target="_blank" rel="noopener">doi.org/10.1073/pnas.2518443122</a></li>
+  </ul></div>
+  <div class="rif-gruppo" data-parte="A"><span class="etichetta acc">06 · Tornare a studiare</span><ul>
+    <li>B. S. Bloom, <em>Educational Researcher</em> (1984). <a href="https://doi.org/10.3102/0013189X013006004" target="_blank" rel="noopener">doi.org/10.3102/0013189X013006004</a></li>
+    <li>Regolamento (UE) 2024/1689 (AI Act), art. 50. <a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj?locale=it" target="_blank" rel="noopener">eur-lex.europa.eu</a></li>
+  </ul></div>
+  <div class="rif-gruppo" data-parte="A"><span class="etichetta acc">07 · Guidare gli agenti</span><ul>
+    <li>Randazzo e colleghi, <em>Cyborgs, Centaurs and Self-Automators</em>, Harvard Business School, Working Paper 26-036.</li>
+    <li>G. Kasparov, <em>Deep Thinking</em> (2017).</li>
+    <li>M. Shin e colleghi, <em>PNAS</em> (2023). <a href="https://doi.org/10.1073/pnas.2214840120" target="_blank" rel="noopener">doi.org/10.1073/pnas.2214840120</a></li>
+    <li>G. Kohs, <em>AlphaGo</em>, documentario (2017), gratuito su YouTube. <a href="https://www.youtube.com/watch?v=WXuK6gekU1Y" target="_blank" rel="noopener">youtube.com/watch?v=WXuK6gekU1Y</a></li>
+  </ul></div>
+  <div class="rif-gruppo" data-parte="3"><span class="etichetta acc">08 · La frontiera di tutti</span><ul>
+    <li>Legge 132/2025, art. 26 (art. 612-quater c.p.). <a href="https://www.normattiva.it/" target="_blank" rel="noopener">normattiva.it</a></li>
+    <li>Polizia di Stato, campagna «Non siete soli, chiamateci sempre».</li>
+    <li>Carabinieri, Roma: truffe con voce clonata. <span class="bozza">fonte primaria da trovare</span></li>
+  </ul></div>
 </div>
 </div>
 <aside class="notes"><p><em>Slide di consultazione: non va letta. Lasciare il tempo di fotografarla.</em></p></aside>
@@ -1172,11 +1643,9 @@
 <script id="config" type="application/json">{"bozza":false}</script>
 <script src="vendor/reveal/dist/reveal.js"></script>
 <script src="vendor/reveal/plugin/notes/notes.js"></script>
-<script src="js/voto.js"></script>
 <script src="js/copioni.js"></script>
 <script src="js/simula.js"></script>
-<script src="js/prova-finale.js"></script>
-<script src="js/permessi.js"></script>
+<script src="js/interazioni.js"></script>
 <script src="js/avvio.js"></script>
 </body>
 </html>
